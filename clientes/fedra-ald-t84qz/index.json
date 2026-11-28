@@ -439,7 +439,8 @@
           "link": "https://www.instagram.com/reel/DfIC-w-g_dn/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-30.jpg",
-          "thumb_alt": "Referencia original · Las dos Fedras que dicen «estoy a dieta»"
+          "thumb_alt": "Referencia original · Las dos Fedras que dicen «estoy a dieta»",
+          "miniatura": true
         },
         {
           "slug": "r16-ref-31",
