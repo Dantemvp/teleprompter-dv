@@ -224,7 +224,8 @@
           "link": "https://www.tiktok.com/@drmauriciogonzalez/video/7663627962654231822",
           "grabado": true,
           "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-13.jpg",
-          "thumb_alt": "Portada de la referencia · Retatrutida · qué sabemos de los viales que se ofrecen en redes"
+          "thumb_alt": "Portada de la referencia · Retatrutida · qué sabemos de los viales que se ofrecen en redes",
+          "miniatura": true
         },
         {
           "slug": "r16-ref-14",
