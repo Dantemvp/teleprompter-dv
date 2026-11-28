@@ -105,7 +105,8 @@
           "link": "https://www.instagram.com/reel/Decedq7guuV/",
           "grabado": true,
           "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-03.jpg",
-          "thumb_alt": "Maite Martínez presenta el tema del InBody"
+          "thumb_alt": "Maite Martínez presenta el tema del InBody",
+          "miniatura": true
         },
         {
           "slug": "r16-ref-04",
