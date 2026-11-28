@@ -318,7 +318,8 @@
           "link": "https://www.instagram.com/reel/DgNY-RNBy5q/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-18.jpg",
-          "thumb_alt": "Referencia original · Lista de suplementos, hidratación y remate personal"
+          "thumb_alt": "Referencia original · Lista de suplementos, hidratación y remate personal",
+          "miniatura": true
         },
         {
           "slug": "r16-ref-19",
