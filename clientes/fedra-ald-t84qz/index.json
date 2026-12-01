@@ -142,6 +142,16 @@
             "Puedes tener musculito, entrenar diario y seguir inflamada por dentro. (te tocas el abdomen) Por esto.",
             "Tú le llamas pancita. Yo como médico le llamo grasa visceral. Y no es lo mismo.",
             "(te pasas la cinta por la cintura) Si este número pasa de ochenta, quédate."
+          ],
+          "versiones": [
+            {
+              "t": "Claude",
+              "g": "r17-05"
+            },
+            {
+              "t": "Original",
+              "g": "r17-05-original"
+            }
           ]
         },
         {
