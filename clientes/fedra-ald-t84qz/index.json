@@ -2,6 +2,548 @@
   "cliente": "Dra. Fedra Aldama",
   "grabaciones": [
     {
+      "rec": "R17",
+      "nombre": "Grabación 17 · planeación por outfit",
+      "fecha": "Por definir",
+      "locacion": "Consultorio",
+      "abierta": true,
+      "referenciasVisibles": true,
+      "ventana": "26 piezas en siete outfits · 1 montaje con material de Fedra · 16 en reserva",
+      "timeline": [
+        {
+          "titulo": "Outfit 1 · De pie, uniforme de consultorio",
+          "slugs": [
+            "r17-01",
+            "r17-05",
+            "r17-ref-01",
+            "r17-04"
+          ],
+          "nota": "Mancuerna, cinta, dibujo del abdomen y tarjeta de seguimiento. Dejar cámara y luz fijas después de los clones."
+        },
+        {
+          "titulo": "Outfit 2 · Consultorio, set de podcast",
+          "slugs": [
+            "r17-02",
+            "r17-06",
+            "r17-03",
+            "r17-ref-05"
+          ],
+          "nota": "Completar primero la segunda toma del juego de clones del outfit 1. Micrófono y dos pares de lentes. Aprovechar el micrófono ya instalado para grabar la voz en off de **05**."
+        },
+        {
+          "titulo": "Outfit 3 · Consultorio, directo a cámara",
+          "slugs": [
+            "r17-07",
+            "r17-09",
+            "r17-10a"
+          ],
+          "nota": "Encuadre libre del lado del contador."
+        },
+        {
+          "titulo": "Outfit 4 · Escritorio",
+          "slugs": [
+            "r17-10b",
+            "r17-13a",
+            "r17-15",
+            "r17-18"
+          ],
+          "nota": "Hoja y plumón. Tener el reel listo en los dos fragmentos señalados abajo. Para 18, llevar el plato servido, pasta seca, queso y un frasco que mencione azúcar en ingredientes."
+        },
+        {
+          "titulo": "Outfit 5 · Fedra sentada, plano medio",
+          "slugs": [
+            "r17-13b",
+            "r17-12",
+            "r17-08",
+            "r17-19"
+          ],
+          "nota": "Primero mirada a cámara, después mirada al entrevistador para 12. Dejar margen lateral para la lista de 08 y las cinco fotos de 19."
+        },
+        {
+          "titulo": "Outfit 6 · Consultorio con micrófono",
+          "slugs": [
+            "r17-17",
+            "r17-16",
+            "r17-11",
+            "r17-20"
+          ],
+          "nota": "Abrir con el entrevistador fuera de cuadro. Girar a cámara para 16 y 11. Acercar el plato y el vaso para 11 y montar la toma desde arriba de los tacos y el dibujo para 20."
+        },
+        {
+          "titulo": "Outfit 7 · Mesa de consulta",
+          "slugs": [
+            "r17-21",
+            "r17-ref-07",
+            "r17-22"
+          ],
+          "nota": "Preparar los frijoles y los dos precios. Para el chusco, bandeja, objetos del consultorio y tarjeta de utilería. Cerrar con el reel y el dibujo a mano."
+        },
+        {
+          "titulo": "Material por pedir a Fedra",
+          "slugs": [
+            "r17-14"
+          ],
+          "nota": "Montaje independiente de los outfits."
+        },
+        {
+          "titulo": "Reserva · pendientes anteriores de prioridad baja",
+          "tipo": "extra",
+          "slugs": [
+            "r17-ref-06",
+            "r17-ref-31",
+            "r17-ref-04",
+            "r17-ref-09",
+            "r17-ref-10",
+            "r17-ref-12",
+            "r17-ref-14",
+            "r17-idea-fedra-01",
+            "r17-idea-fedra-02",
+            "r17-idea-fedra-03",
+            "r17-ref-17",
+            "r17-ref-20",
+            "r17-ref-22",
+            "r17-ref-23",
+            "r17-ref-27",
+            "r17-ref-28"
+          ],
+          "nota": "Solo si hay tiempo o para sustituir una pieza."
+        }
+      ],
+      "guiones": [
+        {
+          "slug": "r17-01",
+          "titulo": "Ranking de entrenamientos para perder grasa",
+          "info": "Ficha de planeación · El creador coloca diez actividades en un tablero y explica cada elección. Para Fedra, conservar la comparación visual y aclarar qué criterio usa al situar cada actividad. En REV17 ya explicó el estudio de pesas y cardio. Aquí la decisión del espectador es qué actividad puede sostener en su semana.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DgYDH2ixZC3/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-05",
+          "titulo": "Grasa visceral e inflamación",
+          "info": "Guion para revisión · Voz en off de Fedra. Por qué mirar la fuerza y la cintura durante el seguimiento.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/DeknKmGpGxJ/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-ref-01",
+          "titulo": "El outfit de consultorio",
+          "info": "Chusco recuperado · @optiaprende · Chusco de vestuario con «Pump It». Se ve el uniforme desde arriba. Revisar el remate antes de decidir las tomas y los cambios de ropa.",
+          "tipo": "ref",
+          "categoria": "chusco",
+          "link": "https://www.instagram.com/reel/Dd9umLqvONI/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-01.jpg",
+          "thumb_alt": "Uniforme visto desde arriba en el reel de optiaprende"
+        },
+        {
+          "slug": "r17-04",
+          "titulo": "Las calorías no lo son todo",
+          "info": "Ficha de planeación · Juego de clones propuesto por Dante. Una Fedra intenta elegir mirando solo las calorías y la otra le pide un dato más antes de decidir. Resolverlo con el mismo par de opciones para distinguirlo de «Estoy a dieta», donde las dos Fedras pedían comidas distintas.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DdIUDTzNp8Y/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-02",
+          "titulo": "Abdomen y grasa visceral",
+          "info": "Ficha de planeación · Conservar la dinámica de pregunta y repregunta. Partir de quien ya entrena y sigue pendiente de si se le marca el abdomen. Llevar la conversación a qué revisaría Fedra en consulta y cómo acuerda objetivos que se puedan seguir. El Método Fedra cabe ahí. Si la conversación llega al tratamiento, abordar qué tendría que valorar antes de considerar un GLP-1. Dejar fuera la jerarquía del original que pone los polifenoles en primer lugar.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/Df-8H_-go2F/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-06",
+          "titulo": "¿Qué conviene reducir primero?",
+          "info": "Ficha de planeación · El conductor pregunta qué dejar de consumir. La invitada empieza por el alcohol, sigue con el azúcar y después habla de embutidos, ultraprocesados y envases. Para Fedra, partir de una cena habitual y explorar con repreguntas cuánto y con qué frecuencia aparecen el alcohol, las bebidas azucaradas y los embutidos. Reservar el foco para elegir un primer cambio que tenga sentido para esa persona.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/Dd1en8gDiIa/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-03",
+          "titulo": "Hábitos para bajar de peso",
+          "info": "Ficha de planeación · Podcast. Abrir con el tercer punto del original, los ultraprocesados, desde una escena cotidiana de compra o comida. Pasar a lo que se repite durante la semana (punto 5), los pasos (4) y el ejercicio (2). Cerrar con el déficit energético (1) para explicar cómo se relacionan esas decisiones. Evitar llamar «vicios» a los hábitos o prometer un ritmo de pérdida.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DfDopPxMfL6/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-ref-05",
+          "titulo": "Por qué los pacientes siempre te buscan",
+          "info": "Chusco recuperado · @drasuhailluna · Pregunta en pantalla, gesto a cámara y cambio a lentes de sol al remate del audio. Fedra sola, sentada al escritorio. Preparar los dos pares de lentes.",
+          "tipo": "ref",
+          "categoria": "chusco",
+          "link": "https://www.instagram.com/reel/DfxKOEXhN-W/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-05.jpg",
+          "thumb_alt": "Dra. Suhail Luna sentada en su consultorio"
+        },
+        {
+          "slug": "r17-07",
+          "titulo": "Después de los 30, ¿qué cambió en mi cintura?",
+          "info": "Ficha de planeación · Conservar el ritmo de conversación y el humor. Partir de que el mismo pantalón ahora aprieta y comparar un día actual con uno de hace años: trayectos a pie, tiempo sentada, fuerza y descanso. Dejar que Fedra explore qué cambió en esa persona. Evitar atribuirle una caída hormonal por cumplir 30.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DgX5SimAZoP/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-09",
+          "titulo": "Errores durante el tratamiento con GLP-1",
+          "info": "Ficha de planeación · Llevarlo al seguimiento en consulta: la persona se llena con unas cucharadas, deja casi toda la comida o empieza a tener eructos. Fedra puede explicar qué preguntaría sobre líquidos, comidas y molestias antes de valorar cambios en el tratamiento. El centro de esta pieza es qué contarle a su doctora.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DT1aVz2DvE0/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-10a",
+          "titulo": "Siete hábitos personales de alimentación y salud",
+          "info": "Ficha de planeación · El original revela siete reglas de trabajo con un contador lateral. Para Fedra, cada número descubre una decisión suya: qué lleva en días de consulta larga, cómo resuelve una comida fuera, qué deja listo para el día siguiente, qué bebe durante la jornada, cuándo camina, dónde acomoda la fuerza y cómo protege su descanso. Son temas para preguntarle. Elegir siete hábitos que sí practique y usar sus ejemplos.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DdISnmsgITD/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-10b",
+          "titulo": "Siete cosas que elimino del plan cuando un paciente vuelve a consulta",
+          "info": "Ficha de planeación · Conservar el verbo que propuso Dante. Mostrar qué cambiaría Fedra si algo del plan hace difícil seguirlo. Siete situaciones para validar con ella: un desayuno imposible antes del turno, un ingrediente que se sale del presupuesto, una colación sin dónde refrigerarla, una receta que exige cocinar dos cenas, un ejercicio que duele, una meta de pasos incompatible con la jornada y el pesaje diario si angustia. En cada caso se ve qué retiraría y qué propondría en su lugar.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DdISnmsgITD/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-13a",
+          "titulo": "Reacción · Esto yo no podía",
+          "info": "Guion para revisión · Fedra reacciona al testimonio del hombre que habla en el audio. Contrastar lo que cuenta de su vida con la predicción que hace sobre el peso de otras personas.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/DesmsqpxVSe/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-15",
+          "titulo": "Me cambió la cintura después de los 45. ¿Cuándo tendría sentido un GLP-1?",
+          "info": "Ficha de planeación · El reel muestra una entrevista sobre GLP-1 y menopausia con la creadora reaccionando en pantalla dividida. Propuesta para Fedra: pausar tras la pregunta inicial y explicar qué revisaría si una mujer consulta por un cambio de cintura, qué indicación concreta buscaría y cómo acordarían qué medir en el seguimiento. El cierre del audio sobre sueño y energía sirve de repregunta sobre expectativas individuales. Recupera el pendiente R16 ref. 26.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DdXgHfBDpWv/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-18",
+          "titulo": "¿Qué entró a la olla antes de que prendieras la estufa?",
+          "info": "Ficha de planeación · Fedra reconstruye una cena de pasta. El público intenta adivinar qué ingrediente llegó dentro del frasco de salsa. La respuesta es el azúcar añadido.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/Dfue77CgfrJ/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-13b",
+          "titulo": "¿Cuándo empezaste a quedarte en la banca?",
+          "info": "Guion para revisión · Una escena en el parque abre la conversación sobre las actividades que alguien quisiera retomar.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/DesmsqpxVSe/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-12",
+          "titulo": "Cuando te acuestas y sigues en alerta",
+          "info": "Ficha de planeación · En la entrevista, Rojas Estapé enlaza el mal descanso con las preocupaciones, el movimiento, la voz interior y el entorno. Para Fedra, seguir una sola noche: la persona está cansada, deja el celular y empieza a repasar los pendientes de mañana. Explorar qué la mantiene en alerta y qué pequeño cambio probaría según cómo acaba su día.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.tiktok.com/@aprendemosjuntosbbva/video/7290464421992762657",
+          "grabado": false
+        },
+        {
+          "slug": "r17-08",
+          "titulo": "Pequeños hábitos",
+          "info": "Ficha de planeación · La portada muestra un tablero del 1 al 4. Propuesta para Fedra: recorrer un día y mostrar cuatro decisiones pequeñas que se puedan repetir. Pendiente cotejar con el audio cuáles son los cuatro hábitos del original. La promoción de Black Friday y la meta de kilos pertenecen al texto promocional de la autora.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DgQu8eBNyn3/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-19",
+          "titulo": "Me lleno antes de terminar el desayuno. ¿Qué me preparo?",
+          "info": "Ficha de planeación · En el original aparecen cinco desayunos, uno por uno, para quienes usan semaglutida o tirzepatida. Fedra puede conservar la lista visual y partir de cinco mañanas distintas. Si hoy se antoja algo fresco, yogur griego con fruta. Si apetece algo salado, huevo con tortilla. Si se prefiere una bebida, licuado de yogur y plátano. Para una mañana fría, avena con leche y canela. Para salir temprano, sándwich de panela y jitomate. Fedra elige los ejemplos que usaría en consulta y comenta cómo ajustaría la cantidad a lo que la persona tolera.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DVtDHZJDYah/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-17",
+          "titulo": "La báscula sigue igual, pero ahora cargo más",
+          "info": "Ficha de planeación · La invitada explica la recomposición corporal y por qué mira el estímulo de fuerza. Para Fedra, partir de alguien que lleva semanas entrenando, ve el mismo peso y piensa añadir más caminadora. El entrevistador le pide explicar qué pistas revisaría antes de sacar conclusiones: cómo progresaron las cargas, qué pasó con la cintura y en qué condiciones se hicieron las mediciones. Ganar fuerza por sí solo no confirma que se haya ganado músculo o perdido grasa.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DfXJXrkkixa/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-16",
+          "titulo": "¿Por qué mi doctora me pregunta qué como si ya voy con una nutrióloga?",
+          "info": "Ficha de planeación · El Dr. Mau responde a un comentario sobre si los médicos deben hablar de nutrición. Para Fedra, partir de una experiencia de consulta: alguien ya lleva un plan de alimentación, pero desde que empezó el tratamiento se llena antes de terminar el desayuno. Fedra explica para qué le sirve saberlo en la revisión médica y cuándo conviene coordinarse con quien lleva el plan para adaptarlo a lo que la persona tolera.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DdluO-4BJJY/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-11",
+          "titulo": "Náuseas y estreñimiento al empezar un GLP-1",
+          "info": "Ficha de planeación · El original explica cambios de apetito y vaciamiento gástrico, luego aborda molestias digestivas. Para Fedra, concentrarse en una escena: empieza a comer, siente náusea y deja el plato. Explorar qué preguntaría sobre el inicio, las porciones y la tolerancia a líquidos, y cuándo indicaría buscar atención. La pieza 09 conserva el seguimiento general. Esta concreta el pendiente R16 ref. 15 sobre molestias digestivas.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DSkXRajjuoa/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-20",
+          "titulo": "Ya le puse pollo. ¿Dónde está la fibra en mis tacos?",
+          "info": "Ficha de planeación · El original parte de la atención que recibe la proteína y usa dibujos a mano para explicar la fibra. Para Fedra, abrir sobre dos tacos de pollo tal como los prepararía para comer. En una hoja dibuja lo que ya hay en el plato. El público puede señalar dónde ve fibra antes de que ella marque la tortilla de maíz y añada frijoles y nopales al taco. El cierre vuelve al plato real ya servido.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DUjb4LYEcIt/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-21",
+          "titulo": "¿Por qué sí pagaría más por una pantalla y me la pienso en el súper?",
+          "info": "Ficha de planeación · El creador compara lo fácil que resulta justificar una televisión más grande con lo mucho que se piensa una diferencia pequeña entre dos aceites. Fedra conserva esa observación y la aterriza en una semana de consulta. Pone frente a frente frijol seco y frijoles ya cocidos. ¿Cuál usaría alguien que llega a cenar en diez minutos? ¿Qué elegiría quien ya cocina para varios días? El criterio es cuánto cuesta cada porción que realmente se va a comer y cuánto tiempo hay para prepararla.",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/Df2ORVPiWgm/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-ref-07",
+          "titulo": "Chusco · ¿En qué se te va el dinero?",
+          "info": "Chusco recuperado · @por_saramachado · Cámara fija sobre una bandeja. Una mano pasa una tarjeta por distintos objetos del consultorio como si estuviera pagando. Para grabar: bandeja, material de utilería y tarjeta sin datos visibles.",
+          "tipo": "ref",
+          "categoria": "chusco",
+          "link": "https://www.instagram.com/reel/DfrlsTqvJSa/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-07.jpg",
+          "thumb_alt": "Portada de la referencia · Chusco · ¿En qué se te va el dinero?"
+        },
+        {
+          "slug": "r17-22",
+          "titulo": "¿De dónde sale la placa que se forma en las arterias?",
+          "info": "Ficha de planeación · Videorreacción. Pausar tras la frase inicial que atribuye la placa a los carbohidratos que sobran. La descripción de la propia publicación matiza al invitado. Fedra usa un dibujo para mostrar dónde se acumula la placa y qué papel tiene el colesterol LDL. Cerrar con la pregunta que llevaría a consulta alguien que acaba de recibir sus resultados de colesterol. Referencia médica del NHLBI (https://www.nhlbi.nih.gov/es/salud/aterosclerosis/causas)",
+          "tipo": "md",
+          "categoria": "idea",
+          "link": "https://www.instagram.com/reel/DfU5fkkoLdZ/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-14",
+          "titulo": "Cuando los 35 hábitos no caben en tu día",
+          "info": "Ficha de planeación · Chusco para mujeres de 35 en adelante. La portada muestra a la creadora sentada con un plato. Para Fedra, intercalar ese instante de descanso con las cosas que intenta acomodar entre casa y consulta. La gracia está en que cada hábito parece fácil hasta que toca hacerlos todos el mismo día.",
+          "tipo": "md",
+          "categoria": "chusco",
+          "link": "https://www.instagram.com/reel/DgFPbRoJbE_/",
+          "grabado": false
+        },
+        {
+          "slug": "r17-ref-06",
+          "titulo": "Chusco · Cuando te preguntan qué quieres de Navidad",
+          "info": "Reserva · prioridad baja · @dra_giacchi · La portada responde a la pregunta del regalo con una imagen de consultorio. El original promociona una tarjeta de regalo. Para Fedra, trabajar el chiste con un objeto que elegiría ella. Pendiente cotejar el remate del video.",
+          "tipo": "ref",
+          "categoria": "chusco",
+          "link": "https://www.instagram.com/reel/Df8HLwPpmae/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-06.jpg",
+          "thumb_alt": "Portada de la referencia · Chusco · Cuando te preguntan qué quieres de Navidad"
+        },
+        {
+          "slug": "r17-ref-31",
+          "titulo": "Chusco · Reaccionando a la edad a la que te pones toxina",
+          "info": "Reserva · prioridad baja · Sugerencia de la Dra. Fedra · @dra.liahsophia · Referencia de reacción, sin guion.",
+          "tipo": "ref",
+          "categoria": "chusco",
+          "link": "https://www.instagram.com/reel/DgL7tr_yBwT/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-31.jpg",
+          "thumb_alt": "Dra. Liah Sophia reacciona a la edad a la que te pones toxina"
+        },
+        {
+          "slug": "r17-ref-04",
+          "titulo": "Ceguera y GLP-1 · qué dicen los estudios",
+          "info": "Reserva · prioridad baja · Guion para revisión de Fedra · Alarma viral, cifras y límites de los estudios. Conservar el giro a cámara del arranque fuera del texto hablado.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/Dfk3IkgK_Gr/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-04.jpg",
+          "thumb_alt": "Portada del reel sobre la vista y los GLP-1"
+        },
+        {
+          "slug": "r17-ref-09",
+          "titulo": "Cinco reglas para perder grasa conservando músculo",
+          "info": "Reserva · prioridad baja · Guion para revisión de Fedra · Las cinco reglas de la referencia en su orden. Se conservan el inicio original y la opción B elegidos.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.tiktok.com/@drmauriciogonzalez/video/7699138583998909710",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-09.jpg",
+          "thumb_alt": "Portada de la referencia · Cómo cuidar el músculo mientras bajas de peso",
+          "hooks": [
+            "Aquí te van cinco reglas médicas para lograrlo.",
+            "Si estás bajando de peso y cada día puedes hacer menos cosas, no te voy a felicitar, ocupamos revisar! mira"
+          ]
+        },
+        {
+          "slug": "r17-ref-10",
+          "titulo": "Vista y GLP-1 · qué demuestra un estudio y qué demuestra una demanda",
+          "info": "Reserva · prioridad baja · Guion para revisión de Fedra · Lesión, factores de riesgo, estudios y diferencia entre acusación y evidencia clínica. Actualizado a noviembre de 2026.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.tiktok.com/@drmauriciogonzalez/video/7689842387346001166",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-10.jpg",
+          "thumb_alt": "Portada de la referencia · GLP-1 y la vista · qué se sabía antes del aviso"
+        },
+        {
+          "slug": "r17-ref-12",
+          "titulo": "Cinco ajustes al empezar tu tratamiento con GLP-1",
+          "info": "Reserva · prioridad baja · Guion para revisión de Fedra · Cinco consejos en el orden de la referencia, una intervención por consejo.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.tiktok.com/@drmauriciogonzalez/video/7674293088545705230",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-12.jpg",
+          "thumb_alt": "Portada de la referencia · Qué comer cuando baja el apetito con el tratamiento"
+        },
+        {
+          "slug": "r17-ref-14",
+          "titulo": "Cuatro cambios que la báscula puede pasar por alto",
+          "info": "Reserva · prioridad baja · Guion para revisión de Fedra · Cuatro señales en el orden de la referencia: ropa, medidas, firmeza y fotos.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/DfW3snBuAv9/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-14.jpg",
+          "thumb_alt": "Carmen Ramírez muestra dos modelos de tejido en el consultorio"
+        },
+        {
+          "slug": "r17-idea-fedra-01",
+          "titulo": "Así es tu primera consulta de control de peso conmigo",
+          "tipo": "md",
+          "categoria": "guion",
+          "grabado": false,
+          "info": "Reserva · prioridad baja · Idea de Fedra · audio de la doctora · Propuesta para revisión · 2:30–3:00 estimados. Recorrido completo: recepción, mediciones, historia, alimentación, tratamiento, farmacia y seguimiento.",
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-idea-fedra-01.jpg",
+          "thumb_alt": "Fedra presenta su consulta presencial de control de peso"
+        },
+        {
+          "slug": "r17-idea-fedra-02",
+          "titulo": "Así te aplico la toxina, desde que llegas hasta que te vas",
+          "tipo": "md",
+          "categoria": "guion",
+          "grabado": false,
+          "info": "Reserva · prioridad baja · Idea de Fedra · audio de la doctora · Propuesta para revisión · 2:20–3:00 estimados. Valoración, historia, gestos, marcado, preparación, aplicación y revisión.",
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-idea-fedra-02.jpg",
+          "thumb_alt": "Fedra en el área de aplicación de toxina"
+        },
+        {
+          "slug": "r17-idea-fedra-03",
+          "titulo": "Así es venir a hacerte Dermapen conmigo",
+          "tipo": "md",
+          "categoria": "guion",
+          "grabado": false,
+          "info": "Reserva · prioridad baja · Idea de Fedra · audio de la doctora · Propuesta para revisión · 2:10–2:45 estimados. Valoración de la piel, preparación, cartucho, tratamiento por zonas, recuperación y cuidados.",
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-idea-fedra-03.jpg",
+          "thumb_alt": "Portada de Dermapen publicada por la Dra. Fedra",
+          "hooks": [
+            "Vas a pagar para que te haga agujeritos en la cara. Y ahorita vas a entender por qué.",
+            "Voy a lastimarte la piel a propósito. La parte interesante es lo que tu cuerpo hace después.",
+            "Acércate. Más. ¿Ya viste todo lo que hay en esta puntita? Ahora imagínate estas agujitas trabajando sobre esas marquitas que te molestan."
+          ]
+        },
+        {
+          "slug": "r17-ref-17",
+          "titulo": "¿Caminar en subida o correr?",
+          "info": "Reserva · prioridad baja · Guion para revisión de Fedra · Se conserva la comparación del estudio, el giro de correr frente a caminar y la explicación del combustible.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/DfxbHuIsm7A/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-17.jpg",
+          "thumb_alt": "Referencia original · ¿Caminar en subida o correr?"
+        },
+        {
+          "slug": "r17-ref-20",
+          "titulo": "¿Por dónde sale la grasa que pierdes?",
+          "info": "Reserva · prioridad baja · Guion para revisión de Fedra · Recorrido completo: triglicéridos, lipólisis, sangre, mitocondrias, pulmones y célula que se encoge.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/DgA4kOrityD/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-20.jpg",
+          "thumb_alt": "Referencia original · ¿Por dónde sale la grasa que pierdes?"
+        },
+        {
+          "slug": "r17-ref-22",
+          "titulo": "Cómo actúan las inyecciones y qué tiene que ver un lagarto",
+          "info": "Reserva · prioridad baja · Propuesta para revisión de Fedra · Historia del Gila, duración de la señal, estómago, cerebro y resultado. Inicio de la referencia.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/DgBwfwZoWya/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-22.jpg",
+          "thumb_alt": "Referencia original · Cómo actúan las inyecciones y qué tiene que ver un lagarto"
+        },
+        {
+          "slug": "r17-ref-23",
+          "titulo": "Tirzepatida · dos señales, duración y resultados",
+          "info": "Reserva · prioridad baja · Propuesta para revisión de Fedra · Dos señales, duración, estudio y equivalencia visual. Incluye la actualización ocular solicitada. Inicio pendiente de elección.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/DfTZ5PqO2Fd/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-23.jpg",
+          "thumb_alt": "Referencia original · Tirzepatida · dos señales, duración y resultados"
+        },
+        {
+          "slug": "r17-ref-27",
+          "titulo": "El azúcar que no cuentas porque te la tomas",
+          "info": "Reserva · prioridad baja · Propuesta para revisión de Fedra · Comparación 25 g / 63 g, consecuencias y remate de 441 g semanales. Dos recipientes iguales y un tercero para el total.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/De-JgY7tqYk/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-27.jpg",
+          "thumb_alt": "Referencia original · El azúcar que no cuentas porque te la tomas"
+        },
+        {
+          "slug": "r17-ref-28",
+          "titulo": "La grasa que pellizcas y la que está más adentro",
+          "info": "Reserva · prioridad baja · Propuesta para revisión de Fedra · Adaptación a grasa abdominal: contraste visual, consecuencias breves y regreso a los dos depósitos. Inicio pendiente de elección.",
+          "tipo": "md",
+          "categoria": "guion",
+          "link": "https://www.instagram.com/reel/De-JgY7tqYk/",
+          "grabado": false,
+          "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-28.jpg",
+          "thumb_alt": "Referencia original · La grasa que pellizcas y la que está más adentro"
+        }
+      ]
+    },
+    {
       "rec": "R16",
       "nombre": "Planeación de la próxima grabación",
       "fecha": "Por definir",
