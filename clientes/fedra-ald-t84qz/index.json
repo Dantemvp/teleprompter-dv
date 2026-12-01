@@ -256,7 +256,7 @@
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DgX5SimAZoP/",
-          "grabado": false,
+          "grabado": true,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-07.jpg",
           "thumb_alt": "Nutriólogo hablando a cámara",
           "hooks": [
