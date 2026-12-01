@@ -152,7 +152,8 @@
               "t": "Original",
               "g": "r17-05-original"
             }
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "r17-ref-01",
