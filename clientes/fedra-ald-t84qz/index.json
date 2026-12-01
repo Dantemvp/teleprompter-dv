@@ -117,7 +117,7 @@
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DgYDH2ixZC3/",
-          "grabado": false,
+          "grabado": true,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-01.jpg",
           "thumb_alt": "Entrenador junto al tablero de actividades",
           "hooks": [
