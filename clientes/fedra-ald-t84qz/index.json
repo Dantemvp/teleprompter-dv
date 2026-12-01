@@ -112,25 +112,37 @@
       "guiones": [
         {
           "slug": "r17-01",
-          "titulo": "Diez entrenamientos para perder grasa: ¿por cuál empiezo?",
-          "info": "Borrador para revisión · Quiero perder grasa. Llevo meses sin entrenar y tengo veinte minutos saliendo del trabajo. ¿Qué pondrías arriba?",
+          "titulo": "Entrenamientos para perder grasa",
+          "info": "Guion para revisión · (levantas la mancuerna) Entrenamientos para perder grasa que yo sí te recomiendo. Y los que no tanto.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DgYDH2ixZC3/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-01.jpg",
-          "thumb_alt": "Entrenador junto al tablero de actividades"
+          "thumb_alt": "Entrenador junto al tablero de actividades",
+          "hooks": [
+            "(levantas la mancuerna) Entrenamientos para perder grasa que yo sí te recomiendo. Y los que no tanto.",
+            "Correr es lo mejor para perder grasa. Falso. (pausa) Y la natación tampoco se salva.",
+            "El ejercicio más sobrevalorado para perder grasa, el más infravalorado y el único que yo no negocio.",
+            "Todos los doctores te recomiendan nadar. (pausa) Yo te digo por qué no basta."
+          ]
         },
         {
           "slug": "r17-05",
           "titulo": "Grasa visceral e inflamación",
-          "info": "Guion para revisión · Voz en off de Fedra. Por qué mirar la fuerza y la cintura durante el seguimiento.",
+          "info": "Guion para revisión · La grasa panzona produce más inflamación.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DeknKmGpGxJ/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-05.jpg",
-          "thumb_alt": "Mujer entrenando en una caminadora"
+          "thumb_alt": "Mujer entrenando en una caminadora",
+          "hooks": [
+            "La grasa panzona produce más inflamación.",
+            "Puedes tener musculito, entrenar diario y seguir inflamada por dentro. (te tocas el abdomen) Por esto.",
+            "Tú le llamas pancita. Yo como médico le llamo grasa visceral. Y no es lo mismo.",
+            "(te pasas la cinta por la cintura) Si este número pasa de ochenta, quédate."
+          ]
         },
         {
           "slug": "r17-ref-01",
@@ -145,47 +157,71 @@
         },
         {
           "slug": "r17-04",
-          "titulo": "Las calorías no lo son todo",
-          "info": "Borrador para revisión · Ya escogí. Este yogur tiene menos calorías.",
+          "titulo": "Las calorías no lo son todo · clones",
+          "info": "Guion para revisión · Yo quiero para desayunar dos huevos con dos tortillas y frijoles.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DdIUDTzNp8Y/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-04.jpg",
-          "thumb_alt": "Fresas en la portada de Amorasana"
+          "thumb_alt": "Fresas en la portada de Amorasana",
+          "hooks": [
+            "Yo quiero para desayunar dos huevos con dos tortillas y frijoles.",
+            "Ella está «a dieta». Yo no. (pausa) Adivina quién comió el doble de proteína.",
+            "¿Cuál de las dos va a estar buscando qué cenar a las once de la noche?",
+            "Yo como «mucho». Ella come «ligero». Y la que va a tener hambre es ella."
+          ]
         },
         {
           "slug": "r17-02",
-          "titulo": "Abdomen y grasa visceral",
-          "info": "Borrador para revisión · Fedra, ya entreno. Hasta siento el músculo cuando aprieto aquí, pero sigo sin ver que se me marque. ¿Me faltan abdominales?",
+          "titulo": "HIIT, polifenoles y grasa visceral",
+          "info": "Guion para revisión · ¿Quieres que se te marque el abdomen? Pues entonces ponte necia con eso. Necia en comer bien, en dormir bien, en dejar lo que te inflama… y en el entrenamiento, ni se diga.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/Df-8H_-go2F/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-02.jpg",
-          "thumb_alt": "Entrevista de Phitlosofía a Bea Boullosa"
+          "thumb_alt": "Entrevista de Phitlosofía a Bea Boullosa",
+          "hooks": [
+            "¿Quieres que se te marque el abdomen? Pues entonces ponte necia con eso. Necia en comer bien, en dormir bien, en dejar lo que te inflama… y en el entrenamiento, ni se diga.",
+            "Si tu HIIT dura una hora… no es HIIT.",
+            "Haces mil abdominales y la panza sigue. Porque la grasa que importa está detrás del músculo.",
+            "¿Quieres que se te marque el abdomen? Te digo con qué sí ponerte necia. Y no son las abdominales."
+          ]
         },
         {
           "slug": "r17-06",
-          "titulo": "¿Qué conviene reducir primero?",
-          "info": "Borrador para revisión · Si te enseño lo que cené ayer, ¿qué sería lo primero que me pedirías reducir? Hubo cerveza, refresco y salchichas.",
+          "titulo": "Lo que todos deberíamos dejar",
+          "info": "Guion para revisión · ¿Cuáles crees que sean esos alimentos que definitivamente todos deberíamos dejar de consumir?",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/Dd1en8gDiIa/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-06.jpg",
-          "thumb_alt": "Conductor en el estudio de Épicamente Podcast"
+          "thumb_alt": "Conductor en el estudio de Épicamente Podcast",
+          "hooks": [
+            "¿Cuáles crees que sean esos alimentos que definitivamente todos deberíamos dejar de consumir?",
+            "Si me preguntas qué dejar primero… (pausa) no es la tortilla.",
+            "El jamón del sándwich de tus hijos está en la misma lista que el tabaco. (pausa) Misma lista, no mismo riesgo.",
+            "Tú le llamas «una o dos cervecitas». Yo como médico le llamo menos volumen en tu cerebro."
+          ]
         },
         {
           "slug": "r17-03",
-          "titulo": "Hábitos para bajar de peso",
-          "info": "Borrador para revisión · Llego con hambre al súper, agarro un paquete para el camino y a veces me lo acabo antes de estacionarme en mi casa. ¿Por dónde empiezo?",
+          "titulo": "La fórmula",
+          "info": "Guion para revisión · Te dicen que bajar de peso es lo más simple del mundo. Y la fórmula sí es simple. Hacerla, no tanto. Lo que pasa es que a la industria del fitness y de la alimentación le encanta complicarla con rutinas nuevas, dietas con nombre nuevo, métodos nuevos, para al final decirte exactamente lo mismo.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DfDopPxMfL6/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-03.jpg",
-          "thumb_alt": "Creador al aire libre hablando de bajar de peso"
+          "thumb_alt": "Creador al aire libre hablando de bajar de peso",
+          "hooks": [
+            "Te dicen que bajar de peso es lo más simple del mundo. Y la fórmula sí es simple. Hacerla, no tanto. Lo que pasa es que a la industria del fitness y de la alimentación le encanta complicarla con rutinas nuevas, dietas con nombre nuevo, métodos nuevos, para al final decirte exactamente lo mismo.",
+            "La fórmula para perder grasa cabe en una servilleta. (la escribes) Lo que no cabe es por qué no te funciona.",
+            "Te voy a ahorrar diez dietas de moda. Todas dicen lo mismo con otro nombre.",
+            "Keto, vegana, la de la vecina… da casi lo mismo. (pausa) Menos una cosa."
+          ]
         },
         {
           "slug": "r17-ref-05",
@@ -200,179 +236,275 @@
         },
         {
           "slug": "r17-07",
-          "titulo": "Después de los 30, ¿qué cambió en mi cintura?",
-          "info": "Borrador para revisión · A ver, este pantalón cierra. El problema es que también quisiera respirar cuando me siento. ¿Qué pasó de mis veinte a mis treinta y tantos?",
+          "titulo": "Después de los 30",
+          "info": "Guion para revisión · ¿Por qué a las mujeres, después de los treinta, les cuesta tanto bajar la pancita?",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DgX5SimAZoP/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-07.jpg",
-          "thumb_alt": "Nutriólogo hablando a cámara"
+          "thumb_alt": "Nutriólogo hablando a cámara",
+          "hooks": [
+            "¿Por qué a las mujeres, después de los treinta, les cuesta tanto bajar la pancita?",
+            "Patricia, no es tu metabolismo. (pausa) Es todo lo demás.",
+            "Tu metabolismo a los treinta y cinco es casi el mismo que a los veinte. Entonces, ¿por qué la pancita?",
+            "(te abrochas el pantalón y no cierra) Antes de culparle al cumpleaños, escúchame."
+          ]
         },
         {
           "slug": "r17-09",
-          "titulo": "Errores durante el tratamiento con GLP-1",
-          "info": "Borrador para revisión · ¿Ya casi no tienes hambre con la inyección? Antes de que demos por hecho que todo va bien, cuéntame cuatro cosas.",
+          "titulo": "Errores con GLP-1",
+          "info": "Guion para revisión · Errores más comunes de la gente que está usando GLP-1.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DT1aVz2DvE0/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-09.jpg",
-          "thumb_alt": "Presentadora con materiales sobre GLP-1"
+          "thumb_alt": "Presentadora con materiales sobre GLP-1",
+          "hooks": [
+            "Errores más comunes de la gente que está usando GLP-1.",
+            "Si estás en tratamiento y tu pipí se ve así (levantas un vaso de té), tenemos que hablar.",
+            "Ya casi no comes nada con la inyección y estás feliz. (pausa) Ese es el error número dos.",
+            "¿Cuántos de estos errores cometes con tu tratamiento y nadie te dijo?"
+          ]
         },
         {
           "slug": "r17-10a",
-          "titulo": "Siete hábitos personales de alimentación y salud",
-          "info": "Borrador para revisión · Si abro tu bolsa antes de un día largo de consulta, ¿qué encuentro? · Fedra debe confirmar los ejemplos personales antes de grabar.",
+          "titulo": "Siete reglas de mi consulta",
+          "info": "Guion para revisión · Estos son siete motivos por los que yo dejo de llevar tu tratamiento. Y te los digo desde la primera consulta, para que quede muy claro.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DdISnmsgITD/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-10.jpg",
-          "thumb_alt": "Creador con una lista numerada al costado"
+          "thumb_alt": "Creador con una lista numerada al costado",
+          "hooks": [
+            "Estos son siete motivos por los que yo dejo de llevar tu tratamiento. Y te los digo desde la primera consulta, para que quede muy claro.",
+            "Hay pacientes a los que yo no les receto. (pausa) Y están en esta lista.",
+            "Si me mientes en consulta, no hay receta. Y es apenas la regla número uno.",
+            "«Doctora, sin dieta ni ejercicio, nomás la inyección.» (pausa) Regla número tres."
+          ]
         },
         {
           "slug": "r17-10b",
-          "titulo": "Siete cosas que saco de un plan en consulta",
-          "info": "Borrador para revisión · Siete cosas que saco de un plan cuando alguien se sienta enfrente y me dice «doctora, en papel estaba precioso».",
+          "titulo": "Siete cosas que tacho de tu plan",
+          "info": "Guion para revisión · (tomas el plumón) Siete cosas que yo tacho de tu plan en la primera consulta. Y si están en tu plan, fuera.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DdISnmsgITD/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-10.jpg",
-          "thumb_alt": "Creador con una lista numerada al costado"
+          "thumb_alt": "Creador con una lista numerada al costado",
+          "hooks": [
+            "(tomas el plumón) Siete cosas que yo tacho de tu plan en la primera consulta. Y si están en tu plan, fuera.",
+            "Si tu plan dice «desayuno de sartén» y entras a trabajar a las seis… ese plan ya fracasó.",
+            "Yo no te pregunto qué tienes prohibido. Te pregunto cuánto te toca. Y esto es lo primero que tacho.",
+            "(tomas el plumón) Siete cosas que tacho de tu plan en la primera consulta. La seis la tiene todo mundo."
+          ]
         },
         {
           "slug": "r17-13a",
-          "titulo": "Reacción · Esto yo no podía",
-          "info": "Guion para revisión · Fedra reacciona al testimonio del hombre que habla en el audio. Contrastar lo que cuenta de su vida con la predicción que hace sobre el peso de otras personas.",
+          "titulo": "Reacción · «Ser gordo es una mierda»",
+          "info": "Guion para revisión · 00:00–00:03 · «Ser gordo es una mierda.»",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DesmsqpxVSe/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-13.jpg",
-          "thumb_alt": "Mujer con vestido claro en la referencia de Diva Rosario"
+          "thumb_alt": "Mujer con vestido claro en la referencia de Diva Rosario",
+          "hooks": [
+            "00:00–00:03 · «Ser gordo es una mierda.»",
+            "«Ser gordo es una mierda», dice él. (pausa) Yo he pesado más de cien kilos. Déjame contestarle.",
+            "Este señor dice que con un solo día flaco cualquiera baja cien kilos. Le contesto como alguien que estuvo ahí.",
+            "En este video hay una frase que me dolió… y otra que es lo más cierto que he oído."
+          ]
         },
         {
           "slug": "r17-15",
-          "titulo": "Me cambió la cintura después de los 45. ¿Cuándo tendría sentido un GLP-1?",
-          "info": "Borrador para revisión · Pausa aquí. Si tienes cuarenta y tantos, de pronto el pantalón te aprieta de la cintura y estás oyendo esto, entiendo la pregunta que te viene: «¿entonces esa inyección es para mí?».",
+          "titulo": "Reacción · GLP-1 en la menopausia",
+          "info": "Guion para revisión · Esto del GLP-1 necesitas escucharlo completo.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DdXgHfBDpWv/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-15.jpg",
-          "thumb_alt": "Creadora presenta el tema de GLP-1 y menopausia"
+          "thumb_alt": "Creadora presenta el tema de GLP-1 y menopausia",
+          "hooks": [
+            "Esto del GLP-1 necesitas escucharlo completo.",
+            "Esto del GLP-1 necesitas escucharlo completo.",
+            "No es solo un medicamento para bajar de peso. (pausa) Y eso casi nunca te lo explican.",
+            "Una doctora dice que en la menopausia el GLP-1 «les va increíble». Te digo qué parte es cierta y qué parte yo no te prometo."
+          ]
         },
         {
           "slug": "r17-18",
-          "titulo": "¿Qué entró a la olla antes de que prendieras la estufa?",
-          "info": "Borrador para revisión · A esta pasta le pusieron un ingrediente antes de que yo prendiera la estufa. Te voy a enseñar todo lo que hice. A ver en qué momento lo encuentras.",
+          "titulo": "Bebidas energéticas",
+          "info": "Guion para revisión · (levantas una lata de espaldas) Hay un líquido que tu hígado resiente casi como el refresco, y que nadie ve como peligroso. Muy probablemente lo está tomando ahorita tu sobrino, tu amigo o tu hijo.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/Dfue77CgfrJ/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-18.jpg",
-          "thumb_alt": "Invitado al micrófono en la referencia sobre bebidas"
+          "thumb_alt": "Invitado al micrófono en la referencia sobre bebidas",
+          "hooks": [
+            "(levantas una lata de espaldas) Hay un líquido que tu hígado resiente casi como el refresco, y que nadie ve como peligroso. Muy probablemente lo está tomando ahorita tu sobrino, tu amigo o tu hijo.",
+            "(abres la lata) Tu hijo se toma esto antes del examen… y su hígado lo paga.",
+            "No te da energía. Te presta la de mañana. (pausa) Y tu hígado paga los intereses.",
+            "Esta lata puede traer más azúcar de la que la OMS recomienda en todo el día. Y la venden como «energía»."
+          ]
         },
         {
           "slug": "r17-13b",
-          "titulo": "¿Cuándo empezaste a quedarte en la banca?",
-          "info": "Guion para revisión · Una escena en el parque abre la conversación sobre las actividades que alguien quisiera retomar.",
+          "titulo": "Las limitaciones que asumiste como normales",
+          "info": "Guion para revisión · Vas al parque con tus hijos. Ellos se tiran al pasto y tú buscas con la mirada una banca. ¿Desde cuándo haces eso?",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DesmsqpxVSe/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-13.jpg",
-          "thumb_alt": "Mujer con vestido claro en la referencia de Diva Rosario"
+          "thumb_alt": "Mujer con vestido claro en la referencia de Diva Rosario",
+          "hooks": [
+            "Vas al parque con tus hijos. Ellos se tiran al pasto y tú buscas con la mirada una banca. ¿Desde cuándo haces eso?",
+            "¿Desde cuándo buscas la banca en vez de sentarte en el pasto con tus hijos?",
+            "Subes escaleras y te paras a la mitad, y ya ni te das cuenta. (pausa) Eso no es normal.",
+            "Hay cosas que dejaste de hacer tan despacito que ya ni las extrañas. Te digo cuáles."
+          ]
         },
         {
           "slug": "r17-12",
-          "titulo": "Cuando te acuestas y sigues en alerta",
-          "info": "Borrador para revisión · Me estoy cayendo de sueño en el sillón. Me acuesto, apago la luz… y de repente me acuerdo de todo lo que tengo que hacer mañana. ¿Por qué justo ahí?",
+          "titulo": "Dormir mal y vivir en alerta",
+          "info": "Guion para revisión · ¿Qué pasa cuando uno duerme mal?",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.tiktok.com/@aprendemosjuntosbbva/video/7290464421992762657",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-12.jpg",
-          "thumb_alt": "Marian Rojas Estapé en entrevista"
+          "thumb_alt": "Marian Rojas Estapé en entrevista",
+          "hooks": [
+            "¿Qué pasa cuando uno duerme mal?",
+            "Dormiste cinco horas y hoy se te antoja todo lo dulce. No es falta de voluntad: es tu hambre desregulada.",
+            "Tu cuerpo no está diseñado para vivir en alerta. Y tu cintura lo está cobrando.",
+            "Te acuestas, apagas la luz… y te acuerdas de todo lo que tienes que hacer mañana. Te explico qué pasa."
+          ]
         },
         {
           "slug": "r17-08",
           "titulo": "Pequeños hábitos",
-          "info": "Borrador para revisión · ¿Cuántas veces has dicho «el lunes cambio todo» y para el martes ya hasta se te olvidó qué ibas a cambiar? Te doy cuatro ideas. Escoge la que te resuelva algo mañana.",
+          "info": "Guion para revisión · Pequeños hábitos que sí te ayudan a perder grasa. Y el cuatro casi nadie lo hace.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DgQu8eBNyn3/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-08.jpg",
-          "thumb_alt": "Nutrióloga presenta pequeños hábitos"
+          "thumb_alt": "Nutrióloga presenta pequeños hábitos",
+          "hooks": [
+            "Pequeños hábitos que sí te ayudan a perder grasa. Y el cuatro casi nadie lo hace.",
+            "Diez minutos después de comer y tu glucosa ya no sube igual. Hábito número dos.",
+            "No necesitas cambiar todo el lunes. Necesitas estos cuatro.",
+            "El hábito que más te ayuda con el hambre no pasa en el gym. Pasa en tu cama."
+          ]
         },
         {
           "slug": "r17-19",
-          "titulo": "Me lleno antes de terminar el desayuno. ¿Qué me preparo?",
-          "info": "Borrador para revisión · Antes me acababa el desayuno. Ahora con la inyección, a la mitad ya siento que comí demasiado. ¿Qué me preparo? Van cinco ideas para que elijas según cómo amaneciste.",
+          "titulo": "Cinco desayunos si estás con GLP-1",
+          "info": "Guion para revisión · Top cinco desayunos si estás en tratamiento con GLP-1.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DVtDHZJDYah/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-19.jpg",
-          "thumb_alt": "Karina Grau con cinco desayunos para el tratamiento"
+          "thumb_alt": "Karina Grau con cinco desayunos para el tratamiento",
+          "hooks": [
+            "Top cinco desayunos si estás en tratamiento con GLP-1.",
+            "Ya no te acabas el desayuno con la inyección. Bien. Pero si desayunas puro café, vas a perder músculo.",
+            "Cinco desayunos para cuando el tratamiento te quita el hambre… y tu músculo sigue pidiendo proteína.",
+            "Si estás en tratamiento y desayunas puro café, guarda esto."
+          ]
         },
         {
           "slug": "r17-17",
-          "titulo": "La báscula sigue igual, pero ahora cargo más",
-          "info": "Borrador para revisión · Llevo semanas entrenando y peso exactamente lo mismo. Ya estaba pensando en meterle otra media hora a la caminadora. ¿Tú qué harías?",
+          "titulo": "Recomposición corporal",
+          "info": "Guion para revisión · Si quiero perder grasa, ¿no es mejor correr?",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DfXJXrkkixa/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-17.jpg",
-          "thumb_alt": "Lucía Aguado frente al micrófono"
+          "thumb_alt": "Lucía Aguado frente al micrófono",
+          "hooks": [
+            "Si quiero perder grasa, ¿no es mejor correr?",
+            "Si corres para perder grasa y la báscula no se mueve… estás corriendo en la dirección equivocada.",
+            "En recomposición, el cardio es el complemento. No el protagonista.",
+            "«Peso lo mismo que hace un mes», me dice. Le pregunté qué mancuerna carga. Ahí estaba la respuesta."
+          ]
         },
         {
           "slug": "r17-16",
-          "titulo": "¿Por qué mi doctora me pregunta qué como si ya voy con una nutrióloga?",
-          "info": "Borrador para revisión · Porque si te receté un medicamento y ahora a medio desayuno ya te sientes llenísima, necesito enterarme. Mira, ayer podías comerte tus huevos y tu tortilla. Hoy llevas dos bocados y estás apartando el plato. ¿Desde cuándo pasa? ¿También con los líquidos? ¿Te da náusea o simplemente te llenas antes?",
+          "titulo": "Los médicos sí deben hablar de nutrición",
+          "info": "Guion para revisión · (lees el comentario en pantalla) «Los doctores no deben hablar de nutrición porque no saben de nutrición.» Este comentario me llega.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DdluO-4BJJY/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-16.jpg",
-          "thumb_alt": "Dr. Mauricio González sobre nutrición en consulta"
+          "thumb_alt": "Dr. Mauricio González sobre nutrición en consulta",
+          "hooks": [
+            "(lees el comentario en pantalla) «Los doctores no deben hablar de nutrición porque no saben de nutrición.» Este comentario me llega.",
+            "«Los doctores no saben de nutrición.» (pausa) Algunos no. Te digo por qué igual debemos hablar de ella.",
+            "Yo sé que tus encías afectan tu diabetes. Y aun así no te hago una limpieza dental. Te explico.",
+            "Si tu médico nunca te pregunta qué comes, te está debiendo una pregunta."
+          ]
         },
         {
           "slug": "r17-11",
-          "titulo": "Náuseas y estreñimiento al empezar un GLP-1",
-          "info": "Borrador para revisión · Ibas por el tercer bocado y tuviste que soltar el tenedor. ¿Te empezó a pasar después de la inyección? Con estos medicamentos puedes sentirte llena antes y a algunas personas les da náusea, sobre todo al empezar o al cambiar la dosis.",
+          "titulo": "Efectos digestivos del GLP-1",
+          "info": "Guion para revisión · Entre otras cosas, los GLP-1 hacen tres. Tu estómago se vacía más lento, tus antojos bajan porque tu cerebro se calma, y la comida muy calórica deja de llamarte tanto la atención.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DSkXRajjuoa/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-11.jpg",
-          "thumb_alt": "Dr. Mauricio González presenta el tema de GLP-1"
+          "thumb_alt": "Dr. Mauricio González presenta el tema de GLP-1",
+          "hooks": [
+            "Entre otras cosas, los GLP-1 hacen tres. Tu estómago se vacía más lento, tus antojos bajan porque tu cerebro se calma, y la comida muy calórica deja de llamarte tanto la atención.",
+            "Casi la mitad de las personas en los estudios tuvo náusea con estos medicamentos. Y casi nadie te dice cómo evitarla.",
+            "Tu estómago se vacía más lento con la inyección. Por eso te pasa esto al tercer bocado.",
+            "Náusea, diarrea, estreñimiento… ¿cuál te tocó a ti? Te digo qué hacer con cada uno."
+          ]
         },
         {
           "slug": "r17-20",
-          "titulo": "Ya le puse pollo. ¿Dónde está la fibra en mis tacos?",
-          "info": "Borrador para revisión · Si yo te pregunto dónde está la proteína en estos tacos, seguro me señalas el pollo antes de que termine la pregunta. Ahora dime: ¿dónde está la fibra?",
+          "titulo": "Fibra",
+          "info": "Guion para revisión · Si quieres perder grasa pero tu único enfoque es la proteína, te tengo que decir que te estás equivocando.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DUjb4LYEcIt/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-20.jpg",
-          "thumb_alt": "Dr. Patricio Ochoa presenta el tema de la fibra"
+          "thumb_alt": "Dr. Patricio Ochoa presenta el tema de la fibra",
+          "hooks": [
+            "Si quieres perder grasa pero tu único enfoque es la proteína, te tengo que decir que te estás equivocando.",
+            "Todo mundo cuenta proteína. Nadie cuenta fibra. Y por eso a las once ya andas buscando qué comer.",
+            "La proteína construye. La fibra regula. Y tú nada más estás contando una.",
+            "Tu intestino ya produce la hormona que inspiró los medicamentos para la obesidad. Y la alimentas con esto. (levantas los frijoles)"
+          ]
         },
         {
           "slug": "r17-21",
-          "titulo": "¿Por qué sí pagaría más por una pantalla y me la pienso en el súper?",
-          "info": "Borrador para revisión · ¿Has visto lo rápido que hacemos cuentas enfrente de una tele? «Por la diferencia me llevo la grande. Mira nomás cómo se ve». Llegas al pasillo del súper, ves que un paquete cuesta un poquito más y ahí sí lo regresas al estante.",
+          "titulo": "La comida no es un gasto",
+          "info": "Guion para revisión · Tú no tienes que pensar en la comida como un gasto, sino como una inversión.",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/Df2ORVPiWgm/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-21.jpg",
-          "thumb_alt": "Ilustración de un corazón con una etiqueta de precio"
+          "thumb_alt": "Ilustración de un corazón con una etiqueta de precio",
+          "hooks": [
+            "Tú no tienes que pensar en la comida como un gasto, sino como una inversión.",
+            "Por cuatro mil pesos te llevas la tele grande sin pensarlo. Por cien pesos en el súper, lo piensas tres veces.",
+            "La comida no es un gasto. Y te lo voy a demostrar con tu tele.",
+            "Lo que hoy no gastas en comida, mañana lo gastas en la farmacia."
+          ]
         },
         {
           "slug": "r17-ref-07",
@@ -387,14 +519,20 @@
         },
         {
           "slug": "r17-22",
-          "titulo": "¿De dónde sale la placa que se forma en las arterias?",
-          "info": "Borrador para revisión · Espérame aquí. Si ayer cenaste tortillas y al oír esto te imaginaste que un pedazo de esa cena acabó pegado en tu arteria, mira este dibujo.",
+          "titulo": "Reacción · ¿La grasa de las arterias viene de los carbohidratos?",
+          "info": "Guion para revisión · «La grasa que te tapa las arterias y te da infartos no viene de la grasa que comes, viene de los carbohidratos que sobran.»",
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DfU5fkkoLdZ/",
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-22.jpg",
-          "thumb_alt": "Invitado del podcast frente al micrófono hablando de las arterias"
+          "thumb_alt": "Invitado del podcast frente al micrófono hablando de las arterias",
+          "hooks": [
+            "«La grasa que te tapa las arterias y te da infartos no viene de la grasa que comes, viene de los carbohidratos que sobran.»",
+            "Este señor dice que la grasa no tapa tus arterias. (pausa) Tiene una parte de razón y una parte que te puede infartar.",
+            "«Deja de comer grasa y te salen piedras en la vesícula.» (pausa) Medio cierto. Y la otra mitad es peligrosa.",
+            "La grasa que tapa tus arterias, ¿viene de la carne o del pan? Respuesta corta: de los dos."
+          ]
         },
         {
           "slug": "r17-14",
