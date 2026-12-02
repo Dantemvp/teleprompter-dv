@@ -6,7 +6,7 @@
       "nombre": "Productos · un video por producto",
       "fecha": "Por definir",
       "locacion": "Consultorio",
-      "ventana": "11 videos · uno por producto · cuatro categorías",
+      "ventana": "11 videos de producto · 2 extras · cuatro categorías",
       "timeline": [
         {
           "titulo": "CONTORNO DE OJOS",
@@ -42,6 +42,14 @@
             "prod-11"
           ],
           "nota": "Productos de la categoría en el escritorio. Fotos y pantallas verdes según el formato de cada guion."
+        },
+        {
+          "titulo": "Videos extra",
+          "slugs": [
+            "prod-extra-01",
+            "prod-extra-02"
+          ],
+          "nota": "Orgánicos con referencia. Para la cerveza, una lata o botella en mano."
         },
         {
           "titulo": "Versión anterior por categoría (rechazada)",
@@ -176,6 +184,30 @@
           "grabado": false,
           "hooks": [
             "(te quitas la toalla del hombro) Te bañas, sales al calor o al gym, y al ratito ya sientes que hueles."
+          ]
+        },
+        {
+          "slug": "prod-extra-01",
+          "titulo": "La cerveza",
+          "info": "Extra · 0:40–0:50 · basado en el reel de referencia",
+          "tipo": "md",
+          "categoria": "guion",
+          "grabado": false,
+          "link": "https://www.instagram.com/share/_8iPcJx8w",
+          "hooks": [
+            "(levantas una cerveza) En mi opinión, la bebida alcohólica que más le pega a tu salud... es la famosa cerveza."
+          ]
+        },
+        {
+          "slug": "prod-extra-02",
+          "titulo": "Efectos adversos que no vienen en los libros",
+          "info": "Extra · 0:30–0:40 · basado en el reel de referencia",
+          "tipo": "md",
+          "categoria": "guion",
+          "grabado": false,
+          "link": "https://www.instagram.com/share/BAcOwIVC62",
+          "hooks": [
+            "Muchas de mis pacientes en tratamiento con inyectables para el control de peso sufren estos efectos adversos."
           ]
         },
         {
