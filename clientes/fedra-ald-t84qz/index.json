@@ -207,7 +207,8 @@
           "link": "https://www.instagram.com/share/_8iPcJx8w",
           "hooks": [
             "(levantas una cerveza) En mi opinión, la bebida alcohólica que más le pega a tu salud... es la famosa cerveza."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-extra-02",
