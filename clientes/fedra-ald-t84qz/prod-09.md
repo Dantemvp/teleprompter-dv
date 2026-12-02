@@ -25,7 +25,11 @@ DRA: Lo acompaña un exfoliante suavecito que quita las células muertas sin mal
 DRA: Y glicerina, que ayuda a que la piel no se reseque con la limpieza.
 // PANTALLA — Glicerina · evita resequedad
 
-## Escena 06 · Cierre
+## Escena 06 · Aplicación
+
+DRA: Con la piel mojada, haces espuma entre las manos, masajeas en la cara o en la espalda y enjuagas bien. Mañana y noche, y si en algún momento sientes la piel irritada, déjalo en una vez al día.
+
+## Escena 07 · Cierre
 
 DRA: Lo tenemos en Farmacia Aldama, porque aquí solo entra lo de grado dermatológico premium.
 // PANTALLA — Farmacia Aldama · grado dermatológico premium

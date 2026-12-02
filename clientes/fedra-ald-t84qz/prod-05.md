@@ -25,7 +25,11 @@ DRA: Lleva glicerina, que atrae agua a la piel y la hidrata sin engrasarla.
 DRA: La marca la describe como oil-free, y se siente ligerita y suave.
 // PANTALLA — Oil-free
 
-## Escena 06 · Cierre
+## Escena 06 · Aplicación
+
+DRA: Se pone sobre la cara limpia, mañana y noche, con más cuidado en las zonas que se sienten sensibles. Cada piel es distinta, así que si alguna zona se irrita, bájale a la frecuencia.
+
+## Escena 07 · Cierre
 
 DRA: Es parte de lo que tenemos en Farmacia Aldama, donde solo hay productos de grado dermatológico premium.
 // PANTALLA — Farmacia Aldama · grado dermatológico premium

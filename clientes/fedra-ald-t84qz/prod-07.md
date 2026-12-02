@@ -30,7 +30,11 @@ DRA: Trae un prebiótico, que la marca incluye para cuidar el equilibrio natural
 DRA: Y extracto de nenúfar, una flor acuática que la marca usa para hidratar y refrescar.
 // PANTALLA — Extracto de nenúfar · hidrata
 
-## Escena 07 · Cierre
+## Escena 07 · Aplicación
+
+DRA: Después de rasurarte, te enjuagas, te secas y lo extiendes en la cara y el cuello. Los días que no te rasuras, también te sirve como tu hidratante.
+
+## Escena 08 · Cierre
 
 DRA: Para ellos también tenemos opciones en Farmacia Aldama, todas de grado dermatológico premium.
 // PANTALLA — Farmacia Aldama · grado dermatológico premium

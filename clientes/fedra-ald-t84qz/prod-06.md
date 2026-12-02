@@ -25,9 +25,9 @@ DRA: Lleva aceite de rosa mosqueta, rico en ácidos grasos, que nutre la piel.
 DRA: Y centella asiática, una planta que calma la piel y la ayuda a recuperarse.
 // PANTALLA — Centella asiática · calma
 
-## Escena 06 · Cómo se usa
+## Escena 06 · Aplicación
 
-DRA: (levantas también una crema) Va antes de tu crema hidratante. La crema hidrata, y la marca le da a este sérum un efecto tensor.
+DRA: (levantas también una crema) Va sobre la cara limpia y antes de tu crema hidratante: unas gotitas, extendidas hacia arriba, en mejillas, papada y cuello. Puede ser de día o de noche, y la marca le da un efecto tensor.
 
 ## Escena 07 · Cierre
 

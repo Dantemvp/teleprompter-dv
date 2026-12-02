@@ -27,7 +27,7 @@ DRA: Además trae ácido hialurónico, que retiene agua en la piel y deja el con
 
 ## Escena 06 · Aplicación
 
-DRA: (enseñas la punta metálica) Trae una puntita metálica para aplicarlo, sirve para todo tipo de piel y se usa de día y de noche.
+DRA: (enseñas la punta metálica) Trae una puntita metálica para aplicarlo y sirve para todo tipo de piel. Se usa mañana y noche: poquito, debajo del ojo, y lo extiendes a toquecitos con el dedo anular, sin jalar la piel.
 
 ## Escena 07 · Cierre
 

@@ -27,7 +27,7 @@ DRA: Y glicerina, que atrae agua a la piel y la mantiene hidratada. Con eso la z
 
 ## Escena 06 · Aplicación
 
-DRA: (enseñas la punta metálica) Trae una puntita metálica que se siente fresca al ponerla, y con eso la aplicas directo debajo del ojo.
+DRA: (enseñas la punta metálica) Trae una puntita metálica que se siente fresca. Con la cara limpia, una o dos veces al día, pones poquito en el hueso debajo del ojo y lo extiendes a toquecitos con el dedo anular, de adentro hacia afuera, sin jalar la piel.
 
 ## Escena 07 · Cierre
 

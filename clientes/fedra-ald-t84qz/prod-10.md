@@ -24,7 +24,11 @@ DRA: Se usa en cara, en cuerpo y también en la zona íntima, y la marca lo desc
 DRA: Viene en botella de un litro con dosificador, y la marca dice que su fórmula es biodegradable.
 // PANTALLA — 1 L · fórmula biodegradable
 
-## Escena 06 · Cierre
+## Escena 06 · Aplicación
+
+DRA: Con la piel mojada, pones poquito, masajeas suave sin tallar y enjuagas. Lo puedes usar diario, en cara y cuerpo, y en la zona íntima solo por fuera.
+
+## Escena 07 · Cierre
 
 DRA: Es de los básicos que tenemos en Farmacia Aldama, y como todo aquí, de grado dermatológico premium.
 // PANTALLA — Farmacia Aldama · grado dermatológico premium

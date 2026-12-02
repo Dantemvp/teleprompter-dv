@@ -25,7 +25,11 @@ DRA: Lleva glicerina como segundo ingrediente, que atrae agua a la piel y la man
 DRA: La marca la hace para tres cosas: arrugas, firmeza y luminosidad. Es una crema, en tarro de quince mililitros.
 // PANTALLA — Arrugas · firmeza · luminosidad
 
-## Escena 06 · Cierre
+## Escena 06 · Aplicación
+
+DRA: Con la cara limpia, una o dos veces al día, pones poquito en el hueso debajo del ojo y lo extiendes a toquecitos con el dedo anular, de adentro hacia afuera, sin jalar la piel.
+
+## Escena 07 · Cierre
 
 DRA: Es de las marcas francesas que tenemos en Farmacia Aldama, donde todo es de grado dermatológico premium.
 // PANTALLA — Farmacia Aldama · grado dermatológico premium

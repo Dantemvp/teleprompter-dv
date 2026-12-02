@@ -35,7 +35,11 @@ DRA: Y una forma suave de vitamina A, que la marca incluye para la textura de la
 DRA: La marca lo hace para luminosidad, textura y la apariencia de las líneas finas. Y encima siempre va el protector solar.
 // PANTALLA — Luminosidad · textura · líneas finas
 
-## Escena 08 · Cierre
+## Escena 08 · Aplicación
+
+DRA: (agitas el frasco) Lo agitas, pones unas gotitas en la cara limpia y lo extiendes con suaves toquecitos, antes de tu crema. Si lo usas de día, encima siempre tu protector solar. Y si tu piel es muy sensible, empieza unos días a la semana.
+
+## Escena 09 · Cierre
 
 DRA: Lo encuentras en Farmacia Aldama, donde solo trabajamos con grado dermatológico premium.
 // PANTALLA — Farmacia Aldama · grado dermatológico premium

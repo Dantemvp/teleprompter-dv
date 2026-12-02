@@ -29,7 +29,11 @@ DRA: Y zinc, un mineral que se usa mucho en fórmulas para piel grasa.
 
 DRA: Es un gel ligerito, que no se siente pesado ni grasoso. La marca lo hace para bajarle al brillo y a la grasa.
 
-## Escena 07 · Cierre
+## Escena 07 · Aplicación
+
+DRA: Se aplica una capa delgadita sobre la cara limpia, en la mañana, en la noche o en las dos. En la mañana, encima va tu protector solar. Y cada piel es distinta: si sientes que te reseca, úsalo una vez al día y ve subiendo.
+
+## Escena 08 · Cierre
 
 DRA: Lo tenemos en Farmacia Aldama. Aquí solo manejamos grado dermatológico premium.
 // PANTALLA — Farmacia Aldama · grado dermatológico premium

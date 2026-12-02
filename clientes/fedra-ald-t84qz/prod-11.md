@@ -20,9 +20,9 @@ DRA: Trae un complejo que la marca llama probiótico antiolor: ayuda a que el ol
 DRA: Tiene pH fisiológico, cercano al de la piel, y la marca lo hace pensando en piel sensible.
 // PANTALLA — pH fisiológico · piel sensible
 
-## Escena 05 · Cómo se usa
+## Escena 05 · Aplicación
 
-DRA: Lo usas en la regadera como tu gel de siempre, y la marca dice que su efecto desodorante dura veinticuatro horas. Ojo, no sustituye tu desodorante: después te pones el tuyo.
+DRA: En la regadera lo usas como tu gel de siempre: espuma, masajeas en axilas, pies o donde lo necesites, y enjuagas. La marca dice que su efecto desodorante dura veinticuatro horas, pero ojo, no sustituye tu desodorante: después te pones el tuyo.
 // PANTALLA — Desodorante 24 h, según la marca · se usa con tu desodorante
 
 ## Escena 06 · Cierre
