@@ -64,7 +64,7 @@
           "categoria": "contorno",
           "grabado": false,
           "hooks": [
-            "(levantas el Melatogen) Este es Melatogen, de HD Cosmetic Efficiency. Es un contorno de ojos en emulsión, pensado para la mirada cansada: la de cuando duermes poco y amaneces con los ojos apagados."
+            "(te tocas debajo del ojo) Cuando duermes poco, lo primero que te delata son los ojos. Amaneces con la mirada apagada y por más corrector que te pongas, se nota."
           ]
         },
         {
@@ -75,7 +75,7 @@
           "categoria": "contorno",
           "grabado": false,
           "hooks": [
-            "(levantas el Melan TXA) Este es Melan TXA, de HD Cosmetic Efficiency. Es un contorno de ojos en emulsión para ojeras y bolsitas."
+            "(señalas las fotos detrás de ti) Hay dos ojeras que vemos todo el tiempo: la café, que es pigmentada, y la moradita, que es vascular, porque ahí la piel es tan delgada que se transparentan los vasitos."
           ]
         },
         {
@@ -86,7 +86,7 @@
           "categoria": "contorno",
           "grabado": false,
           "hooks": [
-            "(levantas la caja de Filorga) Esta es la NCEF-Reverse Eyes, de Filorga, una marca francesa que nació en la medicina estética. Es una crema de ojos multicorrección."
+            "(te señalas el párpado) Las primeras líneas casi siempre salen alrededor de los ojos. La piel de los párpados es la más delgada de todo el cuerpo y se mueve todo el día, porque parpadeas miles de veces."
           ]
         },
         {
@@ -97,7 +97,7 @@
           "categoria": "hidratantes",
           "grabado": false,
           "hooks": [
-            "(señalas la foto detrás de ti y luego levantas el Acnipure) Este es Acnipure Control Gel, de HD Cosmetic Efficiency. Es un gel para piel grasa, la que a mediodía ya brilla y tiene los poros tapados."
+            "(señalas la foto detrás de ti) A mediodía ya brillas, los poros se tapan a cada rato y sientes la cara pesada. Así se comporta la piel grasa."
           ]
         },
         {
@@ -108,7 +108,7 @@
           "categoria": "hidratantes",
           "grabado": false,
           "hooks": [
-            "(levantas el Keroseb) Este es Keroseb, de HD Cosmetic Efficiency. Es una emulsión ligera para piel grasa y sensible, la que no tolera cremas pesadas."
+            "(te tocas la frente y la nariz) Hay pieles que brillan en la zona T, pero al mismo tiempo se sienten sensibles, y con una crema pesada se ponen incómodas."
           ]
         },
         {
@@ -119,7 +119,7 @@
           "categoria": "hidratantes",
           "grabado": false,
           "hooks": [
-            "(levantas el Epilift) Este es Epilift, de HD Cosmetic Efficiency. Es un sérum en gel fluido para la piel que empieza a perder firmeza."
+            "(te tocas la mejilla) Con los años la piel pierde firmeza, sobre todo en mejillas y papada, y la crema de siempre ya no se siente suficiente."
           ]
         },
         {
@@ -130,7 +130,7 @@
           "categoria": "hidratantes",
           "grabado": false,
           "hooks": [
-            "(levantas el Hydra Shave) Este es Hydra Shave, de pbt skinlab. Es una crema gel facial tres en uno, pensada para el hombre que se rasura."
+            "(volteas hacia el hombre que se rasura detrás de ti) Después del rastrillo la cara queda roja y ardida, y si encima te pones loción con alcohol, arde más."
           ]
         },
         {
@@ -141,7 +141,7 @@
           "categoria": "antioxidantes",
           "grabado": false,
           "hooks": [
-            "(levantas el NOX+ Biboost) Este es NOX+ Biboost, de HD Cosmetic Efficiency. Es un concentrado antioxidante para piel apagada."
+            "(te tocas la mejilla) Duermes bien, tomas agua, y aun así la piel se ve apagada. El sol, el estrés y la contaminación la desgastan todos los días."
           ]
         },
         {
@@ -152,7 +152,7 @@
           "categoria": "dermolimpiadores",
           "grabado": false,
           "hooks": [
-            "(levantas el Sebiaclear) Este es el Gel Moussant Sebiaclear, de SVR, un laboratorio dermatológico francés. Es un gel limpiador que hace espuma, para piel grasa y sensible."
+            "(te señalas la espalda) Los poros tapados no solo salen en la cara: la espalda y el pecho también se llenan, y casi nadie los cuida."
           ]
         },
         {
@@ -174,7 +174,7 @@
           "categoria": "dermolimpiadores",
           "grabado": false,
           "hooks": [
-            "(levantas el Spirial) Este es Spirial Deo-Douche, de SVR. Es un gel de baño desodorante, para el calor, el gym o los días largos."
+            "(te quitas la toalla del hombro) Te bañas, sales al calor o al gym, y al ratito ya sientes que hueles."
           ]
         },
         {

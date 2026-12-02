@@ -1,13 +1,14 @@
 # NCEF-Reverse Eyes
 
-## Escena 01 · Qué es
+## Escena 01 · Síntoma
 
-DRA: (levantas la caja de Filorga) Esta es la NCEF-Reverse Eyes, de Filorga, una marca francesa que nació en la medicina estética. Es una crema de ojos multicorrección.
+DRA: (te señalas el párpado) Las primeras líneas casi siempre salen alrededor de los ojos. La piel de los párpados es la más delgada de todo el cuerpo y se mueve todo el día, porque parpadeas miles de veces.
+// PANTALLA — Las primeras líneas
+
+## Escena 02 · El producto
+
+DRA: (levantas la caja de Filorga) Por eso existen cremas solo para esa zona, como la NCEF-Reverse Eyes de Filorga, una marca francesa que nació en la medicina estética.
 // PANTALLA — NCEF-Reverse Eyes · Filorga París
-
-## Escena 02 · Por qué una crema de ojos
-
-DRA: (te señalas el párpado) La piel de los párpados es la más delgada de todo el cuerpo, y se mueve todo el día porque parpadeas miles de veces. Por eso ahí se marcan pronto las líneas y por eso lleva una fórmula aparte.
 
 ## Escena 03 · Complejo NCEF
 
@@ -26,8 +27,8 @@ DRA: La marca la hace para tres cosas: arrugas, firmeza y luminosidad. Es una cr
 
 ## Escena 06 · Cierre
 
-DRA: NCEF-Reverse Eyes, de Filorga. Hecha en Francia.
-// PANTALLA — NCEF-Reverse Eyes · 15 ml
+DRA: Es de las marcas francesas que tenemos en Farmacia Aldama, donde todo es de grado dermatológico premium.
+// PANTALLA — Farmacia Aldama · grado dermatológico premium
 
 // ✱ FORMATO — Catálogo. Fedra con la caja plateada de Filorga; al hablar de los párpados se señala el ojo.
 // ✱ INGREDIENTES — Glicerina (2.º) y el complejo NCEF de la marca (mezcla de vitaminas, aminoácidos y ácido hialurónico).

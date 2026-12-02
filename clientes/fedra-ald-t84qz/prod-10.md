@@ -4,9 +4,9 @@
 
 DRA: (ves a la persona que se talla la cara con jabón de manos) El jabón de manos está hecho para las manos. En la cara, sobre todo si es seca o sensible, puede dejarla tirante.
 
-## Escena 02 · Qué es
+## Escena 02 · El producto
 
-DRA: (levantas el Topialyse) Este es el Gel Lavant Topialyse, de SVR. Es un limpiador suave para piel seca, sensible o que se irrita fácil.
+DRA: (levantas el Topialyse) Para esa piel está el Gel Lavant Topialyse, de SVR, un limpiador suave para piel seca, sensible o que se irrita fácil.
 // PANTALLA — Gel Lavant Topialyse · SVR
 
 ## Escena 03 · Glicerina
@@ -26,8 +26,8 @@ DRA: Viene en botella de un litro con dosificador, y la marca dice que su fórmu
 
 ## Escena 06 · Cierre
 
-DRA: Gel Lavant Topialyse, de SVR. Un litro, hecho en Francia.
-// PANTALLA — Topialyse · 1 L
+DRA: Es de los básicos que tenemos en Farmacia Aldama, y como todo aquí, de grado dermatológico premium.
+// PANTALLA — Farmacia Aldama · grado dermatológico premium
 
 // ✱ FORMATO — Catálogo con la idea de Dante: al inicio, una persona se talla la cara con jabón de manos mientras Fedra la ve; luego Fedra presenta el producto.
 // ✱ INGREDIENTES — Glicerina, el ingrediente hidratante de su fórmula.

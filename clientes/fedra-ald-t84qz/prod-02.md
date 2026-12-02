@@ -1,14 +1,14 @@
 # Melan TXA
 
-## Escena 01 · Qué es
+## Escena 01 · Síntoma
 
-DRA: (levantas el Melan TXA) Este es Melan TXA, de HD Cosmetic Efficiency. Es un contorno de ojos en emulsión para ojeras y bolsitas.
-// PANTALLA — Melan TXA · contorno de ojos · HD Cosmetic Efficiency
-
-## Escena 02 · Los dos tipos
-
-DRA: (señalas las fotos detrás de ti) Está pensado para las dos ojeras más comunes: la café, que es pigmentada, y la moradita, que es vascular, porque ahí la piel es tan delgada que se transparentan los vasitos.
+DRA: (señalas las fotos detrás de ti) Hay dos ojeras que vemos todo el tiempo: la café, que es pigmentada, y la moradita, que es vascular, porque ahí la piel es tan delgada que se transparentan los vasitos.
 // PANTALLA — Pigmentada · Vascular
+
+## Escena 02 · El producto
+
+DRA: (levantas el Melan TXA) Para las dos está pensado Melan TXA, de HD Cosmetic Efficiency, un contorno de ojos en emulsión.
+// PANTALLA — Melan TXA · contorno de ojos · HD Cosmetic Efficiency
 
 ## Escena 03 · Ácido tranexámico
 
@@ -31,8 +31,8 @@ DRA: (enseñas la punta metálica) Trae una puntita metálica para aplicarlo, si
 
 ## Escena 07 · Cierre
 
-DRA: Melan TXA, de HD Cosmetic Efficiency. Veinte mililitros para la ojera café y la moradita.
-// PANTALLA — Melan TXA · 20 ml · día y noche
+DRA: En Farmacia Aldama solo manejamos productos de grado dermatológico premium, y este es uno de ellos.
+// PANTALLA — Farmacia Aldama · grado dermatológico premium
 
 // ✱ FORMATO — Catálogo con dos fotos detrás de Fedra: una ojera café y una moradita, que señala al explicar.
 // ✱ INGREDIENTES — Cafeína (7.º), ácido tranexámico (8.º) y ácido hialurónico (9.º).

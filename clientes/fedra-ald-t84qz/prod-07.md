@@ -1,34 +1,39 @@
 # Hydra Shave 3 en 1
 
-## Escena 01 · Qué es
+## Escena 01 · Síntoma
 
-DRA: (levantas el Hydra Shave) Este es Hydra Shave, de pbt skinlab. Es una crema gel facial tres en uno, pensada para el hombre que se rasura.
+DRA: (volteas hacia el hombre que se rasura detrás de ti) Después del rastrillo la cara queda roja y ardida, y si encima te pones loción con alcohol, arde más.
+// PANTALLA — Después del rastrillo
+
+## Escena 02 · El producto
+
+DRA: (levantas el Hydra Shave) Para eso está Hydra Shave, de pbt skinlab, una crema gel facial tres en uno pensada para el hombre que se rasura.
 // PANTALLA — Hydra Shave 3 en 1 · pbt skinlab
 
-## Escena 02 · Tres en uno
+## Escena 03 · Tres en uno
 
 DRA: Hace tres cosas: funciona como aftershave, hidrata, y la marca lo describe como antifatiga.
 // PANTALLA — Aftershave · hidratante · antifatiga
 
-## Escena 03 · Bisabolol
+## Escena 04 · Bisabolol
 
 DRA: Lleva bisabolol, un calmante que también está en la manzanilla. Ayuda con la irritación después del rastrillo.
 // PANTALLA — Bisabolol · calma
 
-## Escena 04 · Prebiótico
+## Escena 05 · Prebiótico
 
 DRA: Trae un prebiótico, que la marca incluye para cuidar el equilibrio natural de la piel.
 // PANTALLA — Prebiótico · equilibrio de la piel
 
-## Escena 05 · Nenúfar
+## Escena 06 · Nenúfar
 
 DRA: Y extracto de nenúfar, una flor acuática que la marca usa para hidratar y refrescar.
 // PANTALLA — Extracto de nenúfar · hidrata
 
-## Escena 06 · Cierre
+## Escena 07 · Cierre
 
-DRA: Hydra Shave tres en uno, de pbt skinlab. Cincuenta mililitros, para piel sensible, normal o mixta.
-// PANTALLA — Hydra Shave · 50 ml · piel sensible
+DRA: Para ellos también tenemos opciones en Farmacia Aldama, todas de grado dermatológico premium.
+// PANTALLA — Farmacia Aldama · grado dermatológico premium
 
 // ✱ FORMATO — Catálogo. Un hombre se rasura detrás de Fedra en el lavabo mientras ella presenta el producto.
 // ✱ INGREDIENTES — Bisabolol, prebiótico y extracto de nenúfar, los que destaca la caja.

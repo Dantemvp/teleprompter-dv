@@ -1,33 +1,38 @@
 # Epilift Sérum
 
-## Escena 01 · Qué es
+## Escena 01 · Síntoma
 
-DRA: (levantas el Epilift) Este es Epilift, de HD Cosmetic Efficiency. Es un sérum en gel fluido para la piel que empieza a perder firmeza.
+DRA: (te tocas la mejilla) Con los años la piel pierde firmeza, sobre todo en mejillas y papada, y la crema de siempre ya no se siente suficiente.
+// PANTALLA — Menos firmeza
+
+## Escena 02 · El producto
+
+DRA: (levantas el Epilift) Para esa etapa está Epilift, de HD Cosmetic Efficiency, un sérum en gel fluido.
 // PANTALLA — Epilift Sérum · HD Cosmetic Efficiency
 
-## Escena 02 · Silicio orgánico
+## Escena 03 · Silicio orgánico
 
 DRA: Su ingrediente principal es el silicio orgánico, que la marca usa para la firmeza y la elasticidad de la piel.
 // PANTALLA — Silicio orgánico · firmeza
 
-## Escena 03 · Rosa mosqueta
+## Escena 04 · Rosa mosqueta
 
 DRA: Lleva aceite de rosa mosqueta, rico en ácidos grasos, que nutre la piel.
 // PANTALLA — Rosa mosqueta · nutre
 
-## Escena 04 · Centella asiática
+## Escena 05 · Centella asiática
 
 DRA: Y centella asiática, una planta que calma la piel y la ayuda a recuperarse.
 // PANTALLA — Centella asiática · calma
 
-## Escena 05 · Cómo se usa
+## Escena 06 · Cómo se usa
 
 DRA: (levantas también una crema) Va antes de tu crema hidratante. La crema hidrata, y la marca le da a este sérum un efecto tensor.
 
-## Escena 06 · Cierre
+## Escena 07 · Cierre
 
-DRA: Epilift Sérum, de HD Cosmetic Efficiency. Treinta mililitros.
-// PANTALLA — Epilift Sérum · 30 ml
+DRA: Como todo lo de Farmacia Aldama, es de grado dermatológico premium.
+// PANTALLA — Farmacia Aldama · grado dermatológico premium
 
 // ✱ FORMATO — Catálogo. Fedra junta una crema cualquiera y el Epilift al inicio y se queda con el sérum.
 // ✱ INGREDIENTES — Silicio orgánico (2.º), aceite de rosa mosqueta y centella asiática (tercio alto).

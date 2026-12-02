@@ -1,13 +1,14 @@
 # Keroseb
 
-## Escena 01 · Qué es
+## Escena 01 · Síntoma
 
-DRA: (levantas el Keroseb) Este es Keroseb, de HD Cosmetic Efficiency. Es una emulsión ligera para piel grasa y sensible, la que no tolera cremas pesadas.
+DRA: (te tocas la frente y la nariz) Hay pieles que brillan en la zona T, pero al mismo tiempo se sienten sensibles, y con una crema pesada se ponen incómodas.
+// PANTALLA — Grasa y sensible
+
+## Escena 02 · El producto
+
+DRA: (levantas el Keroseb) Para esa piel está Keroseb, de HD Cosmetic Efficiency, una emulsión ligera.
 // PANTALLA — Keroseb · HD Cosmetic Efficiency
-
-## Escena 02 · Para quién
-
-DRA: (te tocas la frente y la nariz) Es para la piel que brilla en la zona T pero se siente sensible, y que con una crema pesada se siente incómoda.
 
 ## Escena 03 · Niacinamida
 
@@ -26,8 +27,8 @@ DRA: La marca la describe como oil-free, y se siente ligerita y suave.
 
 ## Escena 06 · Cierre
 
-DRA: Keroseb, de HD Cosmetic Efficiency. Cincuenta mililitros.
-// PANTALLA — Keroseb · 50 ml
+DRA: Es parte de lo que tenemos en Farmacia Aldama, donde solo hay productos de grado dermatológico premium.
+// PANTALLA — Farmacia Aldama · grado dermatológico premium
 
 // ✱ FORMATO — Catálogo. Fedra se toca la ceja y la aleta de la nariz al describir la piel.
 // ✱ INGREDIENTES — Niacinamida (2.º, justo después del agua) y glicerina (3.º).
