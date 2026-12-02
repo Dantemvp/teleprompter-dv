@@ -86,6 +86,16 @@
           "nota": "Montaje independiente de los outfits."
         },
         {
+          "titulo": "Productos · dermocosméticos",
+          "slugs": [
+            "r17-prod-01",
+            "r17-prod-02",
+            "r17-prod-03",
+            "r17-prod-04"
+          ],
+          "nota": "Un video por categoría. Tener los productos de cada categoría en fila sobre el escritorio y un jabón de barra para el hook de limpiadores. Precios y folio van en el caption."
+        },
+        {
           "titulo": "Reserva · pendientes anteriores de prioridad baja",
           "tipo": "extra",
           "slugs": [
@@ -746,6 +756,50 @@
           "grabado": false,
           "thumb": "clientes/fedra-ald-t84qz/refs/r16-ref-28.jpg",
           "thumb_alt": "Referencia original · La grasa que pellizcas y la que está más adentro"
+        },
+        {
+          "slug": "r17-prod-01",
+          "titulo": "Contorno de ojos",
+          "info": "Producto · 0:35–0:45 · (te señalas debajo del ojo) ¿Tu ojera no se tapa ni con corrector? Es que no todas las ojeras son iguales.",
+          "tipo": "md",
+          "categoria": "productos",
+          "grabado": false,
+          "hooks": [
+            "(te señalas debajo del ojo) ¿Tu ojera no se tapa ni con corrector? Es que no todas las ojeras son iguales."
+          ]
+        },
+        {
+          "slug": "r17-prod-02",
+          "titulo": "Cremas y sérums por tipo de piel",
+          "info": "Producto · 0:40–0:45 · (pones los cuatro en fila) Si tu crema te deja brillosa o te arde, a lo mejor no es la indicada para tu piel.",
+          "tipo": "md",
+          "categoria": "productos",
+          "grabado": false,
+          "hooks": [
+            "(pones los cuatro en fila) Si tu crema te deja brillosa o te arde, a lo mejor no es la indicada para tu piel."
+          ]
+        },
+        {
+          "slug": "r17-prod-03",
+          "titulo": "Antioxidantes",
+          "info": "Producto · 0:30–0:35 · (te tocas la mejilla) ¿Tu piel se ve apagada aunque duermas bien? Un antioxidante te puede ayudar.",
+          "tipo": "md",
+          "categoria": "productos",
+          "grabado": false,
+          "hooks": [
+            "(te tocas la mejilla) ¿Tu piel se ve apagada aunque duermas bien? Un antioxidante te puede ayudar."
+          ]
+        },
+        {
+          "slug": "r17-prod-04",
+          "titulo": "Limpiadores SVR",
+          "info": "Producto · 0:35–0:40 · (levantas un jabón de barra cualquiera) ¿Te lavas con cualquier jabón? El limpiador también se escoge por tipo de piel.",
+          "tipo": "md",
+          "categoria": "productos",
+          "grabado": false,
+          "hooks": [
+            "(levantas un jabón de barra cualquiera) ¿Te lavas con cualquier jabón? El limpiador también se escoge por tipo de piel."
+          ]
         }
       ]
     },
