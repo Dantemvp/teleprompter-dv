@@ -6,7 +6,7 @@
       "nombre": "Productos · un video por producto",
       "fecha": "Por definir",
       "locacion": "Consultorio",
-      "ventana": "11 videos de producto · 2 extras · cuatro categorías",
+      "ventana": "11 videos de producto · 3 extras · cuatro categorías",
       "timeline": [
         {
           "titulo": "CONTORNO DE OJOS",
@@ -47,9 +47,10 @@
           "titulo": "Videos extra",
           "slugs": [
             "prod-extra-01",
-            "prod-extra-02"
+            "prod-extra-02",
+            "prod-extra-03"
           ],
-          "nota": "Orgánicos con referencia. Para la cerveza, una lata o botella en mano."
+          "nota": "Orgánicos con referencia. Para la cerveza, una lata o botella en mano; para el azúcar, un refresco de 600 ml."
         },
         {
           "titulo": "Versión anterior por categoría (rechazada)",
@@ -213,6 +214,18 @@
           "link": "https://www.instagram.com/share/BAcOwIVC62",
           "hooks": [
             "Muchas de mis pacientes en tratamiento con inyectables para el control de peso sufren estos efectos adversos."
+          ]
+        },
+        {
+          "slug": "prod-extra-03",
+          "titulo": "El azúcar",
+          "info": "Extra · 0:45–0:55 · mismo formato que el de la cerveza",
+          "tipo": "md",
+          "categoria": "guion",
+          "grabado": false,
+          "link": "https://www.instagram.com/share/_8iPcJx8w",
+          "hooks": [
+            "(levantas un refresco) En mi opinión, lo que más le pega a tu salud en el día a día... es el azúcar añadido."
           ]
         },
         {
