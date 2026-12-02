@@ -65,7 +65,8 @@
           "grabado": false,
           "hooks": [
             "(te tocas debajo del ojo) Cuando duermes poco, lo primero que te delata son los ojos. Amaneces con la mirada apagada y por más corrector que te pongas, se nota."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-02",
