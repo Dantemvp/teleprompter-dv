@@ -194,7 +194,8 @@
           "grabado": false,
           "hooks": [
             "(te quitas la toalla del hombro) Te bañas, sales al calor o al gym, y al ratito ya sientes que hueles."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-extra-01",
