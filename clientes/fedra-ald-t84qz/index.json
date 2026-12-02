@@ -282,7 +282,8 @@
             "Si estás en tratamiento y tu pipí se ve así (levantas un vaso de té), tenemos que hablar.",
             "Ya casi no comes nada con la inyección y estás feliz. (pausa) Ese es el error número dos.",
             "¿Cuántos de estos errores cometes con tu tratamiento y nadie te dijo?"
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "r17-10a",
