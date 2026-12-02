@@ -121,7 +121,8 @@
           "grabado": false,
           "hooks": [
             "(te tocas la frente y la nariz) Hay pieles que brillan en la zona T, pero al mismo tiempo se sienten sensibles, y con una crema pesada se ponen incómodas."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-06",
