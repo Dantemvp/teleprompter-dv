@@ -118,7 +118,7 @@
           "info": "0:40–0:50 · Catálogo. Fedra se toca la ceja y la aleta de la nariz al describir la piel.",
           "tipo": "md",
           "categoria": "hidratantes",
-          "grabado": false,
+          "grabado": true,
           "hooks": [
             "(te tocas la frente y la nariz) Hay pieles que brillan en la zona T, pero al mismo tiempo se sienten sensibles, y con una crema pesada se ponen incómodas."
           ],
