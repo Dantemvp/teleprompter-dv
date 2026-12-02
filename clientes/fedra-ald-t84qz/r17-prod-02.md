@@ -12,7 +12,7 @@ DRA: (cambias al Keroseb) Si eres grasa, pero se te ponen rojitas y se te descam
 
 ## Escena 03 · Flacidez
 
-DRA: Si sientes que tu piel ya no está tan firme, (levantas el Epilift) ocupas un sérum reafirmante, y este lleva silicio orgánico, que reafirma, centella asiática y aceite de rosa mosqueta.
+DRA: Si sientes que tu piel ya no está tan firme, (levantas el Epilift) ocupas un sérum reafirmante, y este lleva silicio orgánico, que reafirma y centella asiática.
 // PANTALLA — Epilift Sérum · HD Cosmetic Efficiency · silicio orgánico, centella asiática, rosa mosqueta, ácido hialurónico · efecto tensor
 
 ## Escena 04 · Para él
