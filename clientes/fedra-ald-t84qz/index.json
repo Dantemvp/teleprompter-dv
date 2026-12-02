@@ -70,7 +70,7 @@
           "info": "0:45–0:55 · Catálogo. Fedra con el Melatogen en mano; al hablar de la melatonina enseña también un frasco de pastillas.",
           "tipo": "md",
           "categoria": "contorno",
-          "grabado": false,
+          "grabado": true,
           "hooks": [
             "(te tocas debajo del ojo) Cuando duermes poco, lo primero que te delata son los ojos. Amaneces con la mirada apagada y por más corrector que te pongas, se nota."
           ],
