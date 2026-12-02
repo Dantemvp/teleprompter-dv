@@ -7,18 +7,7 @@
       "fecha": "Por definir",
       "locacion": "Consultorio",
       "ventana": "4 videos · uno por categoría",
-      "timeline": [
-        {
-          "titulo": "Productos en fila sobre el escritorio",
-          "slugs": [
-            "r17-prod-01",
-            "r17-prod-02",
-            "r17-prod-03",
-            "r17-prod-04"
-          ],
-          "nota": "Un video por categoría. Tener los productos de cada categoría en fila sobre el escritorio y un jabón de barra para el hook de limpiadores. Precios y folio van en el caption."
-        }
-      ],
+      "timeline": [],
       "guiones": [
         {
           "slug": "r17-prod-01",
