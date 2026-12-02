@@ -29,7 +29,8 @@
           "grabado": false,
           "hooks": [
             "(te señalas debajo del ojo) ¿Tu ojera no se tapa ni con corrector? Es que no todas las ojeras son iguales."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "r17-prod-02",
