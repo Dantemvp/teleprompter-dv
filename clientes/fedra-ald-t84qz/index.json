@@ -85,7 +85,8 @@
           "grabado": false,
           "hooks": [
             "(señalas las fotos detrás de ti) Hay dos ojeras que vemos todo el tiempo: la café, que es pigmentada, y la moradita, que es vascular, porque ahí la piel es tan delgada que se transparentan los vasitos."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-03",
