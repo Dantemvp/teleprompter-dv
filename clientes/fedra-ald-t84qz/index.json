@@ -155,7 +155,7 @@
           "info": "0:45–0:55 · Catálogo con demostración: toma cerrada del frasco a contraluz; Fedra lo agita y se ven las dos fases mezclarse.",
           "tipo": "md",
           "categoria": "antioxidantes",
-          "grabado": false,
+          "grabado": true,
           "hooks": [
             "(te tocas la mejilla) Duermes bien, tomas agua, y aun así la piel se ve apagada. El sol, el estrés y la contaminación la desgastan todos los días."
           ],
