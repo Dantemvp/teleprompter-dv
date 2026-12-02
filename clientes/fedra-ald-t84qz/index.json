@@ -26,7 +26,7 @@
           "info": "Producto · 0:35–0:45 · (te señalas debajo del ojo) ¿Tu ojera no se tapa ni con corrector? Es que no todas las ojeras son iguales.",
           "tipo": "md",
           "categoria": "productos",
-          "grabado": false,
+          "grabado": true,
           "hooks": [
             "(te señalas debajo del ojo) ¿Tu ojera no se tapa ni con corrector? Es que no todas las ojeras son iguales."
           ],
