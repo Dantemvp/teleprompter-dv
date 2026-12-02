@@ -143,7 +143,7 @@
           "info": "0:40–0:50 · Catálogo. Un hombre se rasura detrás de Fedra en el lavabo mientras ella presenta el producto.",
           "tipo": "md",
           "categoria": "hidratantes",
-          "grabado": false,
+          "grabado": true,
           "hooks": [
             "(volteas hacia el hombre que se rasura detrás de ti) Después del rastrillo la cara queda roja y ardida, y si encima te pones loción con alcohol, arde más."
           ],
