@@ -3,12 +3,180 @@
   "grabaciones": [
     {
       "rec": "PROD",
-      "nombre": "Productos · dermocosméticos",
+      "nombre": "Productos · un video por producto",
       "fecha": "Por definir",
       "locacion": "Consultorio",
-      "ventana": "4 videos · uno por categoría",
-      "timeline": [],
+      "ventana": "11 videos · uno por producto · cuatro categorías",
+      "timeline": [
+        {
+          "titulo": "CONTORNO DE OJOS",
+          "slugs": [
+            "prod-01",
+            "prod-02",
+            "prod-03"
+          ],
+          "nota": "Productos de la categoría en el escritorio. Fotos y pantallas verdes según el formato de cada guion."
+        },
+        {
+          "titulo": "HIDRATANTES Y SÉRUMS",
+          "slugs": [
+            "prod-04",
+            "prod-05",
+            "prod-06",
+            "prod-07"
+          ],
+          "nota": "Productos de la categoría en el escritorio. Fotos y pantallas verdes según el formato de cada guion."
+        },
+        {
+          "titulo": "ANTIOXIDANTES",
+          "slugs": [
+            "prod-08"
+          ],
+          "nota": "Productos de la categoría en el escritorio. Fotos y pantallas verdes según el formato de cada guion."
+        },
+        {
+          "titulo": "DERMOLIMPIADORES",
+          "slugs": [
+            "prod-09",
+            "prod-10",
+            "prod-11"
+          ],
+          "nota": "Productos de la categoría en el escritorio. Fotos y pantallas verdes según el formato de cada guion."
+        },
+        {
+          "titulo": "Versión anterior por categoría (rechazada)",
+          "tipo": "extra",
+          "slugs": [
+            "r17-prod-01",
+            "r17-prod-02",
+            "r17-prod-03",
+            "r17-prod-04"
+          ],
+          "nota": "La doctora pidió un video por producto. Se conservan solo como referencia."
+        }
+      ],
       "guiones": [
+        {
+          "slug": "prod-01",
+          "titulo": "Melatogen · La melatonina no es solo para dormir",
+          "info": "0:25–0:30 · Dato sorpresa: frasco de pastillas de melatonina en una mano y el contorno en la otra.",
+          "tipo": "md",
+          "categoria": "contorno",
+          "grabado": false,
+          "hooks": [
+            "(levantas un frasco de pastillas en una mano y el Melatogen en la otra) Seguro conoces la melatonina para dormir. Pero también va en crema, alrededor de los ojos."
+          ]
+        },
+        {
+          "slug": "prod-02",
+          "titulo": "Melan TXA · ¿Café o moradita?",
+          "info": "0:30–0:35 · Quiz con dos fotos detrás de Fedra: una ojera café y una moradita. Ella señala cada una.",
+          "tipo": "md",
+          "categoria": "contorno",
+          "grabado": false,
+          "hooks": [
+            "(señalas las dos fotos detrás de ti) ¿Tu ojera es café o es moradita? Porque cada una tiene su razón."
+          ]
+        },
+        {
+          "slug": "prod-03",
+          "titulo": "NCEF-Reverse Eyes · ¿Las cremas de ojos son puro cuento?",
+          "info": "0:30–0:35 · Mito contra realidad: Fedra lee el comentario en pantalla y responde. Aquí no se nombran ingredientes: los conocidos vienen muy abajo en su lista, así que se habla del complejo de la marca y de lo que promete la caja.",
+          "tipo": "md",
+          "categoria": "contorno",
+          "grabado": false,
+          "hooks": [
+            "(lees el comentario en pantalla y volteas a cámara) \"Las cremas de ojos son puro cuento, ponte tu crema normal.\" Mmm, no tanto."
+          ]
+        },
+        {
+          "slug": "prod-04",
+          "titulo": "Acnipure Control Gel · ¿A mediodía ya brillas?",
+          "info": "0:25–0:30 · Pantalla verde: detrás de Fedra, una cara con brillo y poros tapados. Ella habla del síntoma antes de sacar el producto.",
+          "tipo": "md",
+          "categoria": "hidratantes",
+          "grabado": false,
+          "hooks": [
+            "(señalas la foto detrás de ti) ¿A mediodía ya brillas y los poros se te tapan a cada rato?"
+          ]
+        },
+        {
+          "slug": "prod-05",
+          "titulo": "Keroseb · Grasa, pero se te pela",
+          "info": "0:25–0:30 · Acercamiento a cejas y aletas de la nariz; Fedra se toca la ceja y explica.",
+          "tipo": "md",
+          "categoria": "hidratantes",
+          "grabado": false,
+          "hooks": [
+            "(te tocas la ceja) Eres de piel grasa, pero en las cejas y a los lados de la nariz se te pela y se pone rojita. ¿Te pasa?"
+          ]
+        },
+        {
+          "slug": "prod-06",
+          "titulo": "Epilift Sérum · ¿Tu crema ya no te alcanza?",
+          "info": "0:25–0:30 · Fedra junta una crema cualquiera y el Epilift sobre el escritorio y elige.",
+          "tipo": "md",
+          "categoria": "hidratantes",
+          "grabado": false,
+          "hooks": [
+            "(levantas una crema cualquiera) Si sientes la piel menos firme y nada más le pones tu crema, a lo mejor ya no te alcanza."
+          ]
+        },
+        {
+          "slug": "prod-07",
+          "titulo": "Hydra Shave 3 en 1 · Para el que se rasura",
+          "info": "0:25–0:30 · Fedra le habla a un hombre que se está rasurando detrás de ella, en el lavabo.",
+          "tipo": "md",
+          "categoria": "hidratantes",
+          "grabado": false,
+          "hooks": [
+            "(volteas hacia el hombre que se rasura detrás de ti) Mándale este video al que se rasura y luego anda con la cara roja y ardida."
+          ]
+        },
+        {
+          "slug": "prod-08",
+          "titulo": "NOX+ Biboost · Agítalo",
+          "info": "0:25–0:30 · Demostración: toma cerrada del frasco con luz de ventana; Fedra lo agita y se ven las dos fases mezclarse.",
+          "tipo": "md",
+          "categoria": "antioxidantes",
+          "grabado": false,
+          "hooks": [
+            "(agitas el frasco frente a la cámara) Si este sérum se ve separado, agítalo. Así viene."
+          ]
+        },
+        {
+          "slug": "prod-09",
+          "titulo": "Gel Moussant Sebiaclear · ¿Y tu espalda?",
+          "info": "0:25–0:30 · En la regadera del consultorio o un baño: Fedra con el tubo en la mano, de espaldas a medias.",
+          "tipo": "md",
+          "categoria": "dermolimpiadores",
+          "grabado": false,
+          "hooks": [
+            "(te volteas a medias y te señalas la espalda) ¿Y tu espalda? Porque los poros tapados también salen aquí y en el pecho."
+          ]
+        },
+        {
+          "slug": "prod-10",
+          "titulo": "Gel Lavant Topialyse · Jabón de manos en la cara, no",
+          "info": "0:25–0:30 · Idea de Dante: una persona se talla fuerte la cara con jabón de manos mientras Fedra la ve.",
+          "tipo": "md",
+          "categoria": "dermolimpiadores",
+          "grabado": false,
+          "hooks": [
+            "(ves a la persona que se talla la cara con jabón de manos) No, no, no. Por eso la cara te jala todo el día."
+          ]
+        },
+        {
+          "slug": "prod-11",
+          "titulo": "Deo-Douche Spirial · Te bañas y a la hora ya…",
+          "info": "0:20–0:25 · Situación del día: Fedra en ropa de gym, con la toalla en el hombro.",
+          "tipo": "md",
+          "categoria": "dermolimpiadores",
+          "grabado": false,
+          "hooks": [
+            "(te quitas la toalla del hombro) ¿Te bañas, sales al calor o al gym, y al ratito ya sientes que hueles?"
+          ]
+        },
         {
           "slug": "r17-prod-01",
           "titulo": "Contorno de ojos",
