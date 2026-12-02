@@ -170,7 +170,8 @@
           "grabado": false,
           "hooks": [
             "(te señalas la espalda) Los poros tapados no solo salen en la cara: la espalda y el pecho también se llenan, y casi nadie los cuida."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-10",
