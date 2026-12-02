@@ -130,7 +130,7 @@
           "info": "0:45–0:55 · Catálogo. Fedra junta una crema cualquiera y el Epilift al inicio y se queda con el sérum.",
           "tipo": "md",
           "categoria": "hidratantes",
-          "grabado": false,
+          "grabado": true,
           "hooks": [
             "(te tocas la mejilla) Con los años la piel pierde firmeza, sobre todo en mejillas y papada, y la crema de siempre ya no se siente suficiente."
           ],
