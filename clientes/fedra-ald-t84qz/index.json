@@ -299,7 +299,8 @@
             "Hay pacientes a los que yo no les receto. (pausa) Y están en esta lista.",
             "Si me mientes en consulta, no hay receta. Y es apenas la regla número uno.",
             "«Doctora, sin dieta ni ejercicio, nomás la inyección.» (pausa) Regla número tres."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "r17-10b",
