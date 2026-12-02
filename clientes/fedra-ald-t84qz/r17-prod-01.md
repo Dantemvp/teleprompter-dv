@@ -11,8 +11,8 @@ DRA: (te señalas debajo del ojo) ¿Tu ojera no se tapa ni con corrector? Es que
 DRA: (levantas el Melatogen) Si duermes poco y amaneces con la mirada apagada, este trae melatonina, ácido hialurónico y carnosina. Hidrata y ayuda a que la mirada se vea descansada.
 // PANTALLA — Melatogen · HD Cosmetic Efficiency (España) · melatonina, ácido hialurónico, carnosina, karité
 
-## Escena 03 · Ojera café y bolsa
-DRA: (cambias al Melan TXA) Si tu ojera es más bien café o amaneces con bolsitas, este lleva ácido tranexámico, que ayuda a aclarar la ojera, y cafeína, para que se vea menos hinchada.
+## Escena 03 · Ojera pigmentada y vascular
+DRA: (cambias al Melan TXA) Si tu ojera es pigmentada, la café, o vascular, la moradita, este lleva ácido tranexámico, que ayuda a aclarar la ojera, y cafeína, para que las bolsitas se vean menos hinchadas.
 // PANTALLA — Melan TXA · HD Cosmetic Efficiency · ácido tranexámico, cafeína, ácido hialurónico, melanin-W
 
 ## Escena 04 · Líneas y firmeza
