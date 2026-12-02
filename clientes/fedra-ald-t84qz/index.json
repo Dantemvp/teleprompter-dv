@@ -146,7 +146,8 @@
           "grabado": false,
           "hooks": [
             "(volteas hacia el hombre que se rasura detrás de ti) Después del rastrillo la cara queda roja y ardida, y si encima te pones loción con alcohol, arde más."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-08",
