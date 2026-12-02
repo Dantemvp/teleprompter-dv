@@ -7,8 +7,8 @@ DRA: (una persona usando jabon de manos para tallarse fuertemente la cara mientr
 
 ## Escena 02 · Grasa con granitos
 
-DRA: (levantas el Sebiaclear) Si eres de piel grasa y te salen granitos, ocupas gluconolactona y ácido salicílico, y este justo los trae. Lo usas en cara y cuerpo.
-// PANTALLA — Gel Moussant Sebiaclear · gluconolactona, ácido salicílico · rostro y cuerpo
+DRA: (levantas el Sebiaclear) Si eres de piel grasa y te salen granitos, ocupas ácido salicílico y gluconolactona, y este justo los trae. Lo usas en cara y cuerpo.
+// PANTALLA — Gel Moussant Sebiaclear · ácido salicílico, gluconolactona · rostro y cuerpo
 
 ## Escena 03 · Seca y sensible
 
