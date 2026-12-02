@@ -58,123 +58,123 @@
       "guiones": [
         {
           "slug": "prod-01",
-          "titulo": "Melatogen · La melatonina no es solo para dormir",
-          "info": "0:25–0:30 · Dato sorpresa: frasco de pastillas de melatonina en una mano y el contorno en la otra.",
+          "titulo": "Melatogen · HD Cosmetic Efficiency",
+          "info": "0:45–0:55 · Catálogo. Fedra con el Melatogen en mano; al hablar de la melatonina enseña también un frasco de pastillas.",
           "tipo": "md",
           "categoria": "contorno",
           "grabado": false,
           "hooks": [
-            "(levantas un frasco de pastillas en una mano y el Melatogen en la otra) Seguro conoces la melatonina para dormir. Pero también va en crema, alrededor de los ojos."
+            "(levantas el Melatogen) Este es Melatogen, de HD Cosmetic Efficiency. Es un contorno de ojos en emulsión, pensado para la mirada cansada: la de cuando duermes poco y amaneces con los ojos apagados."
           ]
         },
         {
           "slug": "prod-02",
-          "titulo": "Melan TXA · ¿Café o moradita?",
-          "info": "0:30–0:35 · Quiz con dos fotos detrás de Fedra: una ojera café y una moradita. Ella señala cada una.",
+          "titulo": "Melan TXA · HD Cosmetic Efficiency",
+          "info": "0:50–0:60 · Catálogo con dos fotos detrás de Fedra: una ojera café y una moradita, que señala al explicar.",
           "tipo": "md",
           "categoria": "contorno",
           "grabado": false,
           "hooks": [
-            "(señalas las dos fotos detrás de ti) ¿Tu ojera es café o es moradita? Porque cada una tiene su razón."
+            "(levantas el Melan TXA) Este es Melan TXA, de HD Cosmetic Efficiency. Es un contorno de ojos en emulsión para ojeras y bolsitas."
           ]
         },
         {
           "slug": "prod-03",
-          "titulo": "NCEF-Reverse Eyes · ¿Las cremas de ojos son puro cuento?",
-          "info": "0:30–0:35 · Mito contra realidad: Fedra lee el comentario en pantalla y responde. Aquí no se nombran ingredientes: los conocidos vienen muy abajo en su lista, así que se habla del complejo de la marca y de lo que promete la caja.",
+          "titulo": "NCEF-Reverse Eyes · Filorga",
+          "info": "0:45–0:55 · Catálogo. Fedra con la caja plateada de Filorga; al hablar de los párpados se señala el ojo.",
           "tipo": "md",
           "categoria": "contorno",
           "grabado": false,
           "hooks": [
-            "(lees el comentario en pantalla y volteas a cámara) \"Las cremas de ojos son puro cuento, ponte tu crema normal.\" Mmm, no tanto."
+            "(levantas la caja de Filorga) Esta es la NCEF-Reverse Eyes, de Filorga, una marca francesa que nació en la medicina estética. Es una crema de ojos multicorrección."
           ]
         },
         {
           "slug": "prod-04",
-          "titulo": "Acnipure Control Gel · ¿A mediodía ya brillas?",
-          "info": "0:25–0:30 · Pantalla verde: detrás de Fedra, una cara con brillo y poros tapados. Ella habla del síntoma antes de sacar el producto.",
+          "titulo": "Acnipure Control Gel · HD Cosmetic Efficiency",
+          "info": "0:45–0:55 · Catálogo con pantalla verde: detrás de Fedra, una cara con brillo y poros tapados al inicio.",
           "tipo": "md",
           "categoria": "hidratantes",
           "grabado": false,
           "hooks": [
-            "(señalas la foto detrás de ti) ¿A mediodía ya brillas y los poros se te tapan a cada rato?"
+            "(señalas la foto detrás de ti y luego levantas el Acnipure) Este es Acnipure Control Gel, de HD Cosmetic Efficiency. Es un gel para piel grasa, la que a mediodía ya brilla y tiene los poros tapados."
           ]
         },
         {
           "slug": "prod-05",
-          "titulo": "Keroseb · Grasa, pero se te pela",
-          "info": "0:25–0:30 · Acercamiento a cejas y aletas de la nariz; Fedra se toca la ceja y explica.",
+          "titulo": "Keroseb · HD Cosmetic Efficiency",
+          "info": "0:40–0:50 · Catálogo. Fedra se toca la ceja y la aleta de la nariz al describir la piel.",
           "tipo": "md",
           "categoria": "hidratantes",
           "grabado": false,
           "hooks": [
-            "(te tocas la ceja) Eres de piel grasa, pero en las cejas y a los lados de la nariz se te pela y se pone rojita. ¿Te pasa?"
+            "(levantas el Keroseb) Este es Keroseb, de HD Cosmetic Efficiency. Es una emulsión ligera para piel grasa y sensible, la que no tolera cremas pesadas."
           ]
         },
         {
           "slug": "prod-06",
-          "titulo": "Epilift Sérum · ¿Tu crema ya no te alcanza?",
-          "info": "0:25–0:30 · Fedra junta una crema cualquiera y el Epilift sobre el escritorio y elige.",
+          "titulo": "Epilift Sérum · HD Cosmetic Efficiency",
+          "info": "0:45–0:55 · Catálogo. Fedra junta una crema cualquiera y el Epilift al inicio y se queda con el sérum.",
           "tipo": "md",
           "categoria": "hidratantes",
           "grabado": false,
           "hooks": [
-            "(levantas una crema cualquiera) Si sientes la piel menos firme y nada más le pones tu crema, a lo mejor ya no te alcanza."
+            "(levantas el Epilift) Este es Epilift, de HD Cosmetic Efficiency. Es un sérum en gel fluido para la piel que empieza a perder firmeza."
           ]
         },
         {
           "slug": "prod-07",
-          "titulo": "Hydra Shave 3 en 1 · Para el que se rasura",
-          "info": "0:25–0:30 · Fedra le habla a un hombre que se está rasurando detrás de ella, en el lavabo.",
+          "titulo": "Hydra Shave 3 en 1 · pbt skinlab",
+          "info": "0:40–0:50 · Catálogo. Un hombre se rasura detrás de Fedra en el lavabo mientras ella presenta el producto.",
           "tipo": "md",
           "categoria": "hidratantes",
           "grabado": false,
           "hooks": [
-            "(volteas hacia el hombre que se rasura detrás de ti) Mándale este video al que se rasura y luego anda con la cara roja y ardida."
+            "(levantas el Hydra Shave) Este es Hydra Shave, de pbt skinlab. Es una crema gel facial tres en uno, pensada para el hombre que se rasura."
           ]
         },
         {
           "slug": "prod-08",
-          "titulo": "NOX+ Biboost · Agítalo",
-          "info": "0:25–0:30 · Demostración: toma cerrada del frasco con luz de ventana; Fedra lo agita y se ven las dos fases mezclarse.",
+          "titulo": "NOX+ Biboost · HD Cosmetic Efficiency",
+          "info": "0:45–0:55 · Catálogo con demostración: toma cerrada del frasco a contraluz; Fedra lo agita y se ven las dos fases mezclarse.",
           "tipo": "md",
           "categoria": "antioxidantes",
           "grabado": false,
           "hooks": [
-            "(agitas el frasco frente a la cámara) Si este sérum se ve separado, agítalo. Así viene."
+            "(levantas el NOX+ Biboost) Este es NOX+ Biboost, de HD Cosmetic Efficiency. Es un concentrado antioxidante para piel apagada."
           ]
         },
         {
           "slug": "prod-09",
-          "titulo": "Gel Moussant Sebiaclear · ¿Y tu espalda?",
-          "info": "0:25–0:30 · En la regadera del consultorio o un baño: Fedra con el tubo en la mano, de espaldas a medias.",
+          "titulo": "Gel Moussant Sebiaclear · SVR",
+          "info": "0:40–0:50 · Catálogo en la regadera o el lavabo: Fedra con el tubo, se señala la espalda al hablar de cuerpo.",
           "tipo": "md",
           "categoria": "dermolimpiadores",
           "grabado": false,
           "hooks": [
-            "(te volteas a medias y te señalas la espalda) ¿Y tu espalda? Porque los poros tapados también salen aquí y en el pecho."
+            "(levantas el Sebiaclear) Este es el Gel Moussant Sebiaclear, de SVR, un laboratorio dermatológico francés. Es un gel limpiador que hace espuma, para piel grasa y sensible."
           ]
         },
         {
           "slug": "prod-10",
-          "titulo": "Gel Lavant Topialyse · Jabón de manos en la cara, no",
-          "info": "0:25–0:30 · Idea de Dante: una persona se talla fuerte la cara con jabón de manos mientras Fedra la ve.",
+          "titulo": "Gel Lavant Topialyse · SVR",
+          "info": "0:40–0:50 · Catálogo con la idea de Dante: al inicio, una persona se talla la cara con jabón de manos mientras Fedra la ve; luego Fedra presenta el producto.",
           "tipo": "md",
           "categoria": "dermolimpiadores",
           "grabado": false,
           "hooks": [
-            "(ves a la persona que se talla la cara con jabón de manos) No, no, no. Por eso la cara te jala todo el día."
+            "(ves a la persona que se talla la cara con jabón de manos) El jabón de manos está hecho para las manos. En la cara, sobre todo si es seca o sensible, puede dejarla tirante."
           ]
         },
         {
           "slug": "prod-11",
-          "titulo": "Deo-Douche Spirial · Te bañas y a la hora ya…",
-          "info": "0:20–0:25 · Situación del día: Fedra en ropa de gym, con la toalla en el hombro.",
+          "titulo": "Deo-Douche Spirial · SVR",
+          "info": "0:40–0:50 · Catálogo. Fedra en ropa de gym con la toalla en el hombro.",
           "tipo": "md",
           "categoria": "dermolimpiadores",
           "grabado": false,
           "hooks": [
-            "(te quitas la toalla del hombro) ¿Te bañas, sales al calor o al gym, y al ratito ya sientes que hueles?"
+            "(levantas el Spirial) Este es Spirial Deo-Douche, de SVR. Es un gel de baño desodorante, para el calor, el gym o los días largos."
           ]
         },
         {

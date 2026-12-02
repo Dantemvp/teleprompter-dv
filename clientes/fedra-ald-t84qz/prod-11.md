@@ -1,23 +1,30 @@
-# Te bañas y a la hora ya…
+# Spirial Deo-Douche
 
-## Escena 01 · Hook
+## Escena 01 · Qué es
 
-DRA: (te quitas la toalla del hombro) ¿Te bañas, sales al calor o al gym, y al ratito ya sientes que hueles?
-// PANTALLA — Calor, gym y olor
+DRA: (levantas el Spirial) Este es Spirial Deo-Douche, de SVR. Es un gel de baño desodorante, para el calor, el gym o los días largos.
+// PANTALLA — Deo-Douche Spirial · SVR
 
-## Escena 02 · El producto
+## Escena 02 · Probióticos
 
-DRA: (levantas el Spirial) Este gel de baño es desodorante y trae probióticos contra el olor.
-// PANTALLA — Deo-Douche Spirial · SVR · probióticos antiolor
+DRA: Trae un complejo que la marca llama probiótico antiolor: ayuda a que el olor no aparezca tan rápido.
+// PANTALLA — Complejo probiótico antiolor
 
-## Escena 03 · Ojo
+## Escena 03 · Piel sensible
 
-DRA: Ojo, no sustituye tu desodorante. Te bañas con este y luego te pones el tuyo.
+DRA: Tiene pH fisiológico, cercano al de la piel, y la marca lo hace pensando en piel sensible.
+// PANTALLA — pH fisiológico · piel sensible
 
-## Escena 04 · Cierre
+## Escena 04 · Cómo se usa
 
-DRA: Lo tienes aquí en la farmacia. ¿Más salud? Sígueme. Chao :*
+DRA: Lo usas en la regadera como tu gel de siempre, y la marca dice que su efecto desodorante dura veinticuatro horas. Ojo, no sustituye tu desodorante: después te pones el tuyo.
+// PANTALLA — Desodorante 24 h, según la marca · se usa con tu desodorante
 
-// ✱ FORMATO — Situación del día: Fedra en ropa de gym, con la toalla en el hombro.
-// ✱ INGREDIENTES — Probióticos contra el olor, que es lo que destaca la marca.
+## Escena 05 · Cierre
+
+DRA: Spirial Deo-Douche, de SVR. Doscientos mililitros con frescura intensa.
+// PANTALLA — Spirial · 200 ml
+
+// ✱ FORMATO — Catálogo. Fedra en ropa de gym con la toalla en el hombro.
+// ✱ INGREDIENTES — Complejo probiótico antiolor, que es lo que destaca la marca en el tubo.
 // ✱ CAPTION — Deo-Douche Spirial · SVR $585 · Aviso de publicidad Cofepris: 2425012002A00026

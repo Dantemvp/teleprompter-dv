@@ -1,23 +1,34 @@
-# La melatonina no es solo para dormir
+# Melatogen
 
-## Escena 01 · Hook
+## Escena 01 · Qué es
 
-DRA: (levantas un frasco de pastillas en una mano y el Melatogen en la otra) Seguro conoces la melatonina para dormir. Pero también va en crema, alrededor de los ojos.
-// PANTALLA — La melatonina también va en crema
+DRA: (levantas el Melatogen) Este es Melatogen, de HD Cosmetic Efficiency. Es un contorno de ojos en emulsión, pensado para la mirada cansada: la de cuando duermes poco y amaneces con los ojos apagados.
+// PANTALLA — Melatogen · contorno de ojos · HD Cosmetic Efficiency
 
-## Escena 02 · El dolor
+## Escena 02 · Melatonina
 
-DRA: Si duermes poco, lo primero que te delata son los ojos. Amaneces con la mirada apagada y por más corrector que te pongas, se nota.
+DRA: (levantas un frasco de pastillas) El activo que le da nombre es la melatonina. Seguro la conoces en pastilla para dormir, pero aplicada en la piel trabaja como antioxidante: ayuda a protegerla del desgaste del día.
+// PANTALLA — Melatonina · antioxidante
 
-## Escena 03 · El producto
+## Escena 03 · Manteca de karité
 
-DRA: (dejas las pastillas) Aquí la melatonina trabaja como antioxidante, y viene con manteca de karité, que nutre esa piel tan delgadita. Y ojo, no te va a dar sueño.
-// PANTALLA — Melatogen · melatonina · manteca de karité
+DRA: Lleva manteca de karité, que es una grasa vegetal muy nutritiva. Suaviza y ayuda a que esa piel tan delgadita no se reseque.
+// PANTALLA — Manteca de karité · nutre y suaviza
 
-## Escena 04 · Cierre
+## Escena 04 · Glicerina
 
-DRA: Lo tienes aquí en la farmacia. ¿Más salud? Sígueme. Chao :*
+DRA: Y glicerina, que atrae agua a la piel y la mantiene hidratada. Con eso la zona se ve más descansada.
+// PANTALLA — Glicerina · hidrata
 
-// ✱ FORMATO — Dato sorpresa: frasco de pastillas de melatonina en una mano y el contorno en la otra.
-// ✱ INGREDIENTES — Melatonina (el activo que le da nombre) y manteca de karité (5.º lugar de su lista).
+## Escena 05 · Aplicación
+
+DRA: (enseñas la punta metálica) Trae una puntita metálica que se siente fresca al ponerla, y con eso la aplicas directo debajo del ojo.
+
+## Escena 06 · Cierre
+
+DRA: Melatogen, de HD Cosmetic Efficiency. Veinte mililitros para una mirada descansada.
+// PANTALLA — Melatogen · 20 ml
+
+// ✱ FORMATO — Catálogo. Fedra con el Melatogen en mano; al hablar de la melatonina enseña también un frasco de pastillas.
+// ✱ INGREDIENTES — Glicerina (2.º), manteca de karité (5.º) y melatonina (12.º, el activo que le da nombre).
 // ✱ CAPTION — Melatogen · HD Cosmetic Efficiency $1,405 · Aviso de publicidad Cofepris: 2425012002A00026

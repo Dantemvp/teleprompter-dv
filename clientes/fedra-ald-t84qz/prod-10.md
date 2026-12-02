@@ -1,23 +1,34 @@
-# Jabón de manos en la cara, no
+# Topialyse Gel Lavant
 
-## Escena 01 · Hook
+## Escena 01 · Apertura
 
-DRA: (ves a la persona que se talla la cara con jabón de manos) No, no, no. Por eso la cara te jala todo el día.
-// PANTALLA — Jabón de manos en la cara, no
+DRA: (ves a la persona que se talla la cara con jabón de manos) El jabón de manos está hecho para las manos. En la cara, sobre todo si es seca o sensible, puede dejarla tirante.
 
-## Escena 02 · Por qué
+## Escena 02 · Qué es
 
-DRA: El jabón de manos está hecho para quitar la mugre de las manos. En la cara, sobre todo si tu piel es seca o sensible, te deja tirante y rojita.
+DRA: (levantas el Topialyse) Este es el Gel Lavant Topialyse, de SVR. Es un limpiador suave para piel seca, sensible o que se irrita fácil.
+// PANTALLA — Gel Lavant Topialyse · SVR
 
-## Escena 03 · El producto
+## Escena 03 · Glicerina
 
-DRA: Pero bueno, (levantas el Topialyse) para esa piel, este limpia suavecito y lleva glicerina, que ayuda a no resecar. Va para cara y cuerpo, y viene de litro.
-// PANTALLA — Gel Lavant Topialyse · SVR · glicerina · rostro, cuerpo y zona íntima · 1 L
+DRA: Lleva glicerina, que atrae agua a la piel y ayuda a que no quede reseca.
+// PANTALLA — Glicerina · evita resequedad
 
-## Escena 04 · Cierre
+## Escena 04 · Para todo
 
-DRA: Lo tienes aquí en la farmacia. ¿Más salud? Sígueme. Chao :*
+DRA: Se usa en cara, en cuerpo y también en la zona íntima, y la marca lo describe como un limpiador que protege contra la resequedad.
+// PANTALLA — Rostro · cuerpo · zona íntima
 
-// ✱ FORMATO — Idea de Dante: una persona se talla fuerte la cara con jabón de manos mientras Fedra la ve.
-// ✱ INGREDIENTES — Glicerina, la única hidratante de su lista.
+## Escena 05 · Presentación
+
+DRA: Viene en botella de un litro con dosificador, y la marca dice que su fórmula es biodegradable.
+// PANTALLA — 1 L · fórmula biodegradable
+
+## Escena 06 · Cierre
+
+DRA: Gel Lavant Topialyse, de SVR. Un litro, hecho en Francia.
+// PANTALLA — Topialyse · 1 L
+
+// ✱ FORMATO — Catálogo con la idea de Dante: al inicio, una persona se talla la cara con jabón de manos mientras Fedra la ve; luego Fedra presenta el producto.
+// ✱ INGREDIENTES — Glicerina, el ingrediente hidratante de su fórmula.
 // ✱ CAPTION — Gel Lavant Topialyse · SVR $750 · Aviso de publicidad Cofepris: 2425012002A00026

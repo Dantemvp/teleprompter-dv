@@ -1,23 +1,34 @@
-# ¿Tu crema ya no te alcanza?
+# Epilift Sérum
 
-## Escena 01 · Hook
+## Escena 01 · Qué es
 
-DRA: (levantas una crema cualquiera) Si sientes la piel menos firme y nada más le pones tu crema, a lo mejor ya no te alcanza.
-// PANTALLA — ¿Tu crema ya no te alcanza?
+DRA: (levantas el Epilift) Este es Epilift, de HD Cosmetic Efficiency. Es un sérum en gel fluido para la piel que empieza a perder firmeza.
+// PANTALLA — Epilift Sérum · HD Cosmetic Efficiency
 
-## Escena 02 · Por qué
+## Escena 02 · Silicio orgánico
 
-DRA: Con los años la piel pierde firmeza, sobre todo en mejillas y papada. La crema la hidrata, pero ocupas algo que te ayude con la firmeza.
+DRA: Su ingrediente principal es el silicio orgánico, que la marca usa para la firmeza y la elasticidad de la piel.
+// PANTALLA — Silicio orgánico · firmeza
 
-## Escena 03 · El producto
+## Escena 03 · Rosa mosqueta
 
-DRA: (cambias al Epilift) Este sérum lleva silicio orgánico, que ayuda a la firmeza, y aceite de rosa mosqueta, que seguro ya conoces. Va antes de tu crema.
-// PANTALLA — Epilift Sérum · silicio orgánico · rosa mosqueta
+DRA: Lleva aceite de rosa mosqueta, rico en ácidos grasos, que nutre la piel.
+// PANTALLA — Rosa mosqueta · nutre
 
-## Escena 04 · Cierre
+## Escena 04 · Centella asiática
 
-DRA: Lo tienes aquí en la farmacia. ¿Más salud? Sígueme. Chao :*
+DRA: Y centella asiática, una planta que calma la piel y la ayuda a recuperarse.
+// PANTALLA — Centella asiática · calma
 
-// ✱ FORMATO — Fedra junta una crema cualquiera y el Epilift sobre el escritorio y elige.
-// ✱ INGREDIENTES — Silicio orgánico (2.º lugar) y aceite de rosa mosqueta (tercio alto de la lista).
+## Escena 05 · Cómo se usa
+
+DRA: (levantas también una crema) Va antes de tu crema hidratante. La crema hidrata, y la marca le da a este sérum un efecto tensor.
+
+## Escena 06 · Cierre
+
+DRA: Epilift Sérum, de HD Cosmetic Efficiency. Treinta mililitros.
+// PANTALLA — Epilift Sérum · 30 ml
+
+// ✱ FORMATO — Catálogo. Fedra junta una crema cualquiera y el Epilift al inicio y se queda con el sérum.
+// ✱ INGREDIENTES — Silicio orgánico (2.º), aceite de rosa mosqueta y centella asiática (tercio alto).
 // ✱ CAPTION — Epilift Sérum · HD Cosmetic Efficiency $1,240 · Aviso de publicidad Cofepris: 2425012002A00026

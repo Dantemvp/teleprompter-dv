@@ -1,23 +1,34 @@
-# ¿Las cremas de ojos son puro cuento?
+# NCEF-Reverse Eyes
 
-## Escena 01 · Hook
+## Escena 01 · Qué es
 
-DRA: (lees el comentario en pantalla y volteas a cámara) "Las cremas de ojos son puro cuento, ponte tu crema normal." Mmm, no tanto.
-// PANTALLA — "Las cremas de ojos son puro cuento"
+DRA: (levantas la caja de Filorga) Esta es la NCEF-Reverse Eyes, de Filorga, una marca francesa que nació en la medicina estética. Es una crema de ojos multicorrección.
+// PANTALLA — NCEF-Reverse Eyes · Filorga París
 
-## Escena 02 · Por qué
+## Escena 02 · Por qué una crema de ojos
 
-DRA: La piel de tus párpados es la más delgadita de todo tu cuerpo, y se mueve todo el día: parpadeas miles de veces. Por eso ahí se marcan pronto las líneas y por eso lleva su propia fórmula.
+DRA: (te señalas el párpado) La piel de los párpados es la más delgada de todo el cuerpo, y se mueve todo el día porque parpadeas miles de veces. Por eso ahí se marcan pronto las líneas y por eso lleva una fórmula aparte.
 
-## Escena 03 · El producto
+## Escena 03 · Complejo NCEF
 
-DRA: Pero bueno, (levantas la caja de Filorga) esta es de Filorga, una marca francesa que nació en la medicina estética. Trae su complejo NCEF, y va por arrugas, firmeza y luminosidad.
-// PANTALLA — NCEF-Reverse Eyes · Filorga París · arrugas · firmeza · luminosidad
+DRA: Lleva el complejo NCEF, la fórmula de la casa Filorga: una mezcla de vitaminas, aminoácidos y ácido hialurónico, pensada para nutrir la piel.
+// PANTALLA — Complejo NCEF · vitaminas, aminoácidos, ácido hialurónico
 
-## Escena 04 · Cierre
+## Escena 04 · Glicerina
 
-DRA: La tenemos aquí en la farmacia. ¿Más salud? Sígueme. Chao :*
+DRA: Lleva glicerina como segundo ingrediente, que atrae agua a la piel y la mantiene hidratada.
+// PANTALLA — Glicerina · hidrata
 
-// ✱ FORMATO — Mito contra realidad: Fedra lee el comentario en pantalla y responde. Aquí no se nombran ingredientes: los conocidos vienen muy abajo en su lista, así que se habla del complejo de la marca y de lo que promete la caja.
-// ✱ INGREDIENTES — Ninguno por nombre. Solo el complejo NCEF, que es la firma de Filorga.
+## Escena 05 · Lo que promete
+
+DRA: La marca la hace para tres cosas: arrugas, firmeza y luminosidad. Es una crema, en tarro de quince mililitros.
+// PANTALLA — Arrugas · firmeza · luminosidad
+
+## Escena 06 · Cierre
+
+DRA: NCEF-Reverse Eyes, de Filorga. Hecha en Francia.
+// PANTALLA — NCEF-Reverse Eyes · 15 ml
+
+// ✱ FORMATO — Catálogo. Fedra con la caja plateada de Filorga; al hablar de los párpados se señala el ojo.
+// ✱ INGREDIENTES — Glicerina (2.º) y el complejo NCEF de la marca (mezcla de vitaminas, aminoácidos y ácido hialurónico).
 // ✱ CAPTION — NCEF-Reverse Eyes · Filorga $2,500 · Aviso de publicidad Cofepris: 2425012002A00026
