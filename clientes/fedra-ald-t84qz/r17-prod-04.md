@@ -2,7 +2,7 @@
 
 ## Escena 01 · Hook
 
-DRA: (levantas un jabón de barra) ¿Te lavas la cara con el mismo jabón de siempre? El limpiador también se escoge según tu piel, y estos tres son de SVR, un laboratorio dermatológico francés.
+DRA: (una persona usando jabon de manos para tallarse fuertemente la cara mientras fedra lo ve) Sabias que El limpiador se escoge según tu piel? y esto te destruye la cara. y estos tres son de SVR, un laboratorio dermatológico francés.
 // PANTALLA — SVR · Laboratoire Dermatologique · Francia
 
 ## Escena 02 · Grasa con granitos
@@ -23,6 +23,3 @@ DRA: Y para el calor o el gym, (levantas el Spirial) este es un gel limpiador de
 ## Escena 05 · Cierre
 
 DRA: Pero bueno, ya sabiendo tu tipo de piel, sabes cuál te toca, y los tres los tenemos aquí en la farmacia. Sigue a tu Dra. Fedra Aldama para más salud y mejor piel. Chao :*
-
-// ✱ CAPTION — precios: Sebiaclear $600 · Topialyse 1 L $750 · Deo-Douche Spirial $585
-// ✱ Cierre del caption: Material de difusión informativa. No sustituye la consulta médica profesional. · Aviso de publicidad Cofepris: 2425012002A00026
