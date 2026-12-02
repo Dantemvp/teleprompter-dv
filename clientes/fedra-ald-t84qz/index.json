@@ -179,7 +179,7 @@
           "info": "0:40–0:50 · Catálogo con la idea de Dante: al inicio, una persona se talla la cara con jabón de manos mientras Fedra la ve; luego Fedra presenta el producto.",
           "tipo": "md",
           "categoria": "dermolimpiadores",
-          "grabado": false,
+          "grabado": true,
           "hooks": [
             "(ves a la persona que se talla la cara con jabón de manos) El jabón de manos está hecho para las manos. En la cara, sobre todo si es seca o sensible, puede dejarla tirante."
           ],
