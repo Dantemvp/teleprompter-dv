@@ -97,7 +97,8 @@
           "grabado": true,
           "hooks": [
             "(te señalas el párpado) Las primeras líneas casi siempre salen alrededor de los ojos. La piel de los párpados es la más delgada de todo el cuerpo y se mueve todo el día, porque parpadeas miles de veces."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-04",
