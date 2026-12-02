@@ -109,7 +109,8 @@
           "grabado": false,
           "hooks": [
             "(señalas la foto detrás de ti) A mediodía ya brillas, los poros se tapan a cada rato y sientes la cara pesada. Así se comporta la piel grasa."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-05",
