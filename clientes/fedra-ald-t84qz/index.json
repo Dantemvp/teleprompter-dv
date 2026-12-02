@@ -191,7 +191,7 @@
           "info": "0:40–0:50 · Catálogo. Fedra en ropa de gym con la toalla en el hombro.",
           "tipo": "md",
           "categoria": "dermolimpiadores",
-          "grabado": false,
+          "grabado": true,
           "hooks": [
             "(te quitas la toalla del hombro) Te bañas, sales al calor o al gym, y al ratito ya sientes que hueles."
           ],
