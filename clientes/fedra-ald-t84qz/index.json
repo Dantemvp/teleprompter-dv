@@ -158,7 +158,8 @@
           "grabado": false,
           "hooks": [
             "(te tocas la mejilla) Duermes bien, tomas agua, y aun así la piel se ve apagada. El sol, el estrés y la contaminación la desgastan todos los días."
-          ]
+          ],
+          "miniatura": true
         },
         {
           "slug": "prod-09",
