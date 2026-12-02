@@ -463,7 +463,7 @@
           "tipo": "md",
           "categoria": "guion",
           "link": "https://www.instagram.com/reel/DdluO-4BJJY/",
-          "grabado": false,
+          "grabado": true,
           "thumb": "clientes/fedra-ald-t84qz/refs/r17-16.jpg",
           "thumb_alt": "Dr. Mauricio González sobre nutrición en consulta",
           "hooks": [
