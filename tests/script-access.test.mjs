@@ -27,6 +27,18 @@ test('checking Fedra access does not read or mutate GitHub',()=>withCredentials(
   }
 }));
 
+test('Mary R04 originals cannot be overwritten through either editor or checkOnly',()=>withCredentials(async()=>{
+  globalThis.fetch=()=>{throw new Error('originals must never reach GitHub writes');};
+  for(let number=50;number<=68;number++) for(const checkOnly of [true,false]){
+    const res=response();
+    await save({method:'POST',body:{password:'team-fixture',client:'mary-bal-6n9xt',slug:`g-${number}-original`,content:'# Changed',checkOnly}},res);
+    assert.equal(res.code,401);
+  }
+  const res=response();
+  await save({method:'POST',body:{password:'team-fixture',client:'mary-bal-6n9xt',slug:'g-50',checkOnly:true}},res);
+  assert.equal(res.code,200);
+}));
+
 test('Fedra access cannot escape its scripts or invoke team operations',()=>withCredentials(async()=>{
   globalThis.fetch=()=>{throw new Error('denied requests must not call GitHub');};
   for(const [client,slug] of [['fedra-ald-t84qz','r15-01'],['bianca-ald-7q2vd','r14-01'],['fedra-ald-t84qz','r14-03'],['bianca-ald-7q2vd','esp-01'],['fedra-ald-t84qz','esp-04']]){

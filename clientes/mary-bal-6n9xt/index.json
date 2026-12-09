@@ -92,7 +92,23 @@
           "link": "https://www.instagram.com/reel/Deec2Hixrxr/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-50.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Cuando te apoyan más los extraños",
-          "orden_grabacion": 1
+          "orden_grabacion": 1,
+          "versiones": [
+            {
+              "g": "g-50",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-50-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Subiste algo que te ilusionaba y te felicitó alguien que ni conoces. Los de siempre no dijeron nada. ¿Te ha pasado?",
+            "A veces un desconocido ve tu esfuerzo antes que alguien que lleva años a tu lado.",
+            "Hay gente que te conoce tanto que le cuesta conocerte de nuevo."
+          ]
         },
         {
           "slug": "g-51",
@@ -107,7 +123,23 @@
           "link": "https://www.instagram.com/reel/Dd49jM3MJ75/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-51.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Callarte mantiene la paz… ¿de quién?",
-          "orden_grabacion": 2
+          "orden_grabacion": 2,
+          "versiones": [
+            {
+              "g": "g-51",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-51-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Dijiste \"no pasa nada\" para evitar una discusión. Pero sí pasaba, y te lo llevaste a la cama.",
+            "Todos están tranquilos desde que dejaste de decir lo que te duele. ¿Tú también?",
+            "¿Cuántas veces has dicho \"mejor me callo\" y después no has podido dejar de pensarlo?"
+          ]
         },
         {
           "slug": "g-52",
@@ -122,7 +154,23 @@
           "link": "https://www.instagram.com/reel/DdrIp-lRUPg/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-52.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: La que siempre puede también se cansa",
-          "orden_grabacion": 3
+          "orden_grabacion": 3,
+          "versiones": [
+            {
+              "g": "g-52",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-52-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Todos te buscan cuando necesitan algo. ¿Quién te pregunta si hoy tú puedes?",
+            "Respondes \"sí, yo te ayudo\" casi en automático. Después te preguntas de dónde vas a sacar fuerzas.",
+            "Eres la primera persona a la que llaman para resolver. ¿Y cuando tú necesitas parar?"
+          ]
         },
         {
           "slug": "g-53",
@@ -137,7 +185,23 @@
           "link": "https://www.instagram.com/reel/Derqf85ROx4/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-53.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Tienes que ser una sinvergüenza",
-          "orden_grabacion": 4
+          "orden_grabacion": 4,
+          "versiones": [
+            {
+              "g": "g-53",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-53-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "¿Cuántas cosas has dejado para después por miedo a que alguien diga \"qué ridícula\"?",
+            "Ya sabes qué quieres hacer. Ahora falta atreverte a que te vean intentarlo.",
+            "Antes de vender, hablar o mostrar lo que haces, ¿cuántas veces te frena la pena?"
+          ]
         },
         {
           "slug": "g-54",
@@ -152,7 +216,23 @@
           "link": "https://www.instagram.com/reel/Dd2wfmesps-/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-54.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Dios tiene planes",
-          "orden_grabacion": 5
+          "orden_grabacion": 5,
+          "versiones": [
+            {
+              "g": "g-54",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-54-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Mandaste ese mensaje pidiendo ayuda. Pasó el día y nadie contestó. ¿De dónde te sostienes entonces?",
+            "Hay días en que no necesitas una solución completa. Necesitas que alguien te diga: \"aquí estoy\".",
+            "Cuando no encuentro una puerta abierta, mi fe también se vuelve un lugar donde sostenerme."
+          ]
         },
         {
           "slug": "g-55",
@@ -167,7 +247,23 @@
           "link": "https://www.instagram.com/reel/DgftQDmocpX/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-55.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Un ojo en la meta y otro en el camino",
-          "orden_grabacion": 6
+          "orden_grabacion": 6,
+          "versiones": [
+            {
+              "g": "g-55",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-55-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "¿Y si esforzarte el doble no te estuviera acercando más rápido? Hay una historia zen que juega con esa pregunta.",
+            "Quieres llegar antes, así que te exiges más y descansas menos. Mira lo que pasa en esta historia.",
+            "Un alumno pregunta cuánto tardará en ser maestro. Cada vez que promete esforzarse más, la respuesta se alarga."
+          ]
         },
         {
           "slug": "g-56",
@@ -182,7 +278,23 @@
           "link": "https://www.instagram.com/reel/DghplOPIYJ7/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-56.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Cuando tus logros incomodan",
-          "orden_grabacion": 7
+          "orden_grabacion": 7,
+          "versiones": [
+            {
+              "g": "g-56",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-56-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Contaste algo que te salió bien y enseguida cambiaron de tema. ¿Te sonó conocido?",
+            "Cuando dices que te fue bien, ¿te felicitan o te explican por qué no fue para tanto?",
+            "Un \"has tenido suerte\" puede sonar muy distinto cuando nunca viene acompañado de un \"felicidades\"."
+          ]
         },
         {
           "slug": "g-57",
@@ -197,7 +309,23 @@
           "link": "https://www.instagram.com/reel/DgGUtlctWcA/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-57.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Yo no podría subir esos videítos",
-          "orden_grabacion": 8
+          "orden_grabacion": 8,
+          "versiones": [
+            {
+              "g": "g-57",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-57-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "\"Amiga, ¿y no te da pena que todos vean esos videos tuyos? Yo no me animaría\".",
+            "\"Qué valor el tuyo para exponerte así en Instagram. Yo me moriría de vergüenza\".",
+            "\"Ay, amiga, vi lo que subiste. Qué atrevida. A mí sí me daría pena hacer eso\"."
+          ]
         },
         {
           "slug": "g-58",
@@ -212,7 +340,23 @@
           "link": "https://www.instagram.com/reel/DgVqCiJhCS-/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-58.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Pedir perdón hasta por llorar",
-          "orden_grabacion": 9
+          "orden_grabacion": 9,
+          "versiones": [
+            {
+              "g": "g-58",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-58-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Le cambiaste un poquito el tono y ya te preguntó si hizo algo malo. Ni siquiera estabas enojada.",
+            "Le das un regalo y, antes de abrirlo, ya está pensando cómo pagártelo. ¿Has visto eso?",
+            "Hay personas que, cuando algo bueno les pasa, empiezan a prepararse para perderlo."
+          ]
         },
         {
           "slug": "g-65",
@@ -227,7 +371,23 @@
           "link": "https://www.instagram.com/reel/DB1rY40sx__/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-65.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Si tengo que pedirlo, entonces ya no lo quiero",
-          "orden_grabacion": 10
+          "orden_grabacion": 10,
+          "versiones": [
+            {
+              "g": "g-65",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-65-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Te preguntó qué querías y dijiste \"nada\". Después te dolió que no lo supiera.",
+            "¿Eso que esperas de tu pareja ya se lo dijiste o estás esperando que lo descubra?",
+            "A veces esperamos una prueba de amor y a la otra persona ni siquiera le hemos explicado qué estamos necesitando."
+          ]
         },
         {
           "slug": "g-67",
@@ -242,7 +402,23 @@
           "link": "https://www.instagram.com/reel/DE3X_dtTNmK/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-67.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Crecer a veces implica caminar sola",
-          "orden_grabacion": 11
+          "orden_grabacion": 11,
+          "versiones": [
+            {
+              "g": "g-67",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-67-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Estás cambiando cosas en tu vida y, de pronto, algunas conversaciones ya no se sienten igual.",
+            "¿Te ha pasado que empiezas a elegir distinto y ya no sabes bien dónde encajas?",
+            "Antes coincidían en todo. Ahora tú quieres algo diferente y estás aprendiendo qué hacer con esa distancia."
+          ]
         },
         {
           "slug": "g-62",
@@ -257,7 +433,23 @@
           "link": "https://www.instagram.com/reel/DYNzrzSM06z/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-62.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Una pareja que rema cuando te cansas",
-          "orden_grabacion": 12
+          "orden_grabacion": 12,
+          "versiones": [
+            {
+              "g": "g-62",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-62-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "¿Cómo responde tu pareja cuando ya no puedes más? Valentina Ortiz contó un paseo en kayak con Javi que da para pensarlo.",
+            "Valentina Ortiz se cansó a mitad de un paseo en kayak con Javi. Lo que él hizo después explica mucho del trabajo en pareja.",
+            "Un paseo en dos kayaks terminó en una reflexión sobre pareja. Es una historia que contó Valentina Ortiz con Javi."
+          ]
         },
         {
           "slug": "g-59",
@@ -272,7 +464,23 @@
           "link": "https://www.instagram.com/reel/C9p19L5Sv78/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-59.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Cuatro consejos para una hermana menor",
-          "orden_grabacion": 13
+          "orden_grabacion": 13,
+          "versiones": [
+            {
+              "g": "g-59",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-59-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Si mi hermana menor me dijera \"no sé qué hacer\", empezaría por estas cuatro cosas.",
+            "Antes de hacer algo sólo por encajar, escucha estos cuatro consejos.",
+            "Hay decisiones pequeñas que merecen que te detengas. Estas son cuatro cosas que le diría a una mujer más joven."
+          ]
         },
         {
           "slug": "g-61",
@@ -287,7 +495,23 @@
           "link": "https://www.instagram.com/reel/C6KeMUxonF4/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-61.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Dejar de perseguir y aprender a estar sola",
-          "orden_grabacion": 14
+          "orden_grabacion": 14,
+          "versiones": [
+            {
+              "g": "g-61",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-61-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Ya mandaste otro mensaje, ya cambiaste tus planes… y sigues esperando que esa persona haga un espacio para ti.",
+            "¿Te estás quedando porque quieres estar ahí o porque te asusta más irte sola?",
+            "Cuando dejas de insistir, también puedes ver quién se acerca por voluntad propia."
+          ]
         },
         {
           "slug": "g-63",
@@ -302,7 +526,23 @@
           "link": "https://www.instagram.com/reel/C6O4o4csL3_/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-63.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Cuando no acompañan tu crecimiento",
-          "orden_grabacion": 15
+          "orden_grabacion": 15,
+          "versiones": [
+            {
+              "g": "g-63",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-63-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Antes le gustaba que tuvieras sueños. Ahora que estás haciendo algo por ellos, parece molestarle.",
+            "¿Te apoyan mientras lo cuentas, pero te ponen peros cuando empiezas a hacerlo?",
+            "Cambiaste de planes, empezaste a esforzarte y alguien cercano te pide que vuelvas a ser \"la de antes\"."
+          ]
         },
         {
           "slug": "g-60",
@@ -317,7 +557,23 @@
           "link": "https://www.instagram.com/reel/DAzUaOkssjt/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-60.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: ¿La peor generación o la mejor?",
-          "orden_grabacion": 16
+          "orden_grabacion": 16,
+          "versiones": [
+            {
+              "g": "g-60",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-60-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "\"Los de antes aguantaban más\". Sí, pero también podemos preguntarnos qué tuvieron que aguantar.",
+            "Pedir ayuda, cuestionar una costumbre, decir \"esto me duele\". ¿Eso nos hace una generación más débil?",
+            "Cada generación escucha que la anterior era mejor. ¿Y si miráramos también lo que estamos intentando cambiar?"
+          ]
         },
         {
           "slug": "g-64",
@@ -332,7 +588,23 @@
           "link": "https://www.instagram.com/reel/DHj8tRRMBFR/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-64.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Volver a tu feminidad",
-          "orden_grabacion": 17
+          "orden_grabacion": 17,
+          "versiones": [
+            {
+              "g": "g-64",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-64-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "¿Cuándo empezaste a sentir que descansar, confiar o recibir cuidado te hacía menos fuerte?",
+            "Puedes con muchas cosas. Pero, ¿también te das permiso de sentir mientras las haces?",
+            "Si todo depende de que tú controles, resuelvas y resistas, ¿en qué momento te toca recibir?"
+          ]
         },
         {
           "slug": "g-66",
@@ -347,7 +619,23 @@
           "link": "https://www.instagram.com/reel/DFlx31rz31x/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-66.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Gracias por no creer en mí",
-          "orden_grabacion": 18
+          "orden_grabacion": 18,
+          "versiones": [
+            {
+              "g": "g-66",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-66-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "Que alguien diga \"eso no se puede\" no alcanza para decidir hasta dónde puedes intentarlo.",
+            "Contaste tu idea y te respondieron con todo lo que podía salir mal. ¿Ahora qué haces con eso?",
+            "¿Cuántas veces has descartado algo que querías porque alguien más no pudo imaginarlo?"
+          ]
         },
         {
           "slug": "g-68",
@@ -362,7 +650,23 @@
           "link": "https://www.instagram.com/reel/DBZNm5QMNaU/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-68.jpg",
           "thumb_alt": "Miniatura original del reel de referencia: Subir estándares en cinco pasos",
-          "orden_grabacion": 19
+          "orden_grabacion": 19,
+          "versiones": [
+            {
+              "g": "g-68",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-68-original",
+              "t": "Guion original",
+              "soloLectura": true
+            }
+          ],
+          "hooks": [
+            "¿Estás pidiendo demasiado o llevas tiempo pidiendo lo básico? Revisemos cinco cosas.",
+            "Antes de dar otra oportunidad, mira estas cinco cosas que también cuentan en una relación.",
+            "Te dice que te quiere, pero tú sigues sin saber qué lugar tienes. Hay cinco cosas que vale la pena observar."
+          ]
         }
       ],
       "referenciasVisibles": true

@@ -40,6 +40,11 @@
   .locbar{background:var(--gray-bg); padding:8px 12px; border-radius:10px;}
   .locpick{border:1px solid var(--teal); background:#fff; color:var(--teal-dark); border-radius:999px; cursor:pointer;}
   .locpick.on, .verbar button.on{background:var(--teal); color:#fff; font-weight:600;}
+  .hook-options{display:block; border:1px solid var(--line); border-radius:10px; padding:10px 14px;}
+  .hook-options summary{cursor:pointer; font-weight:600; color:var(--teal-dark);}
+  .hook-options ol{margin:12px 0 0; padding-left:22px;}
+  .hook-options li{padding:8px 0; color:var(--ink); font-size:14px;}
+  .hook-options li p{margin:0 0 6px;}
   .locchip{font-size:11px; padding:2px 9px; border-radius:999px; background:var(--teal); color:#fff; margin-left:6px;}
   .cardlocrow{display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin:8px 0 2px;}
   .cardloclbl{font-size:12px; color:var(--muted);}
@@ -555,6 +560,9 @@ function renderGuion(g, canonical, backHref, opts){
   const verbar = (opts.versiones && opts.versiones.length > 1)
     ? `<div class="refbar verbar"><span>📄 Versión:</span> ${opts.versiones.map(v => `<a href="?c=${attr(opts.client)}&g=${attr(v.g)}"><button class="mini${v.g===opts.slug?' on':''}">${esc(v.t)}</button></a>`).join(' ')}</div>`
     : '';
+  const hookbar = opts.client !== 'fedra-ald-t84qz' && opts.hooks?.length
+    ? `<details class="refbar hook-options"><summary>${opts.hooks.length} hooks alternativos</summary><ol>${opts.hooks.map((hook,i)=>`<li><p>${esc(hook)}</p><button class="mini" data-copy-hook="${i}">Copiar hook ${i+1}</button></li>`).join('')}</ol></details>`
+    : '';
   const founders = (opts.client && LOCUTORES[opts.client]) ? LOCUTORES[opts.client] : null;
   const locbar = founders ? `<div class="refbar locbar"><span>🎙️ Locutor:</span> ${founders.map(n=>`<button class="mini locpick${opts.locutor===n?' on':''}" data-loc="${attr(n)}">${esc(n)}</button>`).join(' ')} ${opts.locutor?'':'<span style="color:var(--muted)">sin asignar</span>'}</div>` : '';
   $('#app').innerHTML = `
@@ -562,6 +570,8 @@ function renderGuion(g, canonical, backHref, opts){
     <div class="meta-chips">${chips}</div>
     ${(adm || backHref)?`<div class="refbar">${adm?`<button class="mini" onclick="copy('${canonical.replace(/'/g,"\\'")}','Link copiado')">🔗 Copiar link del guion</button> `:''}${backHref?`<a href="${backHref}" style="font-size:12px;">← todos mis guiones</a>`:''}</div>`:''}
     ${verbar}
+    ${opts.soloLectura ? '<p class="refbar">Guion original conservado · sólo lectura</p>' : ''}
+    ${hookbar}
     ${refblock}
     ${skinRefControls(opts.client)}
     ${opts.privateNotes ? `<details class="refbar"><summary>Notas internas · edición</summary><pre style="white-space:pre-wrap">${esc(opts.privateNotes)}</pre></details>` : ''}
@@ -574,7 +584,7 @@ function renderGuion(g, canonical, backHref, opts){
       <button data-v="tp">Teleprompter</button>
     </div>
     <div id="v-conv">
-      <div class="toolrow"><button class="mini" id="toggleNotas"${opts.client==='fedra-ald-t84qz'?' hidden':''}>Ocultar indicaciones</button><button class="mini" id="editBtn">✎ Editar</button></div>
+      <div class="toolrow"><button class="mini" id="toggleNotas"${opts.client==='fedra-ald-t84qz'?' hidden':''}>Ocultar indicaciones</button><button class="mini" id="editBtn"${opts.soloLectura?' hidden':''}>✎ Editar</button></div>
       <div id="prendas-root"></div>
       ${conv}
     </div>
@@ -593,6 +603,7 @@ function renderGuion(g, canonical, backHref, opts){
     $('#toggleNotas').textContent = document.body.classList.contains('hide-notas') ? 'Mostrar indicaciones' : 'Ocultar indicaciones';
   };
   $('#copyPlain').onclick = () => copy(plainText(g),'Guion copiado · pégalo en Google Docs');
+  document.querySelectorAll('[data-copy-hook]').forEach(b => b.onclick = () => copy(opts.hooks[Number(b.dataset.copyHook)],'Hook copiado'));
   if (founders) document.querySelectorAll('.locpick').forEach(b => b.onclick = () => setLocutor(opts.client, opts.slug, b));
   document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
     if (b.dataset.v === 'tp') { openTP(g, spk); return; }
@@ -673,6 +684,7 @@ function renderGuion(g, canonical, backHref, opts){
   };
 
   $('#editBtn').onclick = async () => {
+    if (opts.soloLectura) return;
     const p = await unlockScript('Contraseña de edición', opts.client, opts.slug);
     if (!p) return;
     $('#v-edit').innerHTML = buildForm();
@@ -1323,18 +1335,19 @@ function openTP(g, spk){
   $('#tpscroll').scrollTop = 0;
   setPlay(false);
   setTPEdit(false);
-  $('#tpedit').style.display = (isAdmin()) ? '' : 'none';   // solo admin edita en vivo
+  $('#tpedit').style.display = (isAdmin() && !TPCTX?.opts?.soloLectura) ? '' : 'none';   // solo admin edita en vivo
 }
 function setTPEdit(on){
+  if (on && TPCTX?.opts?.soloLectura) return;
   $('#tp').classList.toggle('editing', on);
   document.querySelectorAll('#tptext .tx').forEach(sp => sp.contentEditable = on ? 'true' : 'false');
-  $('#tpedit').style.display = on ? 'none' : (isAdmin() ? '' : 'none');
+  $('#tpedit').style.display = on ? 'none' : (isAdmin() && !TPCTX?.opts?.soloLectura ? '' : 'none');
   $('#tpsave').style.display = on ? '' : 'none';
   $('#tpcanceledit').style.display = on ? '' : 'none';
   if (on){ setPlay(false); const first = document.querySelector('#tptext .tx'); if (first) first.focus(); }
 }
 async function saveTPEdits(){
-  const ctx = TPCTX; if (!ctx || !ctx.g) return;
+  const ctx = TPCTX; if (!ctx || !ctx.g || ctx.opts?.soloLectura) return;
   document.querySelectorAll('#tptext .l').forEach(el => {
     const li = parseInt(el.dataset.li, 10);
     const tx = el.querySelector('.tx');
@@ -1475,7 +1488,7 @@ async function boot(){
             if (it.thumb) { thumb = it.thumb; thumbAlt = it.thumb_alt; }
             if (it.link || it.ref) ref = it.link || it.ref;
             if (vs.length) versiones = vs;
-            recOptions = { prendasEnTexto:rec.prendasEnTexto, referenciasVisibles:rec.referenciasVisibles, hooks:it.hooks };
+            recOptions = { prendasEnTexto:rec.prendasEnTexto, referenciasVisibles:rec.referenciasVisibles, hooks:it.hooks, soloLectura:!!vs.find(v => v.g === g)?.soloLectura };
           }
         }));
       }catch(e){}
