@@ -7,7 +7,7 @@
       "fecha": "Por confirmar",
       "locacion": "Por definir",
       "abierta": true,
-      "ventana": "9 videos · Referencias elegidas por Mary",
+      "ventana": "19 videos · Referencias elegidas por Mary y selección de Valentina",
       "nota": "Adaptaciones cercanas al hook y recorrido de las referencias. Las fichas identifican la fuente; Miniatura controla la portada final de Mary.",
       "timeline": [
         {
@@ -41,6 +41,40 @@
             "g-56",
             "g-57",
             "g-58"
+          ]
+        },
+        {
+          "hora": "10–12",
+          "titulo": "Pareja, cambios y apoyo",
+          "slugs": [
+            "g-65",
+            "g-67",
+            "g-62"
+          ]
+        },
+        {
+          "hora": "13–15",
+          "titulo": "Decisiones, límites y crecimiento",
+          "slugs": [
+            "g-59",
+            "g-61",
+            "g-63"
+          ]
+        },
+        {
+          "hora": "16–18",
+          "titulo": "Perspectiva, identidad y atreverse",
+          "slugs": [
+            "g-60",
+            "g-64",
+            "g-66"
+          ]
+        },
+        {
+          "hora": "19",
+          "titulo": "Estándares en pareja",
+          "slugs": [
+            "g-68"
           ]
         }
       ],
@@ -179,6 +213,156 @@
           "thumb": "clientes/mary-bal-6n9xt/refs/g-58.svg",
           "thumb_alt": "Ficha de referencia: Pedir perdón hasta por llorar · Marta Barranco; no es portada final de Mary",
           "orden_grabacion": 9
+        },
+        {
+          "slug": "g-65",
+          "titulo": "Si tengo que pedirlo, entonces ya no lo quiero",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 10 · 65–85 seg aprox. · Adaptación cercana con paráfrasis · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DB1rY40sx__/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-65.svg",
+          "thumb_alt": "Ficha de referencia: Si tengo que pedirlo, entonces ya no lo quiero · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 10
+        },
+        {
+          "slug": "g-67",
+          "titulo": "Crecer a veces implica caminar sola",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 11 · 85–110 seg aprox. · Adaptación cercana con paráfrasis · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DE3X_dtTNmK/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-67.svg",
+          "thumb_alt": "Ficha de referencia: Crecer a veces implica caminar sola · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 11
+        },
+        {
+          "slug": "g-62",
+          "titulo": "Una pareja que rema cuando te cansas",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 12 · 100–125 seg aprox. · Adaptación de un relato atribuido a Valentina · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DYNzrzSM06z/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-62.svg",
+          "thumb_alt": "Ficha de referencia: Una pareja que rema cuando te cansas · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 12
+        },
+        {
+          "slug": "g-59",
+          "titulo": "Cuatro consejos para una hermana menor",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 13 · 90–115 seg aprox. · Adaptación cercana con paráfrasis · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/C9p19L5Sv78/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-59.svg",
+          "thumb_alt": "Ficha de referencia: Cuatro consejos para una hermana menor · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 13
+        },
+        {
+          "slug": "g-61",
+          "titulo": "Dejar de perseguir y aprender a estar sola",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 14 · 80–105 seg aprox. · Adaptación cercana con paráfrasis · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/C6KeMUxonF4/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-61.svg",
+          "thumb_alt": "Ficha de referencia: Dejar de perseguir y aprender a estar sola · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 14
+        },
+        {
+          "slug": "g-63",
+          "titulo": "Cuando no acompañan tu crecimiento",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 15 · 55–75 seg aprox. · Adaptación de la reflexión, sin oferta comercial · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/C6O4o4csL3_/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-63.svg",
+          "thumb_alt": "Ficha de referencia: Cuando no acompañan tu crecimiento · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 15
+        },
+        {
+          "slug": "g-60",
+          "titulo": "¿La peor generación o la mejor?",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 16 · 85–110 seg aprox. · Adaptación con ajustes de generalizaciones · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DAzUaOkssjt/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-60.svg",
+          "thumb_alt": "Ficha de referencia: ¿La peor generación o la mejor? · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 16
+        },
+        {
+          "slug": "g-64",
+          "titulo": "Volver a tu feminidad",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 17 · 100–130 seg aprox. · Versión hablada del texto en pantalla y la descripción · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DHj8tRRMBFR/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-64.svg",
+          "thumb_alt": "Ficha de referencia: Volver a tu feminidad · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 17
+        },
+        {
+          "slug": "g-66",
+          "titulo": "Gracias por no creer en mí",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 18 · 45–65 seg aprox. · Versión hablada del texto en pantalla y la descripción · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DFlx31rz31x/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-66.svg",
+          "thumb_alt": "Ficha de referencia: Gracias por no creer en mí · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 18
+        },
+        {
+          "slug": "g-68",
+          "titulo": "Subir estándares en cinco pasos",
+          "marca": "Referencia · Valentina",
+          "info": "Toma 19 · 70–90 seg aprox. · Adaptación cercana con ajustes de absolutos · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DBZNm5QMNaU/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-68.svg",
+          "thumb_alt": "Ficha de referencia: Subir estándares en cinco pasos · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 19
         }
       ]
     },
