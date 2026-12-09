@@ -7,7 +7,7 @@
       "fecha": "Por confirmar",
       "locacion": "Por definir",
       "abierta": true,
-      "ventana": "5 videos · Referencias elegidas por Mary",
+      "ventana": "9 videos · Referencias elegidas por Mary",
       "nota": "Adaptaciones cercanas al hook y recorrido de las referencias. Las fichas identifican la fuente; Miniatura controla la portada final de Mary.",
       "timeline": [
         {
@@ -26,11 +26,21 @@
           ]
         },
         {
-          "hora": "04–05",
-          "titulo": "Mostrarse y confiar",
+          "hora": "04–06",
+          "titulo": "Mostrarse, confiar y recorrer el camino",
           "slugs": [
             "g-53",
-            "g-54"
+            "g-54",
+            "g-55"
+          ]
+        },
+        {
+          "hora": "07–09",
+          "titulo": "Logros, amistad y vínculos",
+          "slugs": [
+            "g-56",
+            "g-57",
+            "g-58"
           ]
         }
       ],
@@ -109,6 +119,66 @@
           "thumb": "clientes/mary-bal-6n9xt/refs/g-54.svg",
           "thumb_alt": "Ficha de referencia: Dios tiene planes · Michelle Barrera; no es portada final de Mary",
           "orden_grabacion": 5
+        },
+        {
+          "slug": "g-55",
+          "titulo": "Un ojo en la meta y otro en el camino",
+          "marca": "Referencia · R04",
+          "info": "Toma 06 · 65–85 seg aprox. · Adaptación cercana con paráfrasis · Lucía Troyano",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DgftQDmocpX/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-55.svg",
+          "thumb_alt": "Ficha de referencia: Un ojo en la meta y otro en el camino · Lucía Troyano; no es portada final de Mary",
+          "orden_grabacion": 6
+        },
+        {
+          "slug": "g-56",
+          "titulo": "Cuando tus logros incomodan",
+          "marca": "Referencia · R04",
+          "info": "Toma 07 · 45–60 seg aprox. · Adaptación cercana con paráfrasis · Lucía Troyano",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DghplOPIYJ7/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-56.svg",
+          "thumb_alt": "Ficha de referencia: Cuando tus logros incomodan · Lucía Troyano; no es portada final de Mary",
+          "orden_grabacion": 7
+        },
+        {
+          "slug": "g-57",
+          "titulo": "Yo no podría subir esos videítos",
+          "marca": "Referencia · R04",
+          "info": "Toma 08 · 85–110 seg aprox. · Adaptación cercana con paráfrasis · Genesis Sappelt",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DgGUtlctWcA/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-57.svg",
+          "thumb_alt": "Ficha de referencia: Yo no podría subir esos videítos · Genesis Sappelt; no es portada final de Mary",
+          "orden_grabacion": 8
+        },
+        {
+          "slug": "g-58",
+          "titulo": "Pedir perdón hasta por llorar",
+          "marca": "Referencia · R04",
+          "info": "Toma 09 · 85–110 seg aprox. · Adaptación cercana con paráfrasis · Marta Barranco",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DgVqCiJhCS-/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-58.svg",
+          "thumb_alt": "Ficha de referencia: Pedir perdón hasta por llorar · Marta Barranco; no es portada final de Mary",
+          "orden_grabacion": 9
         }
       ]
     },
