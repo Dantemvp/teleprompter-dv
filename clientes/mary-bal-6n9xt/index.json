@@ -2,6 +2,117 @@
   "cliente": "Mary Baltazar",
   "grabaciones": [
     {
+      "rec": "R04",
+      "nombre": "Cuarta grabación",
+      "fecha": "Por confirmar",
+      "locacion": "Por definir",
+      "abierta": true,
+      "ventana": "5 videos · Referencias elegidas por Mary",
+      "nota": "Adaptaciones cercanas al hook y recorrido de las referencias. Las fichas identifican la fuente; Miniatura controla la portada final de Mary.",
+      "timeline": [
+        {
+          "hora": "Preparar",
+          "titulo": "Audio, encuadre y luz",
+          "slugs": [],
+          "nota": "Probar una toma y revisar audio. Grabar también una toma limpia para la portada de cada pieza."
+        },
+        {
+          "hora": "01–03",
+          "titulo": "Apoyo, límites y cansancio",
+          "slugs": [
+            "g-50",
+            "g-51",
+            "g-52"
+          ]
+        },
+        {
+          "hora": "04–05",
+          "titulo": "Mostrarse y confiar",
+          "slugs": [
+            "g-53",
+            "g-54"
+          ]
+        }
+      ],
+      "guiones": [
+        {
+          "slug": "g-50",
+          "titulo": "Cuando te apoyan más los extraños",
+          "marca": "Referencia · R04",
+          "info": "Toma 01 · 45–60 seg aprox. · Adaptación cercana con paráfrasis · Lauris Parra",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/Deec2Hixrxr/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-50.svg",
+          "thumb_alt": "Ficha de referencia: Cuando te apoyan más los extraños · Lauris Parra; no es portada final de Mary",
+          "orden_grabacion": 1
+        },
+        {
+          "slug": "g-51",
+          "titulo": "Callarte mantiene la paz… ¿de quién?",
+          "marca": "Referencia · R04",
+          "info": "Toma 02 · 45–60 seg aprox. · Adaptación cercana con paráfrasis · Valentina Ortiz",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/Dd49jM3MJ75/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-51.svg",
+          "thumb_alt": "Ficha de referencia: Callarte mantiene la paz… ¿de quién? · Valentina Ortiz; no es portada final de Mary",
+          "orden_grabacion": 2
+        },
+        {
+          "slug": "g-52",
+          "titulo": "La que siempre puede también se cansa",
+          "marca": "Referencia · R04",
+          "info": "Toma 03 · 45–60 seg aprox. · Escena breve + desarrollo desde la descripción de la referencia · Tatiana Flores",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DdrIp-lRUPg/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-52.svg",
+          "thumb_alt": "Ficha de referencia: La que siempre puede también se cansa · Tatiana Flores; no es portada final de Mary",
+          "orden_grabacion": 3
+        },
+        {
+          "slug": "g-53",
+          "titulo": "Tienes que ser una sinvergüenza",
+          "marca": "Referencia · R04",
+          "info": "Toma 04 · 65–85 seg aprox. · Adaptación cercana con paráfrasis · Lauris Parra",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/Derqf85ROx4/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-53.svg",
+          "thumb_alt": "Ficha de referencia: Tienes que ser una sinvergüenza · Lauris Parra; no es portada final de Mary",
+          "orden_grabacion": 4
+        },
+        {
+          "slug": "g-54",
+          "titulo": "Dios tiene planes",
+          "marca": "Referencia · R04",
+          "info": "Toma 05 · 55–75 seg aprox. · Adaptación cercana con paráfrasis · Michelle Barrera",
+          "categoria": "guion",
+          "tipo": "md",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/Dd2wfmesps-/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-54.svg",
+          "thumb_alt": "Ficha de referencia: Dios tiene planes · Michelle Barrera; no es portada final de Mary",
+          "orden_grabacion": 5
+        }
+      ]
+    },
+    {
       "rec": "R03",
       "nombre": "Tercera grabación",
       "fecha": "Por confirmar",
