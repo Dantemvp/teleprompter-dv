@@ -2,6 +2,21 @@
   "cliente": "Dra. Fedra Aldama",
   "grabaciones": [
     {
+      "rec": "R18",
+      "nombre": "Grabación 18 · Ni cuando cobraba veinte pesos",
+      "fecha": "Por definir",
+      "locacion": "Consultorio",
+      "guiones": [
+        {
+          "slug": "r18-01",
+          "titulo": "Ni cuando cobraba veinte pesos",
+          "info": "1:40–1:55 estimados",
+          "categoria": "guion",
+          "grabado": false
+        }
+      ]
+    },
+    {
       "rec": "PROD",
       "nombre": "Productos · un video por producto",
       "fecha": "Por definir",
