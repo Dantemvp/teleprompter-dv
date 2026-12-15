@@ -106,7 +106,7 @@
           "categoria": "guion",
           "tipo": "md",
           "grabado": false,
-          "miniatura": false,
+          "miniatura": true,
           "locutor": "Mary",
           "link": "https://www.instagram.com/reel/DdMBq2_O9D8/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-70.jpg",
