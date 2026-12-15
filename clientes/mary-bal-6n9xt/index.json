@@ -8,15 +8,61 @@
       "locacion": "Por definir",
       "abierta": true,
       "referenciasVisibles": true,
-      "ventana": "15 de diciembre de 2026 · 2 referencias de Mary",
-      "nota": "Las imágenes son miniaturas de los reels originales. Las portadas de Mary se registran por separado.",
+      "ventana": "15 dic · 12 guiones y 6 ideas",
+      "nota": "Las seis referencias de Valentina quedan para elegir. Las imágenes corresponden a los reels de referencia.",
       "timeline": [
         {
-          "hora": "01–02",
-          "titulo": "Referencias de Mary",
+          "hora": "01–03",
+          "titulo": "Hábitos, crítica y pareja",
           "slugs": [
             "g-69",
-            "g-70"
+            "g-70",
+            "g-71"
+          ]
+        },
+        {
+          "hora": "04–06",
+          "titulo": "Lealtad, hijos y oración",
+          "slugs": [
+            "g-72",
+            "g-73",
+            "g-74"
+          ]
+        },
+        {
+          "hora": "07–09",
+          "titulo": "Interés, sinceridad y amistad",
+          "slugs": [
+            "g-75",
+            "g-76",
+            "g-77"
+          ]
+        },
+        {
+          "hora": "10–12",
+          "titulo": "Límites, tentaciones y perdón",
+          "slugs": [
+            "g-78",
+            "g-79",
+            "g-80"
+          ]
+        },
+        {
+          "hora": "Ideas",
+          "titulo": "Valentina · Más comentadas",
+          "slugs": [
+            "g-81",
+            "g-82",
+            "g-83"
+          ]
+        },
+        {
+          "hora": "Ideas",
+          "titulo": "Valentina · Más vistas",
+          "slugs": [
+            "g-84",
+            "g-85",
+            "g-86"
           ]
         }
       ],
@@ -24,32 +70,458 @@
         {
           "slug": "g-69",
           "titulo": "Lo que tus hábitos dicen de ti",
-          "marca": "G69 · Referencia",
-          "info": "Toma 01 · @mariaacvillalba · Instagram",
+          "marca": "G69 · R05",
+          "info": "@mariaacvillalba · 85–115 s aprox. · 3 hooks alternativos",
           "categoria": "guion",
-          "tipo": "ref",
+          "tipo": "md",
           "grabado": false,
           "miniatura": false,
           "locutor": "Mary",
           "link": "https://www.instagram.com/reel/DeIHQIzqK0P/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-69.jpg",
           "thumb_alt": "Miniatura original de @mariaacvillalba · Lo que tus hábitos dicen de ti",
-          "orden_grabacion": 1
+          "orden_grabacion": 1,
+          "hooks": [
+            "Te voy a decir en qué se nota que una mujer ya dejó de quedar bien con todo el mundo.",
+            "Esa seguridad que le admiras se la ganó en días en los que nadie la estaba viendo.",
+            "¿Qué cambió en ti el día que empezaste a cumplirte lo que te prometías?"
+          ],
+          "versiones": [
+            {
+              "g": "g-69",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-69-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ]
         },
         {
           "slug": "g-70",
           "titulo": "La regla es simple, amiga",
-          "marca": "G70 · Referencia",
-          "info": "Toma 02 · @mariaprietooficial · Instagram",
+          "marca": "G70 · R05",
+          "info": "@mariaprietooficial · 65–90 s aprox. · 3 hooks alternativos",
           "categoria": "guion",
-          "tipo": "ref",
+          "tipo": "md",
           "grabado": false,
           "miniatura": false,
           "locutor": "Mary",
           "link": "https://www.instagram.com/reel/DdMBq2_O9D8/",
           "thumb": "clientes/mary-bal-6n9xt/refs/g-70.jpg",
           "thumb_alt": "Miniatura original de @mariaprietooficial · La regla es simple, amiga",
-          "orden_grabacion": 2
+          "orden_grabacion": 2,
+          "hooks": [
+            "¿Te has fijado quién te dice “qué bonita” y quién se espera a que te vayas para hablar de ti?",
+            "Hay gente que se sabe tu vida de memoria y tú ni enterada de la suya.",
+            "Mientras tú estás viendo cómo hacerle para cumplir tu sueño, alguien anda viendo qué le critica."
+          ],
+          "versiones": [
+            {
+              "g": "g-70",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-70-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ]
+        },
+        {
+          "slug": "g-71",
+          "titulo": "El que se enamora pierde",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/Dg0lnA4x0Cj/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-71.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · El que se enamora pierde",
+          "marca": "G71 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "¿En qué momento que se te note que quieres a alguien se volvió una desventaja?",
+            "Si te mueres por escribirle y a él también le pasa, ¿quién se supone que está ganando aquí?",
+            "Qué cansado querer a alguien y tener que actuar como si te diera igual."
+          ],
+          "versiones": [
+            {
+              "g": "g-71",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-71-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 70–90 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 3
+        },
+        {
+          "slug": "g-72",
+          "titulo": "Quién cuida tu nombre",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DduRz_-KGrc/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-72.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · Quién cuida tu nombre",
+          "marca": "G72 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "¿A quién le confiarías tu nombre en una mesa en la que tú no estás?",
+            "Para saber si alguien es leal, me gustaría escuchar qué hace cuando empiezan a hablar de ti.",
+            "A veces la persona que mejor sabe cómo lastimarte es la misma a la que le contaste dónde te dolía."
+          ],
+          "versiones": [
+            {
+              "g": "g-72",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-72-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 60–80 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 4
+        },
+        {
+          "slug": "g-73",
+          "titulo": "La última vez que te pide ayuda",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/Ddo_1Z7B8P-/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-73.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · La última vez que te pide ayuda",
+          "marca": "G73 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "Un día le vas a abrochar el cinturón por última vez y ese día ni siquiera te vas a dar cuenta.",
+            "¿Cuándo fue la última vez que tu hijo te dijo “yo solito” y de veras pudo?",
+            "Hay cosas que hoy haces veinte veces al día por tus hijos y un día vas a extrañar hacer una sola."
+          ],
+          "versiones": [
+            {
+              "g": "g-73",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-73-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 65–85 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 5
+        },
+        {
+          "slug": "g-74",
+          "titulo": "Cuando le hablo a Dios de ti",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DdZkTzDOF_L/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-74.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · Cuando le hablo a Dios de ti",
+          "marca": "G74 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "Hay veces que terminas de contarme lo que te pasa y, en cuanto colgamos, me pongo a rezar por ti.",
+            "A lo mejor nunca te has enterado de cuántas veces le he hablado a Dios de ti.",
+            "Hay una manera de decirte que te quiero que casi siempre te agarra dormido."
+          ],
+          "versiones": [
+            {
+              "g": "g-74",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-74-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 25–35 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 6
+        },
+        {
+          "slug": "g-75",
+          "titulo": "Que se vaya",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DcL1G2qRzvg/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-75.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · Que se vaya",
+          "marca": "G75 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "¿Cuántas veces has borrado un mensaje bonito por miedo a verte demasiado intensa?",
+            "Te tardaste dos horas en contestarle y llevabas una hora cincuenta y nueve pensando en él.",
+            "Ese “jajaja” que mandaste primero decía “me muero de ganas de verte”."
+          ],
+          "versiones": [
+            {
+              "g": "g-75",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-75-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 55–75 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 7
+        },
+        {
+          "slug": "g-76",
+          "titulo": "La amiga que te dice la verdad",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DcEf8sGxm6o/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-76.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · La amiga que te dice la verdad",
+          "marca": "G76 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "¿A cuál de tus amigas le cuentas lo que pasó cuando sabes que tú la regaste?",
+            "La persona que te dijo “ahí sí te pasaste” a lo mejor fue la única que te cuidó ese día.",
+            "Qué fácil confundir a alguien que siempre nos da la razón con alguien que nos quiere."
+          ],
+          "versiones": [
+            {
+              "g": "g-76",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-76-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 60–75 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 8
+        },
+        {
+          "slug": "g-77",
+          "titulo": "No olvides a esa persona",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/Db-6T7KR4zL/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-77.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · No olvides a esa persona",
+          "marca": "G77 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "Abre el teléfono y busca quién te escribió la última vez nada más para saber cómo estabas.",
+            "Hay alguien que conoce la peor temporada de tu vida y todavía se acuerda de preguntarte cómo amaneciste.",
+            "¿A quién le marcas cuando te pasa algo buenísimo y sabes que le va a dar tanto gusto como a ti?"
+          ],
+          "versiones": [
+            {
+              "g": "g-77",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-77-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 55–75 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 9
+        },
+        {
+          "slug": "g-78",
+          "titulo": "Poner límites también es espiritual",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DbN5a6mRibu/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-78.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · Poner límites también es espiritual",
+          "marca": "G78 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "¿En qué momento aprendimos que para ser buena con los demás hay que decirles que sí a todos?",
+            "A veces lo que te cuesta de poner un límite es la culpa que te da después.",
+            "Hasta Jesús se apartaba a orar cuando todavía había gente buscándolo."
+          ],
+          "versiones": [
+            {
+              "g": "g-78",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-78-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 60–75 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 10
+        },
+        {
+          "slug": "g-79",
+          "titulo": "Los siete pecados que ahora suenan a consejos",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/Da-ahEToLDe/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-79.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · Los siete pecados que ahora suenan a consejos",
+          "marca": "G79 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "Te voy a decir siete cosas que hoy suenan a consejo y antes conocíamos como pecados capitales.",
+            "Escucha cómo cambia un pecado capital cuando te lo vende alguien que dice que quiere verte triunfar.",
+            "“Que les duela verte ganar”. ¿Te suena a motivación? A mí me suena a uno de los siete pecados capitales."
+          ],
+          "versiones": [
+            {
+              "g": "g-79",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-79-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 65–85 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 11
+        },
+        {
+          "slug": "g-80",
+          "titulo": "Perdonar y volver son dos decisiones",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/Da5WV-2oDPf/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-80.jpg",
+          "thumb_alt": "Miniatura original de @javireelbe · Perdonar y volver son dos decisiones",
+          "marca": "G80 · R05",
+          "tipo": "md",
+          "locutor": "Mary",
+          "hooks": [
+            "“Si de verdad me perdonaste, ¿por qué no volvemos a estar como antes?”.",
+            "Hay personas por las que todavía rezo y con las que no volvería a sentarme a la mesa.",
+            "Puedes desearle una vida preciosa a alguien y querer vivir la tuya lejos de esa persona."
+          ],
+          "versiones": [
+            {
+              "g": "g-80",
+              "t": "Versión ajustada"
+            },
+            {
+              "g": "g-80-base",
+              "t": "Primera adaptación",
+              "soloLectura": true
+            }
+          ],
+          "info": "@javireelbe · 80–105 s aprox. · 3 hooks alternativos",
+          "orden_grabacion": 12
+        },
+        {
+          "slug": "g-81",
+          "titulo": "Cuando uno dice “así soy” y el otro deja de insistir",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DHv_0QMslnV/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-81.jpg",
+          "thumb_alt": "Miniatura original de @valentinaortizf · Cuando uno dice “así soy” y el otro deja de insistir",
+          "tipo": "ref",
+          "marca": "G81 · Idea",
+          "info": "@valentinaortizf y @javireelbe · Dos voces. Qué entendió cada quien la última vez que intentaron hablar de algo que dolía.",
+          "orden_grabacion": 13
+        },
+        {
+          "slug": "g-82",
+          "titulo": "¿A quién le quieres demostrar que sí pudiste?",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/C9-dTybSz2j/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-82.jpg",
+          "thumb_alt": "Miniatura original de @valentinaortizf · ¿A quién le quieres demostrar que sí pudiste?",
+          "tipo": "ref",
+          "marca": "G82 · Idea",
+          "info": "@valentinaortizf · Recuperar el instante en que ibas a responderle a quien te hizo menos y elegiste dedicar ese tiempo a tu proyecto.",
+          "orden_grabacion": 14
+        },
+        {
+          "slug": "g-83",
+          "titulo": "Te pide trato de pareja y se presenta cuando quiere",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DYfx_9eMtbz/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-83.jpg",
+          "thumb_alt": "Miniatura original de @valentinaortizf · Te pide trato de pareja y se presenta cuando quiere",
+          "tipo": "ref",
+          "marca": "G83 · Idea",
+          "info": "@valentinaortizf · Contrastar lo que alguien pide con lo que ofrece a la hora de hacer planes o cumplir acuerdos.",
+          "orden_grabacion": 15
+        },
+        {
+          "slug": "g-84",
+          "titulo": "Qué pedirle a Dios cuando la tormenta sigue",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DHq5v3GserX/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-84.jpg",
+          "thumb_alt": "Miniatura original de @valentinaortizf · Qué pedirle a Dios cuando la tormenta sigue",
+          "tipo": "ref",
+          "marca": "G84 · Idea",
+          "info": "@valentinaortizf · La misma dificultad al acostarte y al despertar. Contar qué cambia para ti cuando oras.",
+          "orden_grabacion": 16
+        },
+        {
+          "slug": "g-85",
+          "titulo": "Después de una infidelidad, ¿qué pasó con el respeto?",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DELmLeSTVuu/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-85.jpg",
+          "thumb_alt": "Miniatura original de @valentinaortizf · Después de una infidelidad, ¿qué pasó con el respeto?",
+          "tipo": "ref",
+          "marca": "G85 · Idea",
+          "info": "@valentinaortizf · Qué tendría que cambiar en lo cotidiano después de la disculpa para que la confianza tenga una oportunidad.",
+          "orden_grabacion": 17
+        },
+        {
+          "slug": "g-86",
+          "titulo": "Si vas a desaparecer después de una ruptura, ¿a dónde te vas?",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DFY-83DyLJH/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-86.jpg",
+          "thumb_alt": "Miniatura original de @valentinaortizf · Si vas a desaparecer después de una ruptura, ¿a dónde te vas?",
+          "tipo": "ref",
+          "marca": "G86 · Idea",
+          "info": "@valentinaortizf · Una amiga vuelve a buscarte tras una ruptura. Qué harían juntas para retomar una parte de tu vida que dejaste de lado.",
+          "orden_grabacion": 18
         }
       ]
     },
