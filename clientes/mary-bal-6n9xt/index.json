@@ -2,6 +2,58 @@
   "cliente": "Mary Baltazar",
   "grabaciones": [
     {
+      "rec": "R05",
+      "nombre": "Quinta grabación",
+      "fecha": "15 de diciembre de 2026",
+      "locacion": "Por definir",
+      "abierta": true,
+      "referenciasVisibles": true,
+      "ventana": "15 de diciembre de 2026 · 2 referencias de Mary",
+      "nota": "Las imágenes son miniaturas de los reels originales. Las portadas de Mary se registran por separado.",
+      "timeline": [
+        {
+          "hora": "01–02",
+          "titulo": "Referencias de Mary",
+          "slugs": [
+            "g-69",
+            "g-70"
+          ]
+        }
+      ],
+      "guiones": [
+        {
+          "slug": "g-69",
+          "titulo": "Lo que tus hábitos dicen de ti",
+          "marca": "G69 · Referencia",
+          "info": "Toma 01 · @mariaacvillalba · Instagram",
+          "categoria": "guion",
+          "tipo": "ref",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DeIHQIzqK0P/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-69.jpg",
+          "thumb_alt": "Miniatura original de @mariaacvillalba · Lo que tus hábitos dicen de ti",
+          "orden_grabacion": 1
+        },
+        {
+          "slug": "g-70",
+          "titulo": "La regla es simple, amiga",
+          "marca": "G70 · Referencia",
+          "info": "Toma 02 · @mariaprietooficial · Instagram",
+          "categoria": "guion",
+          "tipo": "ref",
+          "grabado": false,
+          "miniatura": false,
+          "locutor": "Mary",
+          "link": "https://www.instagram.com/reel/DdMBq2_O9D8/",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-70.jpg",
+          "thumb_alt": "Miniatura original de @mariaprietooficial · La regla es simple, amiga",
+          "orden_grabacion": 2
+        }
+      ]
+    },
+    {
       "rec": "R04",
       "nombre": "Cuarta grabación",
       "fecha": "Por confirmar",
