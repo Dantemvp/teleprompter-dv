@@ -256,7 +256,7 @@
         {
           "slug": "g-75",
           "titulo": "Que se vaya",
-          "grabado": false,
+          "grabado": true,
           "miniatura": true,
           "link": "https://www.instagram.com/reel/DcL1G2qRzvg/",
           "categoria": "guion",
