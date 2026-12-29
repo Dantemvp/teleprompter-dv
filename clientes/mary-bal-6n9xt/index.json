@@ -2,6 +2,938 @@
   "cliente": "Mary Baltazar",
   "grabaciones": [
     {
+      "rec": "R06",
+      "nombre": "Sexta grabación",
+      "fecha": "Diciembre de 2026",
+      "locacion": "Por definir",
+      "abierta": true,
+      "referenciasVisibles": true,
+      "ventana": "32 guiones · 40–60 s",
+      "nota": "Cada pieza tiene una segunda apertura y una fuente. Los diálogos son escenas para interpretar. Las imágenes identifican referencias, no son portadas finales.",
+      "timeline": [
+        {
+          "hora": "01–03",
+          "titulo": "Inicio · Oración, humor y amistad",
+          "slugs": [
+            "g-104",
+            "g-92",
+            "g-93"
+          ]
+        },
+        {
+          "hora": "04–06",
+          "titulo": "Dos voces y un giro",
+          "slugs": [
+            "g-89",
+            "g-95",
+            "g-88"
+          ]
+        },
+        {
+          "hora": "07–10",
+          "titulo": "Dejarse acompañar",
+          "slugs": [
+            "g-97",
+            "g-99",
+            "g-100",
+            "g-111"
+          ]
+        },
+        {
+          "hora": "11–14",
+          "titulo": "Decisiones cotidianas",
+          "slugs": [
+            "g-105",
+            "g-90",
+            "g-91",
+            "g-106"
+          ]
+        },
+        {
+          "hora": "15–18",
+          "titulo": "El valor de preguntar",
+          "slugs": [
+            "g-98",
+            "g-108",
+            "g-87",
+            "g-110"
+          ]
+        },
+        {
+          "hora": "19–22",
+          "titulo": "Lo que cuesta decir",
+          "slugs": [
+            "g-94",
+            "g-107",
+            "g-102",
+            "g-114"
+          ]
+        },
+        {
+          "hora": "23–26",
+          "titulo": "Historias que cambian de sentido",
+          "slugs": [
+            "g-101",
+            "g-112",
+            "g-96",
+            "g-115"
+          ]
+        },
+        {
+          "hora": "27–29",
+          "titulo": "Vivir con la duda",
+          "slugs": [
+            "g-109",
+            "g-103",
+            "g-113"
+          ]
+        },
+        {
+          "hora": "30–32",
+          "titulo": "Cierre · Tiempo y compañía",
+          "slugs": [
+            "g-118",
+            "g-116",
+            "g-117"
+          ]
+        }
+      ],
+      "guiones": [
+        {
+          "slug": "g-104",
+          "titulo": "La oración del estacionamiento",
+          "marca": "G104 · Oración",
+          "info": "Daniel Habif · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DhMI_Deyy_O/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-104.jpg",
+          "thumb_alt": "Referencia · Daniel Habif",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-104",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-104-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 1
+        },
+        {
+          "slug": "g-92",
+          "titulo": "Se canceló la cena",
+          "marca": "G92 · Descanso",
+          "info": "Valentina Ortiz · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DgvxGjRswuw/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-92.jpg",
+          "thumb_alt": "Referencia · Valentina Ortiz",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-92",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-92-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 2
+        },
+        {
+          "slug": "g-93",
+          "titulo": "Las dos que dejaron de invitarse",
+          "marca": "G93 · Amistad",
+          "info": "Farid Dieck · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/Dhdyh23hhnt/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-93.jpg",
+          "thumb_alt": "Referencia · Farid Dieck",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-93",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-93-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 3
+        },
+        {
+          "slug": "g-89",
+          "titulo": "Los cuatro que se subieron al techo",
+          "marca": "G89 · Fe",
+          "info": "Biblia · Marcos 2:1-12 · 50 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.biblegateway.com/passage/?search=Marcos+2%3A1-12&version=RVR1960",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-89.svg",
+          "thumb_alt": "Ficha de lectura · Biblia · Marcos 2:1-12",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-89",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-89-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 4
+        },
+        {
+          "slug": "g-95",
+          "titulo": "La que según ella no sabe coser",
+          "marca": "G95 · Motivación",
+          "info": "James Clear · Hábitos atómicos · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://jamesclear.com/identity-votes",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-95.svg",
+          "thumb_alt": "Ficha de lectura · James Clear · Hábitos atómicos",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-95",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-95-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 5
+        },
+        {
+          "slug": "g-88",
+          "titulo": "La pelea por el lado de la cama",
+          "marca": "G88 · Pareja",
+          "info": "Valentina Ortiz y Javi Rodríguez · 46 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DheQRa4s852/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-88.jpg",
+          "thumb_alt": "Referencia · Valentina Ortiz y Javi Rodríguez",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-88",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-88-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 6
+        },
+        {
+          "slug": "g-97",
+          "titulo": "¿Todavía hacen su salsa?",
+          "marca": "G97 · Duelo",
+          "info": "Marian Rojas Estapé · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DhVYR0TP5Zy/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-97.jpg",
+          "thumb_alt": "Referencia · Marian Rojas Estapé",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-97",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-97-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 7
+        },
+        {
+          "slug": "g-99",
+          "titulo": "¿Y el lunes quién va a ir?",
+          "marca": "G99 · Parábola",
+          "info": "Biblia · Lucas 10:25-37 · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.biblegateway.com/passage/?search=Lucas+10%3A25-37&version=RVR1960",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-99.svg",
+          "thumb_alt": "Ficha de lectura · Biblia · Lucas 10:25-37",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-99",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-99-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 8
+        },
+        {
+          "slug": "g-100",
+          "titulo": "¿Intensa por un mensaje?",
+          "marca": "G100 · Pareja",
+          "info": "Javi Rodríguez · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/Dg5EFsiI-bS/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-100.jpg",
+          "thumb_alt": "Referencia · Javi Rodríguez",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-100",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-100-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 9
+        },
+        {
+          "slug": "g-111",
+          "titulo": "Una mandarina sin semillas",
+          "marca": "G111 · Vínculos",
+          "info": "Antoine de Saint-Exupéry · El principito, XX–XXI · 46 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.lepetitprince.com/loeuvre/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-111.svg",
+          "thumb_alt": "Ficha de lectura · Antoine de Saint-Exupéry · El principito, XX–XXI",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-111",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-111-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 10
+        },
+        {
+          "slug": "g-105",
+          "titulo": "En el segundo cajón",
+          "marca": "G105 · Decisiones",
+          "info": "Escena propia · Tema de Valentina Ortiz · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DggQgbVoTsa/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-105.jpg",
+          "thumb_alt": "Referencia · Escena propia · Tema de Valentina Ortiz",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-105",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-105-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 11
+        },
+        {
+          "slug": "g-90",
+          "titulo": "¿Tú qué haces los martes?",
+          "marca": "G90 · Tiempo",
+          "info": "Mitch Albom · Martes con mi viejo profesor · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.penguinrandomhouse.com/books/1588/tuesdays-with-morrie-by-mitch-albom/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-90.svg",
+          "thumb_alt": "Ficha de lectura · Mitch Albom · Martes con mi viejo profesor",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-90",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-90-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 12
+        },
+        {
+          "slug": "g-91",
+          "titulo": "Una oración para cuando vuelva a sonar el teléfono",
+          "marca": "G91 · Oración",
+          "info": "Javi Rodríguez · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DhgVY-sxk7x/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-91.jpg",
+          "thumb_alt": "Referencia · Javi Rodríguez",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-91",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-91-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 13
+        },
+        {
+          "slug": "g-106",
+          "titulo": "La vida que no elegiste",
+          "marca": "G106 · Ficción",
+          "info": "Matt Haig · La biblioteca de la medianoche · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.penguinrandomhouse.com/books/575653/the-midnight-library-by-matt-haig/9780525559481/readers-guide/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-106.svg",
+          "thumb_alt": "Ficha de lectura · Matt Haig · La biblioteca de la medianoche",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-106",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-106-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 14
+        },
+        {
+          "slug": "g-98",
+          "titulo": "A ver quién le quita el abrigo",
+          "marca": "G98 · Fábula",
+          "info": "Esopo · El viento del norte y el sol · 51 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.loc.gov/static/collections/childrens-book-selections/articles-and-essays/aesop/143.html",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-98.svg",
+          "thumb_alt": "Ficha de lectura · Esopo · El viento del norte y el sol",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-98",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-98-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 15
+        },
+        {
+          "slug": "g-108",
+          "titulo": "La pregunta que parecía obvia",
+          "marca": "G108 · Fe",
+          "info": "Biblia · Marcos 10:46-52 · 49 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.biblegateway.com/passage/?search=Marcos+10%3A46-52&version=RVR1960",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-108.svg",
+          "thumb_alt": "Ficha de lectura · Biblia · Marcos 10:46-52",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-108",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-108-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 16
+        },
+        {
+          "slug": "g-87",
+          "titulo": "La primera clienta de tu amiga",
+          "marca": "G87 · Amistad",
+          "info": "Javi Rodríguez · 50 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DhfthJ2xj4B/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-87.jpg",
+          "thumb_alt": "Referencia · Javi Rodríguez",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-87",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-87-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 17
+        },
+        {
+          "slug": "g-110",
+          "titulo": "La hora a la que salió de su casa",
+          "marca": "G110 · Reflexión",
+          "info": "Javi Rodríguez · 49 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/Dg-bVG3BJsc/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-110.jpg",
+          "thumb_alt": "Referencia · Javi Rodríguez",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-110",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-110-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 18
+        },
+        {
+          "slug": "g-94",
+          "titulo": "El que se quedó afuera de la fiesta",
+          "marca": "G94 · Parábola",
+          "info": "Biblia · Lucas 15:11-32 · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.biblegateway.com/passage/?search=Lucas+15%3A11-32&version=RVR1960",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-94.svg",
+          "thumb_alt": "Ficha de lectura · Biblia · Lucas 15:11-32",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-94",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-94-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 19
+        },
+        {
+          "slug": "g-107",
+          "titulo": "Por lo menos",
+          "marca": "G107 · Amistad",
+          "info": "Brené Brown · Empatía · 46 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=1Evwgu369Jw",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-107.svg",
+          "thumb_alt": "Ficha de lectura · Brené Brown · Empatía",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-107",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-107-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 20
+        },
+        {
+          "slug": "g-102",
+          "titulo": "Te lo pago el viernes",
+          "marca": "G102 · Tiempo",
+          "info": "Séneca · Cartas a Lucilio, 1 · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-102.svg",
+          "thumb_alt": "Ficha de lectura · Séneca · Cartas a Lucilio, 1",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-102",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-102-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 21
+        },
+        {
+          "slug": "g-114",
+          "titulo": "El nombre en la lista de contactos",
+          "marca": "G114 · Fe",
+          "info": "Valentina Ortiz y Javi Rodríguez · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DgTZh4uMEmI/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-114.jpg",
+          "thumb_alt": "Referencia · Valentina Ortiz y Javi Rodríguez",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-114",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-114-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 22
+        },
+        {
+          "slug": "g-101",
+          "titulo": "La canasta que cambió una historia",
+          "marca": "G101 · Relato",
+          "info": "Chimamanda Ngozi Adichie · El peligro de la historia única · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story?language=es",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-101.svg",
+          "thumb_alt": "Ficha de lectura · Chimamanda Ngozi Adichie · El peligro de la historia única",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-101",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-101-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 23
+        },
+        {
+          "slug": "g-112",
+          "titulo": "¿Para qué llamó a las vecinas?",
+          "marca": "G112 · Parábola",
+          "info": "Biblia · Lucas 15:8-10 · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.biblegateway.com/passage/?search=Lucas+15%3A8-10&version=RVR1960",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-112.svg",
+          "thumb_alt": "Ficha de lectura · Biblia · Lucas 15:8-10",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-112",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-112-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 24
+        },
+        {
+          "slug": "g-96",
+          "titulo": "La llave que tardó en usar",
+          "marca": "G96 · Pareja",
+          "info": "Valentina Ortiz y Javi Rodríguez · 49 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.instagram.com/reel/DhY9KCrMHc7/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-96.jpg",
+          "thumb_alt": "Referencia · Valentina Ortiz y Javi Rodríguez",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-96",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-96-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 25
+        },
+        {
+          "slug": "g-115",
+          "titulo": "Cuando el león necesitó dientes chiquitos",
+          "marca": "G115 · Fábula",
+          "info": "Esopo · El león y el ratón · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.loc.gov/static/collections/childrens-book-selections/articles-and-essays/aesop/007.html",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-115.svg",
+          "thumb_alt": "Ficha de lectura · Esopo · El león y el ratón",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-115",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-115-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 26
+        },
+        {
+          "slug": "g-109",
+          "titulo": "La noticia en el chat de las amigas",
+          "marca": "G109 · Filosofía",
+          "info": "Epicteto · Manual, 15 · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://classics.mit.edu/Epictetus/epicench.html",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-109.svg",
+          "thumb_alt": "Ficha de lectura · Epicteto · Manual, 15",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-109",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-109-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 27
+        },
+        {
+          "slug": "g-103",
+          "titulo": "Dos palabras en medio del duelo",
+          "marca": "G103 · Fe",
+          "info": "Biblia · Juan 11:17-36 · 47 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.biblegateway.com/passage/?search=Juan+11%3A17-36&version=RVR1960",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-103.svg",
+          "thumb_alt": "Ficha de lectura · Biblia · Juan 11:17-36",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-103",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-103-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 28
+        },
+        {
+          "slug": "g-113",
+          "titulo": "¿Y después de que sí te salió?",
+          "marca": "G113 · Motivación",
+          "info": "Elizabeth Gilbert · El éxito, el fracaso y el impulso para seguir creando · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.ted.com/blog/going-home-after-eat-pray-love-elizabeth-gilbert-at-ted2014/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-113.svg",
+          "thumb_alt": "Ficha de lectura · Elizabeth Gilbert · El éxito, el fracaso y el impulso para seguir creando",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-113",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-113-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 29
+        },
+        {
+          "slug": "g-118",
+          "titulo": "¿Y si nos oyen riéndonos?",
+          "marca": "G118 · Alegría",
+          "info": "Dalái Lama, Desmond Tutu y Douglas Abrams · El libro de la alegría · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.penguinrandomhouse.com/books/533718/the-book-of-joy-by-his-holiness-the-dalai-lama-and-archbishop-desmond-tutu-with-douglas-abrams/",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-118.svg",
+          "thumb_alt": "Ficha de lectura · Dalái Lama, Desmond Tutu y Douglas Abrams · El libro de la alegría",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-118",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-118-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 30
+        },
+        {
+          "slug": "g-116",
+          "titulo": "Nosotros esperábamos",
+          "marca": "G116 · Fe",
+          "info": "Biblia · Lucas 24:13-35 · 46 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.biblegateway.com/passage/?search=Lucas+24%3A13-35&version=RVR1960",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-116.svg",
+          "thumb_alt": "Ficha de lectura · Biblia · Lucas 24:13-35",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-116",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-116-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 31
+        },
+        {
+          "slug": "g-117",
+          "titulo": "El que tomaba todas las fotos",
+          "marca": "G117 · Tiempo",
+          "info": "Relato propio · Idea de Marco Aurelio · Meditaciones, II, 11 · 51 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-117.svg",
+          "thumb_alt": "Ficha de lectura · Relato propio · Idea de Marco Aurelio · Meditaciones, II, 11",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-117",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-117-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 32
+        }
+      ]
+    },
+    {
       "rec": "R05",
       "nombre": "Quinta grabación",
       "fecha": "15 de diciembre de 2026",
