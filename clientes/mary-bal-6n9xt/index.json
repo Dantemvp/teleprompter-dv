@@ -8,8 +8,8 @@
       "locacion": "Por definir",
       "abierta": true,
       "referenciasVisibles": true,
-      "ventana": "32 guiones · 40–60 s",
-      "nota": "Dos aperturas por pieza. Los diálogos y las cartas son interpretaciones. G91 antes de enero. G96 y G97 para Navidad. Las imágenes identifican fuentes.",
+      "ventana": "44 guiones · 40–60 s",
+      "nota": "G119–G130 · Doce fragmentos de archivo con enlaces al minuto de inicio. Dos aperturas por pieza. Los diálogos y las cartas son interpretaciones. G91 antes de enero. G96 y G97 para Navidad. Las imágenes identifican fuentes.",
       "timeline": [
         {
           "hora": "01–03",
@@ -95,6 +95,42 @@
             "g-118",
             "g-116",
             "g-117"
+          ]
+        },
+        {
+          "hora": "33–35",
+          "titulo": "Abundancia, generosidad y propósito",
+          "slugs": [
+            "g-119",
+            "g-120",
+            "g-121"
+          ]
+        },
+        {
+          "hora": "36–38",
+          "titulo": "Visualización, asombro y decretos",
+          "slugs": [
+            "g-122",
+            "g-123",
+            "g-124"
+          ]
+        },
+        {
+          "hora": "39–41",
+          "titulo": "Manifestar, agradecer y ensayar",
+          "slugs": [
+            "g-125",
+            "g-126",
+            "g-127"
+          ]
+        },
+        {
+          "hora": "42–44",
+          "titulo": "Pareja, presente y paz",
+          "slugs": [
+            "g-128",
+            "g-129",
+            "g-130"
           ]
         }
       ],
@@ -930,6 +966,318 @@
             }
           ],
           "orden_grabacion": 32
+        },
+        {
+          "slug": "g-119",
+          "titulo": "Abundancia cuántica",
+          "marca": "G119 · Abundancia cuántica",
+          "info": "Joe Dispenza · 2022 · 04:12 · 53 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=qaYGDpkNmtg&t=252s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-119.jpg",
+          "thumb_alt": "Joe Dispenza · PROYECTA TU FUTURO en el PRESENTE y conviértete en una persona ABUNDANTE | Joe Dispenza · 04:12",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-119",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-119-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 33
+        },
+        {
+          "slug": "g-120",
+          "titulo": "Un desconocido tocó la puerta",
+          "marca": "G120 · Generosidad",
+          "info": "Tony Robbins · 2012 · 15:30 · 55 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=BwFOwyoH-3g&t=930s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-120.jpg",
+          "thumb_alt": "Tony Robbins · Why We Do What We Do | TED Talks | Tony Robbins · 15:30",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-120",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-120-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 34
+        },
+        {
+          "slug": "g-121",
+          "titulo": "Sueños prestados",
+          "marca": "G121 · Propósito",
+          "info": "Valentina Ortiz · 2024 · 11:51 · 53 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=yv3DeVSnaSQ&t=711s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-121.jpg",
+          "thumb_alt": "Valentina Ortiz · SI TE SIENTES DESCONECTADA, este video es para ti.  Ponte como PRIORIDAD y RECONÓCETE · 11:51",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-121",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-121-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 35
+        },
+        {
+          "slug": "g-122",
+          "titulo": "Tres cosas que ya pasaron",
+          "marca": "G122 · Visualización",
+          "info": "Tony Robbins · 2020 · 09:14 · 52 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=faTGTgid8Uc&t=554s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-122.jpg",
+          "thumb_alt": "Tony Robbins · Priming: the daily habit Tony Robbins uses to boost his brain · 09:14",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-122",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-122-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 36
+        },
+        {
+          "slug": "g-123",
+          "titulo": "Una nube y un millón de dólares",
+          "marca": "G123 · Asombro",
+          "info": "Javi Rodríguez · 2024 · 01:14:28 · 57 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=GLO2xNP1mpA&t=4468s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-123.jpg",
+          "thumb_alt": "Javi Rodríguez · 10 Pasos para Crear una Mente de Éxito en 2024 (Javi Rodríguez) · 01:14:28",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-123",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-123-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 37
+        },
+        {
+          "slug": "g-124",
+          "titulo": "También para mí",
+          "marca": "G124 · Decretos",
+          "info": "Gabriela Litschi · 2022 · 05:36 · 48 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=ZsVzSSwavr0&t=336s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-124.jpg",
+          "thumb_alt": "Gabriela Litschi · Meditación para conectar con la ABUNDANCIA | 18 minutos meditación Gabriela Litschi · 05:36",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-124",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-124-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 38
+        },
+        {
+          "slug": "g-125",
+          "titulo": "El cheque de diez millones",
+          "marca": "G125 · Manifestación",
+          "info": "Jim Carrey y Oprah Winfrey · 2016 · 00:46 · 56 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=pFq9z3PlRL4&t=46s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-125.jpg",
+          "thumb_alt": "Jim Carrey y Oprah Winfrey · Jim Carrey Tells Oprah How He Visualized $10 Million Dollars · 00:46",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-125",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-125-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 39
+        },
+        {
+          "slug": "g-126",
+          "titulo": "Un alto en el apagador",
+          "marca": "G126 · Gratitud",
+          "info": "David Steindl-Rast · 2013 · 08:34 · 54 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=UtBsl3j0YRQ&t=514s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-126.jpg",
+          "thumb_alt": "David Steindl-Rast · Want to be happy? Be grateful | David Steindl-Rast · 08:34",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-126",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-126-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 40
+        },
+        {
+          "slug": "g-127",
+          "titulo": "¿Cómo caminarías?",
+          "marca": "G127 · Abundancia",
+          "info": "Joe Dispenza · 2022 · 00:01 · 49 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=SSL3JTsvPR0&t=1s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-127.jpg",
+          "thumb_alt": "Joe Dispenza · PIENSA y ACTÚA como lo HACEN las personas ABUNDANTES Y EXITOSAS | Joe Dispenza · 00:01",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-127",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-127-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 41
+        },
+        {
+          "slug": "g-128",
+          "titulo": "En esta relación somos tres",
+          "marca": "G128 · Pareja y fe",
+          "info": "Valentina Ortiz · 2024 · 14:10 · 56 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=5vKm03umB2o&t=850s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-128.jpg",
+          "thumb_alt": "Valentina Ortiz · Cómo cambiar tu ENERGÍA para ATRAER DINERO | Valentina Ortiz | #336 Sinergéticos · 14:10",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-128",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-128-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 42
+        },
+        {
+          "slug": "g-129",
+          "titulo": "Bendice lo que tienes hoy",
+          "marca": "G129 · El presente",
+          "info": "Valentina Ortiz · 2024 · 09:38 · 56 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=yv3DeVSnaSQ&t=578s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-129.jpg",
+          "thumb_alt": "Valentina Ortiz · SI TE SIENTES DESCONECTADA, este video es para ti.  Ponte como PRIORIDAD y RECONÓCETE · 09:38",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-129",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-129-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 43
+        },
+        {
+          "slug": "g-130",
+          "titulo": "Lo que estás buscando",
+          "marca": "G130 · Paz",
+          "info": "Javi Rodríguez · 2024 · 01:01:19 · 57 s aprox.",
+          "grabado": false,
+          "miniatura": false,
+          "link": "https://www.youtube.com/watch?v=GLO2xNP1mpA&t=3679s",
+          "categoria": "guion",
+          "thumb": "clientes/mary-bal-6n9xt/refs/g-130.jpg",
+          "thumb_alt": "Javi Rodríguez · 10 Pasos para Crear una Mente de Éxito en 2024 (Javi Rodríguez) · 01:01:19",
+          "tipo": "md",
+          "locutor": "Mary",
+          "versiones": [
+            {
+              "g": "g-130",
+              "t": "Apertura A"
+            },
+            {
+              "g": "g-130-b",
+              "t": "Apertura B",
+              "soloLectura": true
+            }
+          ],
+          "orden_grabacion": 44
         }
       ]
     },
